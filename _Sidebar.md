@@ -1,6 +1,6 @@
 - [Home](./)
 - Backend configuration
-    - Using `yaml` file.
+    - Using configuration file.
     - [Using environment variables](./Using-environment-variables)
     - [Reference](./hanko)
 
