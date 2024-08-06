@@ -1,0 +1,25 @@
+# log Properties
+
+| Property                                             | Type      | Required | Nullable       | Defined by                                                                                                                                                                       |
+| :--------------------------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [log\_health\_and\_metrics](#log_health_and_metrics) | `boolean` | Required | cannot be null | [Config](hanko-properties-log-properties-log_health_and_metrics "https://github.com/teamhanko/hanko/backend/config/config#/properties/log/properties/log_health_and_metrics") |
+
+## log\_health\_and\_metrics
+
+`log_health_and_metrics` determines whether requests of the `/health` and `/metrics` endpoints are logged.
+
+`log_health_and_metrics`
+
+* is required
+
+* Type: `boolean`
+
+* cannot be null
+
+### log\_health\_and\_metrics Default Value
+
+The default value is:
+
+```json
+true
+```
