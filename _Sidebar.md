@@ -1,2 +1,2 @@
-- [Config](./reference/config/hanko)
+- [Config](./hanko)
 
