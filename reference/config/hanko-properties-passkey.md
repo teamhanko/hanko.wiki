@@ -138,7 +138,7 @@ true
 The default value is:
 
 ```json
-100
+10
 ```
 
 ## optional

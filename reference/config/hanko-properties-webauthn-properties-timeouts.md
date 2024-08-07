@@ -23,7 +23,7 @@ creation request to the WebAuthn API to complete.
 The default value is:
 
 ```json
-60000
+600000
 ```
 
 ## login
@@ -44,5 +44,5 @@ request to the WebAuthn API to complete.
 The default value is:
 
 ```json
-60000
+600000
 ```

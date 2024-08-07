@@ -80,5 +80,5 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 The default value is:
 
 ```json
-"1h"
+"12h"
 ```

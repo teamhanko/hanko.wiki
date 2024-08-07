@@ -13,5 +13,5 @@
 The default value is:
 
 ```json
-"never"
+"always"
 ```

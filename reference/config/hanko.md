@@ -66,7 +66,7 @@ used.
 
 ## database
 
-\`database configures database connection settings.
+`database` configures database connection settings.
 
 `database`
 

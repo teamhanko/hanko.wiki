@@ -23,6 +23,14 @@ are prompted to provide a username on login.
 
 * cannot be null
 
+### acquire\_on\_login Default Value
+
+The default value is:
+
+```json
+true
+```
+
 ## acquire\_on\_registration
 
 `acquire_on_registration` determines whether users are prompted to provide a username on registration.
@@ -34,6 +42,14 @@ are prompted to provide a username on login.
 * Type: `boolean`
 
 * cannot be null
+
+### acquire\_on\_registration Default Value
+
+The default value is:
+
+```json
+true
+```
 
 ## enabled
 
@@ -48,14 +64,6 @@ Usernames can contain letters (a-z,A-Z), numbers (0-9), and underscores.
 * Type: `boolean`
 
 * cannot be null
-
-### enabled Default Value
-
-The default value is:
-
-```json
-true
-```
 
 ## max\_length
 
@@ -74,7 +82,7 @@ true
 The default value is:
 
 ```json
-100
+32
 ```
 
 ## min\_length
@@ -94,7 +102,7 @@ The default value is:
 The default value is:
 
 ```json
-8
+3
 ```
 
 ## optional

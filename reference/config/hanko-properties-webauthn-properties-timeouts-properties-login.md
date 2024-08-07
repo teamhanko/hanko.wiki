@@ -3,5 +3,5 @@
 The default value is:
 
 ```json
-60000
+600000
 ```

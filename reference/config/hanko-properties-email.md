@@ -83,7 +83,7 @@ true
 The default value is:
 
 ```json
-100
+5
 ```
 
 ## max\_length
@@ -119,14 +119,6 @@ deleted if emails are required (`optional`: false\`).
 * Type: `boolean`
 
 * cannot be null
-
-### optional Default Value
-
-The default value is:
-
-```json
-true
-```
 
 ## passcode\_ttl
 

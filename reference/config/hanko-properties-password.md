@@ -37,7 +37,7 @@
 The default value is:
 
 ```json
-"never"
+"always"
 ```
 
 ## acquire\_on\_login
@@ -67,7 +67,7 @@ The default value is:
 The default value is:
 
 ```json
-"always"
+"never"
 ```
 
 ## enabled
@@ -81,6 +81,14 @@ The default value is:
 * Type: `boolean`
 
 * cannot be null
+
+### enabled Default Value
+
+The default value is:
+
+```json
+true
+```
 
 ## min\_length
 

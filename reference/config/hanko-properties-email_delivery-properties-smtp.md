@@ -19,6 +19,14 @@
 
 * cannot be null
 
+### host Default Value
+
+The default value is:
+
+```json
+"localhost"
+```
+
 ## port
 
 
