@@ -1,5 +1,5 @@
 The Hanko backend can also configured using using environment variables.
-Environment variables have higher precedence than configuration via file (i.e. if provided, thee values provided overwrite the values
+Environment variables have higher precedence than configuration via file (i.e. if provided, the values provided overwrite the values
 given in the configuration file - multivalued options, like arrays, are also _not_ merged but overwritten entirely).
 
 To set environment variables, join (nested) configuration keys by `_` (underscore) and uppercase the keys, i.e. for 
