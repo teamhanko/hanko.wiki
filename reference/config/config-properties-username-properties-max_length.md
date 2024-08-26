@@ -1,0 +1,16 @@
+## Version
+
+`v1.0.1`
+
+
+## max\_length Type
+
+`integer`
+
+## max\_length Default Value
+
+The default value is:
+
+```json
+32
+```
