@@ -1,0 +1,34 @@
+## Version
+
+`v1.0.2`
+
+
+## User import Type
+
+`object[]` ([ImportEntry](user_import-importentry))
+
+## User import Examples
+
+```yaml
+- user_id: a9ae6bc8-d829-43de-b672-f50230833877
+  emails:
+    - address: test@example.com
+      is_primary: true
+      is_verified: true
+    - address: test+1@example.com
+      is_primary: false
+      is_verified: false
+  created_at: '2024-08-17T12:05:15.651387237Z'
+  updated_at: '2024-08-17T12:05:15.651387237Z'
+- user_id: 2f0649cf-c71e-48a5-92c3-210addb80281
+  emails:
+    - address: test2@example.com
+      is_primary: true
+      is_verified: true
+    - address: test2+1@example.com
+      is_primary: false
+      is_verified: false
+  created_at: '2024-08-17T12:05:15.651387237Z'
+  updated_at: '2024-08-17T12:05:15.651387237Z'
+
+```
