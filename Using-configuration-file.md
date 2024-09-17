@@ -1,6 +1,6 @@
 The Hanko backend can be configured using a `.yaml` configuration file. 
 
-Following are the contents of the default configuration file, that contains the majority of the available configuration options with their default values explicitly set. For a complete overview of all options with in-depth descriptions, consult the [reference](./hanko).
+Following are the contents of the default configuration file, that contains the majority of the available configuration options with their default values explicitly set. For a complete overview of all options with in-depth descriptions, consult the [reference](./config).
 
 ```yaml
 account:
