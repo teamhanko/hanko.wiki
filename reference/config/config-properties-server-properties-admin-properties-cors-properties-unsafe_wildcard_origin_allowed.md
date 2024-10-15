@@ -1,6 +1,6 @@
 ## Version
 
-`v1.0.3`
+`v1.1.0`
 
 
 ## unsafe\_wildcard\_origin\_allowed Type

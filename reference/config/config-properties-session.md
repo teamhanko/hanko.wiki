@@ -1,6 +1,6 @@
 ## Version
 
-`v1.0.3`
+`v1.1.0`
 
 
 ## session Type
@@ -16,6 +16,7 @@
 | [enable\_auth\_token\_header](#enable_auth_token_header) | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-enable_auth_token_header "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/enable_auth_token_header") |
 | [issuer](#issuer)                                        | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-issuer "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/issuer")                                     |
 | [lifespan](#lifespan)                                    | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-lifespan "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/lifespan")                                 |
+| [server\_side](#server_side)                             | `object`  | Required | cannot be null | [Config](config-properties-session-properties-server_side "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/server_side")                           |
 
 ## audience
 
@@ -80,7 +81,7 @@ that issued the JWT. Its value is set in the `iss` claim of a JWT.
 
 ## lifespan
 
-`lifespan` determines how long a session token (JWT) is valid. It must be a (possibly signed) sequence of decimal
+`lifespan` determines the maximum duration for which a session token (JWT) is valid. It must be a (possibly signed) sequence of decimal
 numbers, each with optional fraction and a unit suffix, such as "300ms", "-1.5h" or "2h45m".
 Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
@@ -101,3 +102,17 @@ The default value is:
 ```json
 "12h"
 ```
+
+## server\_side
+
+`server_side` contains configuration for server-side sessions.
+
+`server_side`
+
+* is required
+
+* cannot be null
+
+### server\_side Type
+
+`object` ([Details](config-properties-session-properties-server_side))
