@@ -27,5 +27,5 @@ Some configuration options further require a special format because their values
 export WEBHOOKS_HOOKS='{"callback":"http://app.com/usercb","events":["user"]};{"callback":"http://app.com/emailcb","events":["email.send"]}'
 ```
 
-To find out whether a configuration option requires a special format consult its in-depth description in the [reference](./hanko).
+To find out whether a configuration option requires a special format consult its in-depth description in the [reference](./config).
 
