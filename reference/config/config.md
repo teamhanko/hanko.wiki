@@ -1,6 +1,6 @@
 ## Version
 
-`v1.1.0`
+`v1.2.0`
 
 
 ## Config Type
@@ -20,6 +20,7 @@
 | [email\_delivery](#email_delivery)                | `object`  | Optional | cannot be null | [Config](config-properties-email_delivery "https://github.com/teamhanko/hanko/backend/config/config#/properties/email_delivery")               |
 | [emails](#emails)                                 | `object`  | Optional | cannot be null | [Config](config-properties-emails "https://github.com/teamhanko/hanko/backend/config/config#/properties/emails")                               |
 | [log](#log)                                       | `object`  | Optional | cannot be null | [Config](config-properties-log "https://github.com/teamhanko/hanko/backend/config/config#/properties/log")                                     |
+| [mfa](#mfa)                                       | `object`  | Optional | cannot be null | [Config](config-properties-mfa "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa")                                     |
 | [passcode](#passcode)                             | `object`  | Optional | cannot be null | [Config](config-properties-passcode "https://github.com/teamhanko/hanko/backend/config/config#/properties/passcode")                           |
 | [passkey](#passkey)                               | `object`  | Optional | cannot be null | [Config](config-properties-passkey "https://github.com/teamhanko/hanko/backend/config/config#/properties/passkey")                             |
 | [password](#password)                             | `object`  | Optional | cannot be null | [Config](config-properties-password "https://github.com/teamhanko/hanko/backend/config/config#/properties/password")                           |
@@ -162,6 +163,20 @@ Deprecated. See child properties for suggested replacements.
 ### log Type
 
 `object` ([log](config-properties-log))
+
+## mfa
+
+`mfa` configures how multi-factor-authentication behaves.
+
+`mfa`
+
+* is optional
+
+* cannot be null
+
+### mfa Type
+
+`object` ([mfa](config-properties-mfa))
 
 ## passcode
 

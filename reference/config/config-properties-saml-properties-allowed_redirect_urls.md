@@ -1,6 +1,6 @@
 ## Version
 
-`v1.1.0`
+`v1.2.0`
 
 
 ## allowed\_redirect\_urls Type
