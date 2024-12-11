@@ -1,6 +1,6 @@
 ## Version
 
-`v1.2.1`
+`v1.3.0`
 
 
 ## max\_num\_of\_addresses Type

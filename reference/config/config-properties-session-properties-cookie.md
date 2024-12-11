@@ -1,6 +1,6 @@
 ## Version
 
-`v1.2.1`
+`v1.3.0`
 
 
 ## cookie Type
@@ -14,6 +14,7 @@
 | [domain](#domain)        | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-domain "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/cookie/properties/domain")       |
 | [http\_only](#http_only) | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-http_only "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/cookie/properties/http_only") |
 | [name](#name)            | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-name "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/cookie/properties/name")           |
+| [retention](#retention)  | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-retention "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/cookie/properties/retention") |
 | [same\_site](#same_site) | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-same_site "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/cookie/properties/same_site") |
 | [secure](#secure)        | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-secure "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/cookie/properties/secure")       |
 
@@ -83,6 +84,38 @@ The default value is:
 
 ```json
 "hanko"
+```
+
+## retention
+
+`retention` determines the retention behavior of authentication cookies.
+
+`retention`
+
+* is optional
+
+* cannot be null
+
+### retention Type
+
+`string`
+
+### retention Constraints
+
+**enum**: the value of this property must be equal to one of the following values:
+
+| Value          | Explanation                                                                                                                                           |
+| :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `"session"`    | Issues a temporary cookie that lasts for the duration of the browser session.                                                                         |
+| `"persistent"` | Issues a cookie that remains stored on the user's device until it reaches its expiration date.                                                        |
+| `"prompt"`     | Allows the user to choose whether to stay signed in. If the user selects 'Stay signed in', a persistent cookie is issued; a session cookie otherwise. |
+
+### retention Default Value
+
+The default value is:
+
+```json
+"persistent"
 ```
 
 ## same\_site

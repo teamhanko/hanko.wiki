@@ -1,6 +1,6 @@
 ## Version
 
-`v1.2.1`
+`v1.3.0`
 
 
 ## third\_party Type
@@ -12,6 +12,7 @@
 | Property                                          | Type     | Required | Nullable       | Defined by                                                                                                                                                                                      |
 | :------------------------------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [providers](#providers)                           | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers")                         |
+| [custom\_providers](#custom_providers)            | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers")           |
 | [redirect\_url](#redirect_url)                    | `string` | Optional | cannot be null | [Config](config-properties-third_party-properties-redirect_url "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/redirect_url")                   |
 | [error\_redirect\_url](#error_redirect_url)       | `string` | Optional | cannot be null | [Config](config-properties-third_party-properties-error_redirect_url "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/error_redirect_url")       |
 | [default\_redirect\_url](#default_redirect_url)   | `string` | Optional | cannot be null | [Config](config-properties-third_party-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/default_redirect_url")   |
@@ -30,6 +31,20 @@
 ### providers Type
 
 `object` ([providers](config-properties-third_party-properties-providers))
+
+## custom\_providers
+
+\`custom\_providers contains the configurations for custom OAuth/OIDC identity providers.
+
+`custom_providers`
+
+* is optional
+
+* cannot be null
+
+### custom\_providers Type
+
+`object` ([custom\_providers](config-properties-third_party-properties-custom_providers))
 
 ## redirect\_url
 
@@ -122,3 +137,7 @@ Must not be empty if any of the [`providers`](#providers) are `enabled`. URLs in
 ### allowed\_redirect\_urls Type
 
 `string[]`
+
+### allowed\_redirect\_urls Constraints
+
+**minimum number of items**: the minimum number of items for this array is: `1`

@@ -1,6 +1,6 @@
 ## Version
 
-`v1.2.1`
+`v1.3.0`
 
 
 ## error\_redirect\_url Type
