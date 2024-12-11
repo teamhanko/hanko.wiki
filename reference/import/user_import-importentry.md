@@ -1,6 +1,6 @@
 ## Version
 
-`v1.2.1`
+`v1.3.0`
 
 
 ## items Type
@@ -9,12 +9,16 @@
 
 # items Properties
 
-| Property                   | Type     | Required | Nullable       | Defined by                                                                                                                                                               |
-| :------------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [user\_id](#user_id)       | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-user_id "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/user_id")       |
-| [emails](#emails)          | `array`  | Required | cannot be null | [User import](user_import-importentry-properties-emails "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/emails")         |
-| [created\_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-created_at "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/created_at") |
-| [updated\_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-updated_at "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/updated_at") |
+| Property                                       | Type     | Required | Nullable       | Defined by                                                                                                                                                                                   |
+| :--------------------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [user\_id](#user_id)                           | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-user_id "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/user_id")                           |
+| [emails](#emails)                              | `array`  | Required | cannot be null | [User import](user_import-importentry-properties-emails "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/emails")                             |
+| [username](#username)                          | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-username "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/username")                         |
+| [webauthn\_credentials](#webauthn_credentials) | `array`  | Optional | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/webauthn_credentials") |
+| [password](#password)                          | `object` | Required | cannot be null | [User import](user_import-importentry-properties-password "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/password")                         |
+| [otp\_secret](#otp_secret)                     | `object` | Required | cannot be null | [User import](user_import-importentry-properties-otp_secret "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/otp_secret")                     |
+| [created\_at](#created_at)                     | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-created_at "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/created_at")                     |
+| [updated\_at](#updated_at)                     | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-updated_at "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/updated_at")                     |
 
 ## user\_id
 
@@ -32,7 +36,7 @@ UserID optional uuid.v4. If not provided a new one will be generated for the use
 
 ## emails
 
-Emails List of emails
+Emails optional list of emails
 
 `emails`
 
@@ -47,6 +51,62 @@ Emails List of emails
 ### emails Constraints
 
 **minimum number of items**: the minimum number of items for this array is: `1`
+
+## username
+
+Username optional username of the user
+
+`username`
+
+* is optional
+
+* cannot be null
+
+### username Type
+
+`string`
+
+## webauthn\_credentials
+
+WebauthnCredentials optional list of WebAuthn credentials of a user. Includes passkeys and MFA credentials.
+
+`webauthn_credentials`
+
+* is optional
+
+* cannot be null
+
+### webauthn\_credentials Type
+
+`object[]` ([Details](user_import-importentry-properties-webauthn_credentials-items))
+
+## password
+
+Password optional password.
+
+`password`
+
+* is required
+
+* cannot be null
+
+### password Type
+
+`object` ([Details](user_import-importentry-properties-password))
+
+## otp\_secret
+
+OTPSecret optional TOTP secret for MFA.
+
+`otp_secret`
+
+* is required
+
+* cannot be null
+
+### otp\_secret Type
+
+`object` ([Details](user_import-importentry-properties-otp_secret))
 
 ## created\_at
 
