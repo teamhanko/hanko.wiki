@@ -1,6 +1,6 @@
 ## Version
 
-`v1.3.0`
+`v1.3.1`
 
 
 ## enable\_auth\_token\_header Type
