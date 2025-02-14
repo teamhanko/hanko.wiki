@@ -1,6 +1,6 @@
 ## Version
 
-`v1.3.3-beta`
+`v1.4.0`
 
 
 ## Config Type
@@ -9,32 +9,33 @@
 
 # Config Properties
 
-| Property                                          | Type      | Required | Nullable       | Defined by                                                                                                                                        |
-| :------------------------------------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [account](#account)                               | `object`  | Optional | cannot be null | [Config](config-properties-account "https://github.com/teamhanko/hanko/backend/config/config#/properties/account")                             |
-| [audit\_log](#audit_log)                          | `object`  | Optional | cannot be null | [Config](config-properties-audit_log "https://github.com/teamhanko/hanko/backend/config/config#/properties/audit_log")                         |
-| [convert\_legacy\_config](#convert_legacy_config) | `boolean` | Optional | cannot be null | [Config](config-properties-convert_legacy_config "https://github.com/teamhanko/hanko/backend/config/config#/properties/convert_legacy_config") |
-| [database](#database)                             | `object`  | Optional | cannot be null | [Config](config-properties-database "https://github.com/teamhanko/hanko/backend/config/config#/properties/database")                           |
-| [debug](#debug)                                   | `boolean` | Optional | cannot be null | [Config](config-properties-debug "https://github.com/teamhanko/hanko/backend/config/config#/properties/debug")                                 |
-| [email](#email)                                   | `object`  | Optional | cannot be null | [Config](config-properties-email "https://github.com/teamhanko/hanko/backend/config/config#/properties/email")                                 |
-| [email\_delivery](#email_delivery)                | `object`  | Optional | cannot be null | [Config](config-properties-email_delivery "https://github.com/teamhanko/hanko/backend/config/config#/properties/email_delivery")               |
-| [emails](#emails)                                 | `object`  | Optional | cannot be null | [Config](config-properties-emails "https://github.com/teamhanko/hanko/backend/config/config#/properties/emails")                               |
-| [log](#log)                                       | `object`  | Optional | cannot be null | [Config](config-properties-log "https://github.com/teamhanko/hanko/backend/config/config#/properties/log")                                     |
-| [mfa](#mfa)                                       | `object`  | Optional | cannot be null | [Config](config-properties-mfa "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa")                                     |
-| [passcode](#passcode)                             | `object`  | Optional | cannot be null | [Config](config-properties-passcode "https://github.com/teamhanko/hanko/backend/config/config#/properties/passcode")                           |
-| [passkey](#passkey)                               | `object`  | Optional | cannot be null | [Config](config-properties-passkey "https://github.com/teamhanko/hanko/backend/config/config#/properties/passkey")                             |
-| [password](#password)                             | `object`  | Optional | cannot be null | [Config](config-properties-password "https://github.com/teamhanko/hanko/backend/config/config#/properties/password")                           |
-| [rate\_limiter](#rate_limiter)                    | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter")                   |
-| [saml](#saml)                                     | `object`  | Optional | cannot be null | [Config](config-properties-saml "https://github.com/teamhanko/hanko/backend/config/config#/properties/saml")                                   |
-| [secrets](#secrets)                               | `object`  | Optional | cannot be null | [Config](config-properties-secrets "https://github.com/teamhanko/hanko/backend/config/config#/properties/secrets")                             |
-| [server](#server)                                 | `object`  | Optional | cannot be null | [Config](config-properties-server "https://github.com/teamhanko/hanko/backend/config/config#/properties/server")                               |
-| [service](#service)                               | `object`  | Optional | cannot be null | [Config](config-properties-service "https://github.com/teamhanko/hanko/backend/config/config#/properties/service")                             |
-| [session](#session)                               | `object`  | Optional | cannot be null | [Config](config-properties-session "https://github.com/teamhanko/hanko/backend/config/config#/properties/session")                             |
-| [smtp](#smtp)                                     | `object`  | Optional | cannot be null | [Config](config-properties-smtp "https://github.com/teamhanko/hanko/backend/config/config#/properties/smtp")                                   |
-| [third\_party](#third_party)                      | `object`  | Optional | cannot be null | [Config](config-properties-third_party "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party")                     |
-| [username](#username)                             | `object`  | Optional | cannot be null | [Config](config-properties-username "https://github.com/teamhanko/hanko/backend/config/config#/properties/username")                           |
-| [webauthn](#webauthn)                             | `object`  | Optional | cannot be null | [Config](config-properties-webauthn "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn")                           |
-| [webhooks](#webhooks)                             | `object`  | Optional | cannot be null | [Config](config-properties-webhooks "https://github.com/teamhanko/hanko/backend/config/config#/properties/webhooks")                           |
+| Property                                                                                     | Type      | Required | Nullable       | Defined by                                                                                                                                                                                |
+| :------------------------------------------------------------------------------------------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [account](#account)                                                                          | `object`  | Optional | cannot be null | [Config](config-properties-account "https://github.com/teamhanko/hanko/backend/config/config#/properties/account")                                                                     |
+| [audit\_log](#audit_log)                                                                     | `object`  | Optional | cannot be null | [Config](config-properties-audit_log "https://github.com/teamhanko/hanko/backend/config/config#/properties/audit_log")                                                                 |
+| [convert\_legacy\_config](#convert_legacy_config)                                            | `boolean` | Optional | cannot be null | [Config](config-properties-convert_legacy_config "https://github.com/teamhanko/hanko/backend/config/config#/properties/convert_legacy_config")                                         |
+| [convert\_legacy\_server\_side\_session\_config](#convert_legacy_server_side_session_config) | `boolean` | Required | cannot be null | [Config](config-properties-convert_legacy_server_side_session_config "https://github.com/teamhanko/hanko/backend/config/config#/properties/convert_legacy_server_side_session_config") |
+| [database](#database)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-database "https://github.com/teamhanko/hanko/backend/config/config#/properties/database")                                                                   |
+| [debug](#debug)                                                                              | `boolean` | Optional | cannot be null | [Config](config-properties-debug "https://github.com/teamhanko/hanko/backend/config/config#/properties/debug")                                                                         |
+| [email](#email)                                                                              | `object`  | Optional | cannot be null | [Config](config-properties-email "https://github.com/teamhanko/hanko/backend/config/config#/properties/email")                                                                         |
+| [email\_delivery](#email_delivery)                                                           | `object`  | Optional | cannot be null | [Config](config-properties-email_delivery "https://github.com/teamhanko/hanko/backend/config/config#/properties/email_delivery")                                                       |
+| [emails](#emails)                                                                            | `object`  | Optional | cannot be null | [Config](config-properties-emails "https://github.com/teamhanko/hanko/backend/config/config#/properties/emails")                                                                       |
+| [log](#log)                                                                                  | `object`  | Optional | cannot be null | [Config](config-properties-log "https://github.com/teamhanko/hanko/backend/config/config#/properties/log")                                                                             |
+| [mfa](#mfa)                                                                                  | `object`  | Optional | cannot be null | [Config](config-properties-mfa "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa")                                                                             |
+| [passcode](#passcode)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-passcode "https://github.com/teamhanko/hanko/backend/config/config#/properties/passcode")                                                                   |
+| [passkey](#passkey)                                                                          | `object`  | Optional | cannot be null | [Config](config-properties-passkey "https://github.com/teamhanko/hanko/backend/config/config#/properties/passkey")                                                                     |
+| [password](#password)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-password "https://github.com/teamhanko/hanko/backend/config/config#/properties/password")                                                                   |
+| [rate\_limiter](#rate_limiter)                                                               | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter")                                                           |
+| [saml](#saml)                                                                                | `object`  | Optional | cannot be null | [Config](config-properties-saml "https://github.com/teamhanko/hanko/backend/config/config#/properties/saml")                                                                           |
+| [secrets](#secrets)                                                                          | `object`  | Optional | cannot be null | [Config](config-properties-secrets "https://github.com/teamhanko/hanko/backend/config/config#/properties/secrets")                                                                     |
+| [server](#server)                                                                            | `object`  | Optional | cannot be null | [Config](config-properties-server "https://github.com/teamhanko/hanko/backend/config/config#/properties/server")                                                                       |
+| [service](#service)                                                                          | `object`  | Optional | cannot be null | [Config](config-properties-service "https://github.com/teamhanko/hanko/backend/config/config#/properties/service")                                                                     |
+| [session](#session)                                                                          | `object`  | Optional | cannot be null | [Config](config-properties-session "https://github.com/teamhanko/hanko/backend/config/config#/properties/session")                                                                     |
+| [smtp](#smtp)                                                                                | `object`  | Optional | cannot be null | [Config](config-properties-smtp "https://github.com/teamhanko/hanko/backend/config/config#/properties/smtp")                                                                           |
+| [third\_party](#third_party)                                                                 | `object`  | Optional | cannot be null | [Config](config-properties-third_party "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party")                                                             |
+| [username](#username)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-username "https://github.com/teamhanko/hanko/backend/config/config#/properties/username")                                                                   |
+| [webauthn](#webauthn)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-webauthn "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn")                                                                   |
+| [webhooks](#webhooks)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-webhooks "https://github.com/teamhanko/hanko/backend/config/config#/properties/webhooks")                                                                   |
 
 ## account
 
@@ -79,6 +80,30 @@ used.
 ### convert\_legacy\_config Type
 
 `boolean`
+
+## convert\_legacy\_server\_side\_session\_config
+
+`covert_legacy_session_config`, if set to `true`, automatically copies the set of deprecated server-side session
+configuration options to the new ones. If set to `false`, these values have to be set manually if non-default
+values should be used.
+
+`convert_legacy_server_side_session_config`
+
+* is required
+
+* cannot be null
+
+### convert\_legacy\_server\_side\_session\_config Type
+
+`boolean`
+
+### convert\_legacy\_server\_side\_session\_config Default Value
+
+The default value is:
+
+```json
+true
+```
 
 ## database
 

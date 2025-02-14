@@ -1,6 +1,6 @@
 ## Version
 
-`v1.3.3-beta`
+`v1.4.0`
 
 
 ## providers Type
@@ -17,6 +17,7 @@
 | [google](#google)       | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3 "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers/properties/google")    |
 | [linkedin](#linkedin)   | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-4 "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers/properties/linkedin")  |
 | [microsoft](#microsoft) | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-5 "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers/properties/microsoft") |
+| [facebook](#facebook)   | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-6 "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers/properties/facebook")  |
 
 ## apple
 
@@ -101,3 +102,17 @@
 ### microsoft Type
 
 `object` ([provider](config-properties-third_party-properties-providers-properties-provider-5))
+
+## facebook
+
+`facebook` contains the provider configuration for Facebook.
+
+`facebook`
+
+* is optional
+
+* cannot be null
+
+### facebook Type
+
+`object` ([provider](config-properties-third_party-properties-providers-properties-provider-6))

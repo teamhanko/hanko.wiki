@@ -1,6 +1,6 @@
 ## Version
 
-`v1.3.3-beta`
+`v1.4.0`
 
 
 ## session Type
@@ -11,12 +11,39 @@
 
 | Property                                                 | Type      | Required | Nullable       | Defined by                                                                                                                                                                                    |
 | :------------------------------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [allow\_revocation](#allow_revocation)                   | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-allow_revocation "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/allow_revocation")                 |
 | [audience](#audience)                                    | `array`   | Optional | cannot be null | [Config](config-properties-session-properties-audience "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/audience")                                 |
+| [acquire\_ip\_address](#acquire_ip_address)              | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-acquire_ip_address "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/acquire_ip_address")             |
+| [acquire\_user\_agent](#acquire_user_agent)              | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-acquire_user_agent "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/acquire_user_agent")             |
 | [cookie](#cookie)                                        | `object`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/cookie")                                     |
 | [enable\_auth\_token\_header](#enable_auth_token_header) | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-enable_auth_token_header "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/enable_auth_token_header") |
 | [issuer](#issuer)                                        | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-issuer "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/issuer")                                     |
 | [lifespan](#lifespan)                                    | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-lifespan "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/lifespan")                                 |
+| [limit](#limit)                                          | `integer` | Optional | cannot be null | [Config](config-properties-session-properties-limit "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/limit")                                       |
+| [show\_on\_profile](#show_on_profile)                    | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-show_on_profile "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/show_on_profile")                   |
 | [server\_side](#server_side)                             | `object`  | Required | cannot be null | [Config](config-properties-session-properties-server_side "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/server_side")                           |
+
+## allow\_revocation
+
+`allow_revocation` allows users to revoke their own sessions.
+
+`allow_revocation`
+
+* is optional
+
+* cannot be null
+
+### allow\_revocation Type
+
+`boolean`
+
+### allow\_revocation Default Value
+
+The default value is:
+
+```json
+true
+```
 
 ## audience
 
@@ -33,6 +60,50 @@ If not set, it defaults to the value of the`webauthn.relying_party.id` configura
 ### audience Type
 
 `string[]`
+
+## acquire\_ip\_address
+
+`acquire_ip_address` stores the user's IP address in the database.
+
+`acquire_ip_address`
+
+* is optional
+
+* cannot be null
+
+### acquire\_ip\_address Type
+
+`boolean`
+
+### acquire\_ip\_address Default Value
+
+The default value is:
+
+```json
+true
+```
+
+## acquire\_user\_agent
+
+`acquire_user_agent` stores the user's user agent in the database.
+
+`acquire_user_agent`
+
+* is optional
+
+* cannot be null
+
+### acquire\_user\_agent Type
+
+`boolean`
+
+### acquire\_user\_agent Default Value
+
+The default value is:
+
+```json
+true
+```
 
 ## cookie
 
@@ -103,8 +174,54 @@ The default value is:
 "12h"
 ```
 
+## limit
+
+`limit` determines the maximum number of server-side sessions a user can have. When the limit is exceeded,
+older sessions are invalidated.
+
+`limit`
+
+* is optional
+
+* cannot be null
+
+### limit Type
+
+`integer`
+
+### limit Default Value
+
+The default value is:
+
+```json
+5
+```
+
+## show\_on\_profile
+
+`show_on_profile` indicates that the sessions should be listed on the profile.
+
+`show_on_profile`
+
+* is optional
+
+* cannot be null
+
+### show\_on\_profile Type
+
+`boolean`
+
+### show\_on\_profile Default Value
+
+The default value is:
+
+```json
+true
+```
+
 ## server\_side
 
+Deprecated. Use settings in parent object.
 `server_side` contains configuration for server-side sessions.
 
 `server_side`
