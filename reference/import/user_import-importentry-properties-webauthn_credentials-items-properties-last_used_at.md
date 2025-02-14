@@ -1,6 +1,6 @@
 ## Version
 
-`v1.3.3-beta`
+`v1.4.0`
 
 
 ## last\_used\_at Type
