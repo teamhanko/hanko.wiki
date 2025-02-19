@@ -1,6 +1,6 @@
 ## Version
 
-`v1.4.1`
+`v1.4.2`
 
 
 ## acquire\_ip\_address Type
