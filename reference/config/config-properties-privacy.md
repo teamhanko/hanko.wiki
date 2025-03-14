@@ -1,0 +1,45 @@
+## Version
+
+`v1.5.0`
+
+
+## privacy Type
+
+`object` ([privacy](config-properties-privacy))
+
+# privacy Properties
+
+| Property                                                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                |
+| :-------------------------------------------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [show\_account\_existence\_hints](#show_account_existence_hints)      | `boolean` | Optional | cannot be null | [Config](config-properties-privacy-properties-show_account_existence_hints "https://github.com/teamhanko/hanko/backend/config/config#/properties/privacy/properties/show_account_existence_hints")     |
+| [only\_show\_actual\_login\_methods](#only_show_actual_login_methods) | `boolean` | Optional | cannot be null | [Config](config-properties-privacy-properties-only_show_actual_login_methods "https://github.com/teamhanko/hanko/backend/config/config#/properties/privacy/properties/only_show_actual_login_methods") |
+
+## show\_account\_existence\_hints
+
+`show_account_existence_hints` determines whether the user should get a user-friendly response rather than a privacy protecting one. E.g. on sign-up, when enabled the user will get "user already exists" response.
+It only has an effect when emails are enabled.
+
+`show_account_existence_hints`
+
+* is optional
+
+* cannot be null
+
+### show\_account\_existence\_hints Type
+
+`boolean`
+
+## only\_show\_actual\_login\_methods
+
+`only_show_actual_login_methods` determines whether the user will only be prompted with his configured login methods.
+It only has an effect when emails are enabled, can be used for authentication and passwords are enabled.
+
+`only_show_actual_login_methods`
+
+* is optional
+
+* cannot be null
+
+### only\_show\_actual\_login\_methods Type
+
+`boolean`

@@ -1,6 +1,6 @@
 ## Version
 
-`v1.4.3`
+`v1.5.0`
 
 
 ## log\_health\_and\_metrics Type

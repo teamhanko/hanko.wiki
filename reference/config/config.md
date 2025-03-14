@@ -1,6 +1,6 @@
 ## Version
 
-`v1.4.3`
+`v1.5.0`
 
 
 ## Config Type
@@ -36,6 +36,7 @@
 | [username](#username)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-username "https://github.com/teamhanko/hanko/backend/config/config#/properties/username")                                                                   |
 | [webauthn](#webauthn)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-webauthn "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn")                                                                   |
 | [webhooks](#webhooks)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-webhooks "https://github.com/teamhanko/hanko/backend/config/config#/properties/webhooks")                                                                   |
+| [privacy](#privacy)                                                                          | `object`  | Required | cannot be null | [Config](config-properties-privacy "https://github.com/teamhanko/hanko/backend/config/config#/properties/privacy")                                                                     |
 
 ## account
 
@@ -400,3 +401,17 @@ providers.
 ### webhooks Type
 
 `object` ([webhooks](config-properties-webhooks))
+
+## privacy
+
+`privacy` configures privacy settings
+
+`privacy`
+
+* is required
+
+* cannot be null
+
+### privacy Type
+
+`object` ([privacy](config-properties-privacy))
