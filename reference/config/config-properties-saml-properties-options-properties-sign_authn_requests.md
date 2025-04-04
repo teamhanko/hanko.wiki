@@ -1,6 +1,6 @@
 ## Version
 
-`v1.5.1`
+`v1.5.2`
 
 
 ## sign\_authn\_requests Type

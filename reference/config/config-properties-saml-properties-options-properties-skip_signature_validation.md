@@ -1,6 +1,6 @@
 ## Version
 
-`v1.5.1`
+`v1.5.2`
 
 
 ## skip\_signature\_validation Type
