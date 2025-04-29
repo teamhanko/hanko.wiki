@@ -1,6 +1,6 @@
 ## Version
 
-`v1.5.2`
+`v2.0.0`
 
 
 ## email\_delivery Type
