@@ -1,6 +1,6 @@
 ## Version
 
-`v2.0.0`
+`v2.1.0`
 
 
 ## convert\_legacy\_config Type
