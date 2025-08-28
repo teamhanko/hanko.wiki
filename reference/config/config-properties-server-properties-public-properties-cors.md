@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## cors Type
@@ -61,3 +61,11 @@ Optional. Default value is `false`.
 ### unsafe\_wildcard\_origin\_allowed Type
 
 `boolean` ([unsafe\_wildcard\_origin\_allowed](config-properties-server-properties-public-properties-cors-properties-unsafe_wildcard_origin_allowed))
+
+### unsafe\_wildcard\_origin\_allowed Default Value
+
+The default value is:
+
+```json
+false
+```

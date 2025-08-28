@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## username Type
@@ -79,6 +79,14 @@ Usernames can contain letters (a-z,A-Z), numbers (0-9), and underscores.
 ### enabled Type
 
 `boolean`
+
+### enabled Default Value
+
+The default value is:
+
+```json
+false
+```
 
 ## max\_length
 

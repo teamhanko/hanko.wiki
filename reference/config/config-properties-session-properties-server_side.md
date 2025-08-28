@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## server\_side Type
@@ -29,6 +29,14 @@ NOTE: When enabled the session endpoint must be used in order to check if a sess
 ### enabled Type
 
 `boolean`
+
+### enabled Default Value
+
+The default value is:
+
+```json
+false
+```
 
 ## limit
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## additionalProperties Type
@@ -40,6 +40,14 @@ email address of the third party provider account.
 ### allow\_linking Type
 
 `boolean`
+
+### allow\_linking Default Value
+
+The default value is:
+
+```json
+false
+```
 
 ## attribute\_mapping
 
@@ -152,6 +160,14 @@ Required if the provider is `enabled`.
 ### enabled Type
 
 `boolean`
+
+### enabled Default Value
+
+The default value is:
+
+```json
+false
+```
 
 ## scopes
 

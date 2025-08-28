@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## privacy Type
@@ -29,6 +29,14 @@ It only has an effect when emails are enabled.
 
 `boolean`
 
+### show\_account\_existence\_hints Default Value
+
+The default value is:
+
+```json
+false
+```
+
 ## only\_show\_actual\_login\_methods
 
 `only_show_actual_login_methods` determines whether the user will only be prompted with his configured login methods.
@@ -43,3 +51,11 @@ It only has an effect when emails are enabled, can be used for authentication an
 ### only\_show\_actual\_login\_methods Type
 
 `boolean`
+
+### only\_show\_actual\_login\_methods Default Value
+
+The default value is:
+
+```json
+false
+```

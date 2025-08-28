@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## session Type
@@ -135,6 +135,14 @@ run on different domains.
 ### enable\_auth\_token\_header Type
 
 `boolean`
+
+### enable\_auth\_token\_header Default Value
+
+The default value is:
+
+```json
+false
+```
 
 ## issuer
 

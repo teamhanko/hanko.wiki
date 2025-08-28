@@ -1,8 +1,16 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## allow\_missing\_attributes Type
 
 `boolean`
+
+## allow\_missing\_attributes Default Value
+
+The default value is:
+
+```json
+false
+```

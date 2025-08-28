@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## Config Type
@@ -82,6 +82,14 @@ used.
 
 `boolean`
 
+### convert\_legacy\_config Default Value
+
+The default value is:
+
+```json
+false
+```
+
 ## convert\_legacy\_server\_side\_session\_config
 
 `covert_legacy_session_config`, if set to `true`, automatically copies the set of deprecated server-side session
@@ -133,6 +141,14 @@ true
 ### debug Type
 
 `boolean`
+
+### debug Default Value
+
+The default value is:
+
+```json
+false
+```
 
 ## email
 

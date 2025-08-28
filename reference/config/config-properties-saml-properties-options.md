@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## options Type
@@ -53,6 +53,14 @@ true
 
 `boolean`
 
+### force\_login Default Value
+
+The default value is:
+
+```json
+false
+```
+
 ## validate\_encryption\_cert
 
 `validate_encryption_cert` determines whether the certificate used for the encryption of the IdP responses should
@@ -91,6 +99,14 @@ should be skipped.
 
 `boolean`
 
+### skip\_signature\_validation Default Value
+
+The default value is:
+
+```json
+false
+```
+
 ## allow\_missing\_attributes
 
 `allow_missing_attributes` determines whether missing attributes are allowed (e.g. the IdP specifies a phone
@@ -105,3 +121,11 @@ attribute in the metadata but does not send it with a SAML Assertion Response).
 ### allow\_missing\_attributes Type
 
 `boolean`
+
+### allow\_missing\_attributes Default Value
+
+The default value is:
+
+```json
+false
+```

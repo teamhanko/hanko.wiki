@@ -1,8 +1,16 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## convert\_legacy\_config Type
 
 `boolean`
+
+## convert\_legacy\_config Default Value
+
+The default value is:
+
+```json
+false
+```

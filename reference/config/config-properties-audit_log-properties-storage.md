@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## storage Type
@@ -26,3 +26,11 @@
 ### enabled Type
 
 `boolean`
+
+### enabled Default Value
+
+The default value is:
+
+```json
+false
+```

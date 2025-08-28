@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## webhooks Type
@@ -30,6 +30,14 @@
 
 `boolean`
 
+### allow\_time\_expiration Default Value
+
+The default value is:
+
+```json
+false
+```
+
 ## enabled
 
 `enabled` enables the webhook feature.
@@ -43,6 +51,14 @@
 ### enabled Type
 
 `boolean`
+
+### enabled Default Value
+
+The default value is:
+
+```json
+false
+```
 
 ## hooks
 

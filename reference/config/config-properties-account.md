@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.0`
+`v2.1.1`
 
 
 ## account Type
@@ -27,6 +27,14 @@
 ### allow\_deletion Type
 
 `boolean`
+
+### allow\_deletion Default Value
+
+The default value is:
+
+```json
+false
+```
 
 ## allow\_signup
 
