@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.1`
+`v2.1.2`
 
 
 ## only\_show\_actual\_login\_methods Type
