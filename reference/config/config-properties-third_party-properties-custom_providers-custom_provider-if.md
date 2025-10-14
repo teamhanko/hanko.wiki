@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## if Type
@@ -9,9 +9,9 @@ unknown
 
 # if Properties
 
-| Property            | Type   | Required | Nullable       | Defined by                                                                                                                                                                                                                                                             |
-| :------------------ | :----- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled) | Merged | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-if-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/if/properties/enabled") |
+| Property            | Type   | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                |
+| :------------------ | :----- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [enabled](#enabled) | Merged | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-if-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/if/properties/enabled") |
 
 ## enabled
 

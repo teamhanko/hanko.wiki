@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## google Type
@@ -9,12 +9,13 @@
 
 # google Properties
 
-| Property                         | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                        |
-| :------------------------------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [allow\_linking](#allow_linking) | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-allow_linking "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers/properties/google/properties/allow_linking") |
-| [client\_id](#client_id)         | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-client_id "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers/properties/google/properties/client_id")         |
-| [enabled](#enabled)              | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers/properties/google/properties/enabled")             |
-| [secret](#secret)                | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-secret "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/providers/properties/google/properties/secret")               |
+| Property                         | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                           |
+| :------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [allow\_linking](#allow_linking) | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-allow_linking "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/google/properties/allow_linking") |
+| [client\_id](#client_id)         | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-client_id "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/google/properties/client_id")         |
+| [enabled](#enabled)              | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/google/properties/enabled")             |
+| [prompt](#prompt)                | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-prompt "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/google/properties/prompt")               |
+| [secret](#secret)                | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3-properties-secret "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/google/properties/secret")               |
 
 ## allow\_linking
 
@@ -69,6 +70,35 @@ The default value is:
 
 ```json
 false
+```
+
+## prompt
+
+`prompt` specifies whether the Authorization Server prompts the End-User for reauthentication and consent.
+Possible values are:
+
+* login
+* none
+* consent
+* select\_account
+  Please note that not all providers support all values. Check the corresponding docs of the provider for supported values.
+
+`prompt`
+
+* is optional
+
+* cannot be null
+
+### prompt Type
+
+`string`
+
+### prompt Default Value
+
+The default value is:
+
+```json
+"consent"
 ```
 
 ## secret

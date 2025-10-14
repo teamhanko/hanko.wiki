@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## console\_output Type
@@ -9,10 +9,10 @@
 
 # console\_output Properties
 
-| Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                          |
-| :------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [enabled](#enabled) | `boolean` | Optional | cannot be null | [Config](config-properties-audit_log-properties-console_output-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/audit_log/properties/console_output/properties/enabled") |
-| [output](#output)   | `string`  | Optional | cannot be null | [Config](config-properties-audit_log-properties-console_output-properties-output "https://github.com/teamhanko/hanko/backend/config/config#/properties/audit_log/properties/console_output/properties/output")   |
+| Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                             |
+| :------------------ | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled) | `boolean` | Optional | cannot be null | [Config](config-properties-audit_log-properties-console_output-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/audit_log/properties/console_output/properties/enabled") |
+| [output](#output)   | `string`  | Optional | cannot be null | [Config](config-properties-audit_log-properties-console_output-properties-output "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/audit_log/properties/console_output/properties/output")   |
 
 ## enabled
 

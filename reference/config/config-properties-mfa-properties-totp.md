@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## totp Type
@@ -9,9 +9,9 @@
 
 # totp Properties
 
-| Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                          |
-| :------------------ | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled) | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-totp-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/totp/properties/enabled") |
+| Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                             |
+| :------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled) | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-totp-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/totp/properties/enabled") |
 
 ## enabled
 

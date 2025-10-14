@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## redis\_config Type
@@ -9,10 +9,10 @@
 
 # redis\_config Properties
 
-| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                              |
-| :-------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [address](#address)   | `string` | Required | cannot be null | [Config](config-properties-rate_limiter-properties-redis_config-properties-address "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/redis_config/properties/address")   |
-| [password](#password) | `string` | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-redis_config-properties-password "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/redis_config/properties/password") |
+| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                 |
+| :-------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [address](#address)   | `string` | Required | cannot be null | [Config](config-properties-rate_limiter-properties-redis_config-properties-address "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/redis_config/properties/address")   |
+| [password](#password) | `string` | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-redis_config-properties-password "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/redis_config/properties/password") |
 
 ## address
 

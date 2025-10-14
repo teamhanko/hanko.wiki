@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## emails Type
@@ -9,10 +9,10 @@
 
 # emails Properties
 
-| Property                                         | Type      | Required | Nullable       | Defined by                                                                                                                                                                          |
-| :----------------------------------------------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [require\_verification](#require_verification)   | `boolean` | Optional | cannot be null | [Config](config-properties-emails-properties-require_verification "https://github.com/teamhanko/hanko/backend/config/config#/properties/emails/properties/require_verification") |
-| [max\_num\_of\_addresses](#max_num_of_addresses) | `integer` | Optional | cannot be null | [Config](config-properties-emails-properties-max_num_of_addresses "https://github.com/teamhanko/hanko/backend/config/config#/properties/emails/properties/max_num_of_addresses") |
+| Property                                         | Type      | Required | Nullable       | Defined by                                                                                                                                                                             |
+| :----------------------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [require\_verification](#require_verification)   | `boolean` | Optional | cannot be null | [Config](config-properties-emails-properties-require_verification "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/emails/properties/require_verification") |
+| [max\_num\_of\_addresses](#max_num_of_addresses) | `integer` | Optional | cannot be null | [Config](config-properties-emails-properties-max_num_of_addresses "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/emails/properties/max_num_of_addresses") |
 
 ## require\_verification
 

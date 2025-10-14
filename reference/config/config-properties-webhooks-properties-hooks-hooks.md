@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## items Type
@@ -9,10 +9,10 @@
 
 # items Properties
 
-| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                    |
-| :-------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [callback](#callback) | `string` | Optional | cannot be null | [Config](config-properties-webhooks-properties-hooks-hooks-properties-callback "https://github.com/teamhanko/hanko/backend/config/config#/properties/webhooks/properties/hooks/items/properties/callback") |
-| [events](#events)     | `array`  | Optional | cannot be null | [Config](config-properties-webhooks-properties-hooks-hooks-properties-events "https://github.com/teamhanko/hanko/backend/config/config#/properties/webhooks/properties/hooks/items/properties/events")     |
+| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                       |
+| :-------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [callback](#callback) | `string` | Optional | cannot be null | [Config](config-properties-webhooks-properties-hooks-hooks-properties-callback "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webhooks/properties/hooks/items/properties/callback") |
+| [events](#events)     | `array`  | Optional | cannot be null | [Config](config-properties-webhooks-properties-hooks-hooks-properties-events "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webhooks/properties/hooks/items/properties/events")     |
 
 ## callback
 

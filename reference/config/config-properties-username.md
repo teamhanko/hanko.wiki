@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## username Type
@@ -9,15 +9,15 @@
 
 # username Properties
 
-| Property                                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                                    |
-| :----------------------------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [acquire\_on\_login](#acquire_on_login)                | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/config/config#/properties/username/properties/acquire_on_login")               |
-| [acquire\_on\_registration](#acquire_on_registration)  | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/config/config#/properties/username/properties/acquire_on_registration") |
-| [enabled](#enabled)                                    | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/username/properties/enabled")                                 |
-| [max\_length](#max_length)                             | `integer` | Optional | cannot be null | [Config](config-properties-username-properties-max_length "https://github.com/teamhanko/hanko/backend/config/config#/properties/username/properties/max_length")                           |
-| [min\_length](#min_length)                             | `integer` | Optional | cannot be null | [Config](config-properties-username-properties-min_length "https://github.com/teamhanko/hanko/backend/config/config#/properties/username/properties/min_length")                           |
-| [optional](#optional)                                  | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-optional "https://github.com/teamhanko/hanko/backend/config/config#/properties/username/properties/optional")                               |
-| [use\_as\_login\_identifier](#use_as_login_identifier) | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-use_as_login_identifier "https://github.com/teamhanko/hanko/backend/config/config#/properties/username/properties/use_as_login_identifier") |
+| Property                                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                                       |
+| :----------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [acquire\_on\_login](#acquire_on_login)                | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/username/properties/acquire_on_login")               |
+| [acquire\_on\_registration](#acquire_on_registration)  | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/username/properties/acquire_on_registration") |
+| [enabled](#enabled)                                    | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/username/properties/enabled")                                 |
+| [max\_length](#max_length)                             | `integer` | Optional | cannot be null | [Config](config-properties-username-properties-max_length "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/username/properties/max_length")                           |
+| [min\_length](#min_length)                             | `integer` | Optional | cannot be null | [Config](config-properties-username-properties-min_length "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/username/properties/min_length")                           |
+| [optional](#optional)                                  | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-optional "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/username/properties/optional")                               |
+| [use\_as\_login\_identifier](#use_as_login_identifier) | `boolean` | Optional | cannot be null | [Config](config-properties-username-properties-use_as_login_identifier "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/username/properties/use_as_login_identifier") |
 
 ## acquire\_on\_login
 

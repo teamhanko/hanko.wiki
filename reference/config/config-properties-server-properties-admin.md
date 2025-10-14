@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## admin Type
@@ -9,10 +9,10 @@
 
 # admin Properties
 
-| Property            | Type     | Required | Nullable       | Defined by                                                                                                                                                                                  |
-| :------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [address](#address) | `string` | Optional | cannot be null | [Config](config-properties-server-properties-admin-properties-address "https://github.com/teamhanko/hanko/backend/config/config#/properties/server/properties/admin/properties/address") |
-| [cors](#cors)       | `object` | Optional | cannot be null | [Config](config-properties-server-properties-admin-properties-cors "https://github.com/teamhanko/hanko/backend/config/config#/properties/server/properties/admin/properties/cors")       |
+| Property            | Type     | Required | Nullable       | Defined by                                                                                                                                                                                     |
+| :------------------ | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [address](#address) | `string` | Optional | cannot be null | [Config](config-properties-server-properties-admin-properties-address "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/server/properties/admin/properties/address") |
+| [cors](#cors)       | `object` | Optional | cannot be null | [Config](config-properties-server-properties-admin-properties-cors "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/server/properties/admin/properties/cors")       |
 
 ## address
 

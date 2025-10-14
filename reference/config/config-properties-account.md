@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## account Type
@@ -9,10 +9,10 @@
 
 # account Properties
 
-| Property                           | Type      | Required | Nullable       | Defined by                                                                                                                                                                |
-| :--------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [allow\_deletion](#allow_deletion) | `boolean` | Optional | cannot be null | [Config](config-properties-account-properties-allow_deletion "https://github.com/teamhanko/hanko/backend/config/config#/properties/account/properties/allow_deletion") |
-| [allow\_signup](#allow_signup)     | `boolean` | Optional | cannot be null | [Config](config-properties-account-properties-allow_signup "https://github.com/teamhanko/hanko/backend/config/config#/properties/account/properties/allow_signup")     |
+| Property                           | Type      | Required | Nullable       | Defined by                                                                                                                                                                   |
+| :--------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [allow\_deletion](#allow_deletion) | `boolean` | Optional | cannot be null | [Config](config-properties-account-properties-allow_deletion "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/account/properties/allow_deletion") |
+| [allow\_signup](#allow_signup)     | `boolean` | Optional | cannot be null | [Config](config-properties-account-properties-allow_signup "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/account/properties/allow_signup")     |
 
 ## allow\_deletion
 

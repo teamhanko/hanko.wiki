@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## cors Type
@@ -9,10 +9,10 @@
 
 # cors Properties
 
-| Property                                                             | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                  |
-| :------------------------------------------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [allow\_origins](#allow_origins)                                     | `array`   | Optional | cannot be null | [Config](config-properties-server-properties-public-properties-cors-properties-allow_origins "https://github.com/teamhanko/hanko/backend/config/config#/properties/server/properties/public/properties/cors/properties/allow_origins")                                   |
-| [unsafe\_wildcard\_origin\_allowed](#unsafe_wildcard_origin_allowed) | `boolean` | Optional | cannot be null | [Config](config-properties-server-properties-public-properties-cors-properties-unsafe_wildcard_origin_allowed "https://github.com/teamhanko/hanko/backend/config/config#/properties/server/properties/public/properties/cors/properties/unsafe_wildcard_origin_allowed") |
+| Property                                                             | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                     |
+| :------------------------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [allow\_origins](#allow_origins)                                     | `array`   | Optional | cannot be null | [Config](config-properties-server-properties-public-properties-cors-properties-allow_origins "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/server/properties/public/properties/cors/properties/allow_origins")                                   |
+| [unsafe\_wildcard\_origin\_allowed](#unsafe_wildcard_origin_allowed) | `boolean` | Optional | cannot be null | [Config](config-properties-server-properties-public-properties-cors-properties-unsafe_wildcard_origin_allowed "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/server/properties/public/properties/cors/properties/unsafe_wildcard_origin_allowed") |
 
 ## allow\_origins
 

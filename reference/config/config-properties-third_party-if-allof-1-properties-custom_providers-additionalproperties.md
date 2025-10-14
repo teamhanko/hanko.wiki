@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## additionalProperties Type
@@ -9,9 +9,9 @@ unknown
 
 # additionalProperties Properties
 
-| Property            | Type   | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                  |
-| :------------------ | :----- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [enabled](#enabled) | Merged | Optional | cannot be null | [Config](config-properties-third_party-if-allof-1-properties-custom_providers-additionalproperties-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/if/allOf/1/properties/custom_providers/additionalProperties/properties/enabled") |
+| Property            | Type   | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                     |
+| :------------------ | :----- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled) | Merged | Optional | cannot be null | [Config](config-properties-third_party-if-allof-1-properties-custom_providers-additionalproperties-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/if/allOf/1/properties/custom_providers/additionalProperties/properties/enabled") |
 
 ## enabled
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## webhooks Type
@@ -9,11 +9,11 @@
 
 # webhooks Properties
 
-| Property                                          | Type      | Required | Nullable       | Defined by                                                                                                                                                                                |
-| :------------------------------------------------ | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [allow\_time\_expiration](#allow_time_expiration) | `boolean` | Optional | cannot be null | [Config](config-properties-webhooks-properties-allow_time_expiration "https://github.com/teamhanko/hanko/backend/config/config#/properties/webhooks/properties/allow_time_expiration") |
-| [enabled](#enabled)                               | `boolean` | Optional | cannot be null | [Config](config-properties-webhooks-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/webhooks/properties/enabled")                             |
-| [hooks](#hooks)                                   | `array`   | Optional | cannot be null | [Config](config-properties-webhooks-properties-hooks "https://github.com/teamhanko/hanko/backend/config/config#/properties/webhooks/properties/hooks")                                 |
+| Property                                          | Type      | Required | Nullable       | Defined by                                                                                                                                                                                   |
+| :------------------------------------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [allow\_time\_expiration](#allow_time_expiration) | `boolean` | Optional | cannot be null | [Config](config-properties-webhooks-properties-allow_time_expiration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webhooks/properties/allow_time_expiration") |
+| [enabled](#enabled)                               | `boolean` | Optional | cannot be null | [Config](config-properties-webhooks-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webhooks/properties/enabled")                             |
+| [hooks](#hooks)                                   | `array`   | Optional | cannot be null | [Config](config-properties-webhooks-properties-hooks "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webhooks/properties/hooks")                                 |
 
 ## allow\_time\_expiration
 

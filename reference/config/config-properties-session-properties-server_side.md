@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## server\_side Type
@@ -9,10 +9,10 @@
 
 # server\_side Properties
 
-| Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                |
-| :------------------ | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled) | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-server_side-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/server_side/properties/enabled") |
-| [limit](#limit)     | `integer` | Optional | cannot be null | [Config](config-properties-session-properties-server_side-properties-limit "https://github.com/teamhanko/hanko/backend/config/config#/properties/session/properties/server_side/properties/limit")     |
+| Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                   |
+| :------------------ | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled) | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-server_side-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/server_side/properties/enabled") |
+| [limit](#limit)     | `integer` | Optional | cannot be null | [Config](config-properties-session-properties-server_side-properties-limit "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/server_side/properties/limit")     |
 
 ## enabled
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## privacy Type
@@ -9,10 +9,10 @@
 
 # privacy Properties
 
-| Property                                                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                |
-| :-------------------------------------------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [show\_account\_existence\_hints](#show_account_existence_hints)      | `boolean` | Optional | cannot be null | [Config](config-properties-privacy-properties-show_account_existence_hints "https://github.com/teamhanko/hanko/backend/config/config#/properties/privacy/properties/show_account_existence_hints")     |
-| [only\_show\_actual\_login\_methods](#only_show_actual_login_methods) | `boolean` | Optional | cannot be null | [Config](config-properties-privacy-properties-only_show_actual_login_methods "https://github.com/teamhanko/hanko/backend/config/config#/properties/privacy/properties/only_show_actual_login_methods") |
+| Property                                                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                   |
+| :-------------------------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [show\_account\_existence\_hints](#show_account_existence_hints)      | `boolean` | Optional | cannot be null | [Config](config-properties-privacy-properties-show_account_existence_hints "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/privacy/properties/show_account_existence_hints")     |
+| [only\_show\_actual\_login\_methods](#only_show_actual_login_methods) | `boolean` | Optional | cannot be null | [Config](config-properties-privacy-properties-only_show_actual_login_methods "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/privacy/properties/only_show_actual_login_methods") |
 
 ## show\_account\_existence\_hints
 

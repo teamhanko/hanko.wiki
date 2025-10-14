@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## timeouts Type
@@ -9,10 +9,10 @@
 
 # timeouts Properties
 
-| Property                      | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                      |
-| :---------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [registration](#registration) | `integer` | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeouts-properties-registration "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn/properties/timeouts/properties/registration") |
-| [login](#login)               | `integer` | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeouts-properties-login "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn/properties/timeouts/properties/login")               |
+| Property                      | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                         |
+| :---------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [registration](#registration) | `integer` | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeouts-properties-registration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/timeouts/properties/registration") |
+| [login](#login)               | `integer` | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeouts-properties-login "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/timeouts/properties/login")               |
 
 ## registration
 

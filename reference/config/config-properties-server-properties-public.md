@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## public Type
@@ -9,10 +9,10 @@
 
 # public Properties
 
-| Property            | Type     | Required | Nullable       | Defined by                                                                                                                                                                                    |
-| :------------------ | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [address](#address) | `string` | Optional | cannot be null | [Config](config-properties-server-properties-public-properties-address "https://github.com/teamhanko/hanko/backend/config/config#/properties/server/properties/public/properties/address") |
-| [cors](#cors)       | `object` | Optional | cannot be null | [Config](config-properties-server-properties-public-properties-cors "https://github.com/teamhanko/hanko/backend/config/config#/properties/server/properties/public/properties/cors")       |
+| Property            | Type     | Required | Nullable       | Defined by                                                                                                                                                                                       |
+| :------------------ | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [address](#address) | `string` | Optional | cannot be null | [Config](config-properties-server-properties-public-properties-address "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/server/properties/public/properties/address") |
+| [cors](#cors)       | `object` | Optional | cannot be null | [Config](config-properties-server-properties-public-properties-cors "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/server/properties/public/properties/cors")       |
 
 ## address
 

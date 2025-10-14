@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## service Type
@@ -9,9 +9,9 @@
 
 # service Properties
 
-| Property      | Type     | Required | Nullable       | Defined by                                                                                                                                            |
-| :------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [name](#name) | `string` | Optional | cannot be null | [Config](config-properties-service-properties-name "https://github.com/teamhanko/hanko/backend/config/config#/properties/service/properties/name") |
+| Property      | Type     | Required | Nullable       | Defined by                                                                                                                                               |
+| :------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [name](#name) | `string` | Optional | cannot be null | [Config](config-properties-service-properties-name "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/service/properties/name") |
 
 ## name
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## webauthn Type
@@ -9,12 +9,12 @@
 
 # webauthn Properties
 
-| Property                                 | Type      | Required | Nullable       | Defined by                                                                                                                                                                        |
-| :--------------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [relying\_party](#relying_party)         | `object`  | Optional | cannot be null | [Config](config-properties-webauthn-properties-relying_party "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn/properties/relying_party")         |
-| [timeout](#timeout)                      | `integer` | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeout "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn/properties/timeout")                     |
-| [timeouts](#timeouts)                    | `object`  | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeouts "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn/properties/timeouts")                   |
-| [user\_verification](#user_verification) | `string`  | Optional | cannot be null | [Config](config-properties-webauthn-properties-user_verification "https://github.com/teamhanko/hanko/backend/config/config#/properties/webauthn/properties/user_verification") |
+| Property                                 | Type      | Required | Nullable       | Defined by                                                                                                                                                                           |
+| :--------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [relying\_party](#relying_party)         | `object`  | Optional | cannot be null | [Config](config-properties-webauthn-properties-relying_party "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/relying_party")         |
+| [timeout](#timeout)                      | `integer` | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeout "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/timeout")                     |
+| [timeouts](#timeouts)                    | `object`  | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeouts "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/timeouts")                   |
+| [user\_verification](#user_verification) | `string`  | Optional | cannot be null | [Config](config-properties-webauthn-properties-user_verification "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/user_verification") |
 
 ## relying\_party
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## storage Type
@@ -9,9 +9,9 @@
 
 # storage Properties
 
-| Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                            |
-| :------------------ | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled) | `boolean` | Optional | cannot be null | [Config](config-properties-audit_log-properties-storage-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/audit_log/properties/storage/properties/enabled") |
+| Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                               |
+| :------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled) | `boolean` | Optional | cannot be null | [Config](config-properties-audit_log-properties-storage-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/audit_log/properties/storage/properties/enabled") |
 
 ## enabled
 

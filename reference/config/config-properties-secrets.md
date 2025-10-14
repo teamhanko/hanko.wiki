@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## secrets Type
@@ -9,9 +9,9 @@
 
 # secrets Properties
 
-| Property      | Type    | Required | Nullable       | Defined by                                                                                                                                            |
-| :------------ | :------ | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [keys](#keys) | `array` | Optional | cannot be null | [Config](config-properties-secrets-properties-keys "https://github.com/teamhanko/hanko/backend/config/config#/properties/secrets/properties/keys") |
+| Property      | Type    | Required | Nullable       | Defined by                                                                                                                                               |
+| :------------ | :------ | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [keys](#keys) | `array` | Optional | cannot be null | [Config](config-properties-secrets-properties-keys "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/keys") |
 
 ## keys
 

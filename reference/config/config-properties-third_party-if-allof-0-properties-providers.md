@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## providers Type
@@ -9,9 +9,9 @@
 
 # providers Properties
 
-| Property | Type          | Required | Nullable       | Defined by                                                                                                                                                                                                                             |
-| :------- | :------------ | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `^.*`    | Not specified | Optional | cannot be null | [Config](config-properties-third_party-if-allof-0-properties-providers-patternproperties- "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/if/allOf/0/properties/providers/patternProperties/^.*") |
+| Property | Type          | Required | Nullable       | Defined by                                                                                                                                                                                                                                |
+| :------- | :------------ | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `^.*`    | Not specified | Optional | cannot be null | [Config](config-properties-third_party-if-allof-0-properties-providers-patternproperties- "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/if/allOf/0/properties/providers/patternProperties/^.*") |
 
 ## Pattern: `^.*`
 

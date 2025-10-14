@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## custom\_providers Type
@@ -9,9 +9,9 @@ unknown
 
 # custom\_providers Properties
 
-| Property              | Type          | Required | Nullable       | Defined by                                                                                                                                                                                                                                            |
-| :-------------------- | :------------ | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Additional Properties | Not specified | Optional | cannot be null | [Config](config-properties-third_party-if-allof-1-properties-custom_providers-additionalproperties "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/if/allOf/1/properties/custom_providers/additionalProperties") |
+| Property              | Type          | Required | Nullable       | Defined by                                                                                                                                                                                                                                               |
+| :-------------------- | :------------ | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Additional Properties | Not specified | Optional | cannot be null | [Config](config-properties-third_party-if-allof-1-properties-custom_providers-additionalproperties "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/if/allOf/1/properties/custom_providers/additionalProperties") |
 
 ## Additional Properties
 

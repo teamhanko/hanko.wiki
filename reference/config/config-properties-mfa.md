@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## mfa Type
@@ -9,17 +9,17 @@
 
 # mfa Properties
 
-| Property                                                 | Type      | Required | Nullable       | Defined by                                                                                                                                                                            |
-| :------------------------------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [acquire\_on\_login](#acquire_on_login)                  | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/acquire_on_login")                 |
-| [acquire\_on\_registration](#acquire_on_registration)    | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/acquire_on_registration")   |
-| [device\_trust\_cookie\_name](#device_trust_cookie_name) | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-device_trust_cookie_name "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/device_trust_cookie_name") |
-| [device\_trust\_duration](#device_trust_duration)        | `string`  | Required | cannot be null | [Config](config-properties-mfa-properties-device_trust_duration "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/device_trust_duration")       |
-| [device\_trust\_policy](#device_trust_policy)            | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-device_trust_policy "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/device_trust_policy")           |
-| [enabled](#enabled)                                      | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/enabled")                                   |
-| [optional](#optional)                                    | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-optional "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/optional")                                 |
-| [security\_keys](#security_keys)                         | `object`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/security_keys")                       |
-| [totp](#totp)                                            | `object`  | Optional | cannot be null | [Config](config-properties-mfa-properties-totp "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/totp")                                         |
+| Property                                                 | Type      | Required | Nullable       | Defined by                                                                                                                                                                               |
+| :------------------------------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [acquire\_on\_login](#acquire_on_login)                  | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/acquire_on_login")                 |
+| [acquire\_on\_registration](#acquire_on_registration)    | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/acquire_on_registration")   |
+| [device\_trust\_cookie\_name](#device_trust_cookie_name) | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-device_trust_cookie_name "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/device_trust_cookie_name") |
+| [device\_trust\_duration](#device_trust_duration)        | `string`  | Required | cannot be null | [Config](config-properties-mfa-properties-device_trust_duration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/device_trust_duration")       |
+| [device\_trust\_policy](#device_trust_policy)            | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-device_trust_policy "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/device_trust_policy")           |
+| [enabled](#enabled)                                      | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/enabled")                                   |
+| [optional](#optional)                                    | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-optional "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/optional")                                 |
+| [security\_keys](#security_keys)                         | `object`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys")                       |
+| [totp](#totp)                                            | `object`  | Optional | cannot be null | [Config](config-properties-mfa-properties-totp "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/totp")                                         |
 
 ## acquire\_on\_login
 

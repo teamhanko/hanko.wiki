@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## token\_limits Type
@@ -9,10 +9,10 @@
 
 # token\_limits Properties
 
-| Property              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                              |
-| :-------------------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [tokens](#tokens)     | `integer` | Required | cannot be null | [Config](config-properties-rate_limiter-properties-token_limits-properties-tokens "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/token_limits/properties/tokens")     |
-| [interval](#interval) | `string`  | Required | cannot be null | [Config](config-properties-rate_limiter-properties-token_limits-properties-interval "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/token_limits/properties/interval") |
+| Property              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                 |
+| :-------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [tokens](#tokens)     | `integer` | Required | cannot be null | [Config](config-properties-rate_limiter-properties-token_limits-properties-tokens "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/token_limits/properties/tokens")     |
+| [interval](#interval) | `string`  | Required | cannot be null | [Config](config-properties-rate_limiter-properties-token_limits-properties-interval "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/token_limits/properties/interval") |
 
 ## tokens
 

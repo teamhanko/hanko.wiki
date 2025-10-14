@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## passcode Type
@@ -9,9 +9,9 @@
 
 # passcode Properties
 
-| Property    | Type      | Required | Nullable       | Defined by                                                                                                                                            |
-| :---------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [ttl](#ttl) | `integer` | Optional | cannot be null | [Config](config-properties-passcode-properties-ttl "https://github.com/teamhanko/hanko/backend/config/config#/properties/passcode/properties/ttl") |
+| Property    | Type      | Required | Nullable       | Defined by                                                                                                                                               |
+| :---------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [ttl](#ttl) | `integer` | Optional | cannot be null | [Config](config-properties-passcode-properties-ttl "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passcode/properties/ttl") |
 
 ## ttl
 

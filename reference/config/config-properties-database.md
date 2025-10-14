@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## database Type
@@ -9,15 +9,15 @@
 
 # database Properties
 
-| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                      |
-| :-------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [database](#database) | `string` | Optional | cannot be null | [Config](config-properties-database-properties-database "https://github.com/teamhanko/hanko/backend/config/config#/properties/database/properties/database") |
-| [dialect](#dialect)   | `string` | Optional | cannot be null | [Config](config-properties-database-properties-dialect "https://github.com/teamhanko/hanko/backend/config/config#/properties/database/properties/dialect")   |
-| [host](#host)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-host "https://github.com/teamhanko/hanko/backend/config/config#/properties/database/properties/host")         |
-| [password](#password) | `string` | Optional | cannot be null | [Config](config-properties-database-properties-password "https://github.com/teamhanko/hanko/backend/config/config#/properties/database/properties/password") |
-| [port](#port)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-port "https://github.com/teamhanko/hanko/backend/config/config#/properties/database/properties/port")         |
-| [url](#url)           | `string` | Optional | cannot be null | [Config](config-properties-database-properties-url "https://github.com/teamhanko/hanko/backend/config/config#/properties/database/properties/url")           |
-| [user](#user)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-user "https://github.com/teamhanko/hanko/backend/config/config#/properties/database/properties/user")         |
+| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                         |
+| :-------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [database](#database) | `string` | Optional | cannot be null | [Config](config-properties-database-properties-database "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/database") |
+| [dialect](#dialect)   | `string` | Optional | cannot be null | [Config](config-properties-database-properties-dialect "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/dialect")   |
+| [host](#host)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-host "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/host")         |
+| [password](#password) | `string` | Optional | cannot be null | [Config](config-properties-database-properties-password "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/password") |
+| [port](#port)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-port "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/port")         |
+| [url](#url)           | `string` | Optional | cannot be null | [Config](config-properties-database-properties-url "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/url")           |
+| [user](#user)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-user "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/user")         |
 
 ## database
 

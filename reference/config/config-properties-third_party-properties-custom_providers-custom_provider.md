@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## additionalProperties Type
@@ -9,20 +9,21 @@
 
 # additionalProperties Properties
 
-| Property                                           | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                     |
-| :------------------------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [allow\_linking](#allow_linking)                   | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-allow_linking "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/allow_linking")                   |
-| [attribute\_mapping](#attribute_mapping)           | `object`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-attribute_mapping "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/attribute_mapping")           |
-| [authorization\_endpoint](#authorization_endpoint) | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-authorization_endpoint "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/authorization_endpoint") |
-| [issuer](#issuer)                                  | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-issuer "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/issuer")                                 |
-| [client\_id](#client_id)                           | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-client_id "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/client_id")                           |
-| [display\_name](#display_name)                     | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-display_name "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/display_name")                     |
-| [enabled](#enabled)                                | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/enabled")                               |
-| [scopes](#scopes)                                  | `array`   | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-scopes "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/scopes")                                 |
-| [secret](#secret)                                  | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-secret "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/secret")                                 |
-| [token\_endpoint](#token_endpoint)                 | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-token_endpoint "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/token_endpoint")                 |
-| [use\_discovery](#use_discovery)                   | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-use_discovery "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/use_discovery")                   |
-| [userinfo\_endpoint](#userinfo_endpoint)           | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-userinfo_endpoint "https://github.com/teamhanko/hanko/backend/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/userinfo_endpoint")           |
+| Property                                           | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                        |
+| :------------------------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [allow\_linking](#allow_linking)                   | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-allow_linking "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/allow_linking")                   |
+| [attribute\_mapping](#attribute_mapping)           | `object`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-attribute_mapping "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/attribute_mapping")           |
+| [authorization\_endpoint](#authorization_endpoint) | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-authorization_endpoint "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/authorization_endpoint") |
+| [issuer](#issuer)                                  | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-issuer "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/issuer")                                 |
+| [client\_id](#client_id)                           | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-client_id "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/client_id")                           |
+| [display\_name](#display_name)                     | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-display_name "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/display_name")                     |
+| [enabled](#enabled)                                | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/enabled")                               |
+| [prompt](#prompt)                                  | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-prompt "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/prompt")                                 |
+| [scopes](#scopes)                                  | `array`   | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-scopes "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/scopes")                                 |
+| [secret](#secret)                                  | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-secret "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/secret")                                 |
+| [token\_endpoint](#token_endpoint)                 | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-token_endpoint "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/token_endpoint")                 |
+| [use\_discovery](#use_discovery)                   | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-use_discovery "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/use_discovery")                   |
+| [userinfo\_endpoint](#userinfo_endpoint)           | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-userinfo_endpoint "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/userinfo_endpoint")           |
 
 ## allow\_linking
 
@@ -167,6 +168,35 @@ The default value is:
 
 ```json
 false
+```
+
+## prompt
+
+`prompt` specifies whether the Authorization Server prompts the End-User for reauthentication and consent.
+Possible values are:
+
+* login
+* none
+* consent
+* select\_account
+  Please note that not all providers support all values. Check the corresponding docs of the provider for supported values.
+
+`prompt`
+
+* is optional
+
+* cannot be null
+
+### prompt Type
+
+`string`
+
+### prompt Default Value
+
+The default value is:
+
+```json
+"consent"
 ```
 
 ## scopes

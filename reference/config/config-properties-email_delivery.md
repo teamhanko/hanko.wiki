@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## email\_delivery Type
@@ -9,12 +9,12 @@
 
 # email\_delivery Properties
 
-| Property                       | Type      | Required | Nullable       | Defined by                                                                                                                                                                          |
-| :----------------------------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled)            | `boolean` | Optional | cannot be null | [Config](config-properties-email_delivery-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/email_delivery/properties/enabled")           |
-| [from\_address](#from_address) | `string`  | Optional | cannot be null | [Config](config-properties-email_delivery-properties-from_address "https://github.com/teamhanko/hanko/backend/config/config#/properties/email_delivery/properties/from_address") |
-| [from\_name](#from_name)       | `string`  | Optional | cannot be null | [Config](config-properties-email_delivery-properties-from_name "https://github.com/teamhanko/hanko/backend/config/config#/properties/email_delivery/properties/from_name")       |
-| [smtp](#smtp)                  | `object`  | Optional | cannot be null | [Config](config-properties-email_delivery-properties-smtp "https://github.com/teamhanko/hanko/backend/config/config#/properties/email_delivery/properties/smtp")                 |
+| Property                       | Type      | Required | Nullable       | Defined by                                                                                                                                                                             |
+| :----------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled)            | `boolean` | Optional | cannot be null | [Config](config-properties-email_delivery-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery/properties/enabled")           |
+| [from\_address](#from_address) | `string`  | Optional | cannot be null | [Config](config-properties-email_delivery-properties-from_address "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery/properties/from_address") |
+| [from\_name](#from_name)       | `string`  | Optional | cannot be null | [Config](config-properties-email_delivery-properties-from_name "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery/properties/from_name")       |
+| [smtp](#smtp)                  | `object`  | Optional | cannot be null | [Config](config-properties-email_delivery-properties-smtp "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery/properties/smtp")                 |
 
 ## enabled
 

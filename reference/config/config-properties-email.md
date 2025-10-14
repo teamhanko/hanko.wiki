@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## email Type
@@ -9,18 +9,18 @@
 
 # email Properties
 
-| Property                                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                              |
-| :----------------------------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [acquire\_on\_login](#acquire_on_login)                | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/acquire_on_login")               |
-| [acquire\_on\_registration](#acquire_on_registration)  | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/acquire_on_registration") |
-| [enabled](#enabled)                                    | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/enabled")                                 |
-| [limit](#limit)                                        | `integer` | Optional | cannot be null | [Config](config-properties-email-properties-limit "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/limit")                                     |
-| [max\_length](#max_length)                             | `integer` | Optional | cannot be null | [Config](config-properties-email-properties-max_length "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/max_length")                           |
-| [optional](#optional)                                  | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-optional "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/optional")                               |
-| [passcode\_ttl](#passcode_ttl)                         | `integer` | Optional | cannot be null | [Config](config-properties-email-properties-passcode_ttl "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/passcode_ttl")                       |
-| [require\_verification](#require_verification)         | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-require_verification "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/require_verification")       |
-| [use\_as\_login\_identifier](#use_as_login_identifier) | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-use_as_login_identifier "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/use_as_login_identifier") |
-| [use\_for\_authentication](#use_for_authentication)    | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-use_for_authentication "https://github.com/teamhanko/hanko/backend/config/config#/properties/email/properties/use_for_authentication")   |
+| Property                                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                                 |
+| :----------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [acquire\_on\_login](#acquire_on_login)                | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/acquire_on_login")               |
+| [acquire\_on\_registration](#acquire_on_registration)  | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/acquire_on_registration") |
+| [enabled](#enabled)                                    | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/enabled")                                 |
+| [limit](#limit)                                        | `integer` | Optional | cannot be null | [Config](config-properties-email-properties-limit "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/limit")                                     |
+| [max\_length](#max_length)                             | `integer` | Optional | cannot be null | [Config](config-properties-email-properties-max_length "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/max_length")                           |
+| [optional](#optional)                                  | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-optional "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/optional")                               |
+| [passcode\_ttl](#passcode_ttl)                         | `integer` | Optional | cannot be null | [Config](config-properties-email-properties-passcode_ttl "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/passcode_ttl")                       |
+| [require\_verification](#require_verification)         | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-require_verification "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/require_verification")       |
+| [use\_as\_login\_identifier](#use_as_login_identifier) | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-use_as_login_identifier "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/use_as_login_identifier") |
+| [use\_for\_authentication](#use_for_authentication)    | `boolean` | Optional | cannot be null | [Config](config-properties-email-properties-use_for_authentication "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email/properties/use_for_authentication")   |
 
 ## acquire\_on\_login
 

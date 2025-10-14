@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## security\_keys Type
@@ -9,13 +9,13 @@
 
 # security\_keys Properties
 
-| Property                                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                              |
-| :----------------------------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [attestation\_preference](#attestation_preference)     | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-attestation_preference "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/security_keys/properties/attestation_preference")     |
-| [authenticator\_attachment](#authenticator_attachment) | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-authenticator_attachment "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/security_keys/properties/authenticator_attachment") |
-| [enabled](#enabled)                                    | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/security_keys/properties/enabled")                                   |
-| [limit](#limit)                                        | `integer` | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-limit "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/security_keys/properties/limit")                                       |
-| [user\_verification](#user_verification)               | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-user_verification "https://github.com/teamhanko/hanko/backend/config/config#/properties/mfa/properties/security_keys/properties/user_verification")               |
+| Property                                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                 |
+| :----------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [attestation\_preference](#attestation_preference)     | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-attestation_preference "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/attestation_preference")     |
+| [authenticator\_attachment](#authenticator_attachment) | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-authenticator_attachment "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/authenticator_attachment") |
+| [enabled](#enabled)                                    | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/enabled")                                   |
+| [limit](#limit)                                        | `integer` | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-limit "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/limit")                                       |
+| [user\_verification](#user_verification)               | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-user_verification "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/user_verification")               |
 
 ## attestation\_preference
 

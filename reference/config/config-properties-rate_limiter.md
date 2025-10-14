@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## rate\_limiter Type
@@ -9,15 +9,15 @@
 
 # rate\_limiter Properties
 
-| Property                             | Type      | Required | Nullable       | Defined by                                                                                                                                                                            |
-| :----------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [enabled](#enabled)                  | `boolean` | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-enabled "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/enabled")                 |
-| [store](#store)                      | `string`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-store "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/store")                     |
-| [redis\_config](#redis_config)       | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-redis_config "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/redis_config")       |
-| [passcode\_limits](#passcode_limits) | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-passcode_limits "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/passcode_limits") |
-| [otp\_limits](#otp_limits)           | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-otp_limits "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/otp_limits")           |
-| [password\_limits](#password_limits) | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-password_limits "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/password_limits") |
-| [token\_limits](#token_limits)       | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-token_limits "https://github.com/teamhanko/hanko/backend/config/config#/properties/rate_limiter/properties/token_limits")       |
+| Property                             | Type      | Required | Nullable       | Defined by                                                                                                                                                                               |
+| :----------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled)                  | `boolean` | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/enabled")                 |
+| [store](#store)                      | `string`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-store "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/store")                     |
+| [redis\_config](#redis_config)       | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-redis_config "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/redis_config")       |
+| [passcode\_limits](#passcode_limits) | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-passcode_limits "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/passcode_limits") |
+| [otp\_limits](#otp_limits)           | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-otp_limits "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/otp_limits")           |
+| [password\_limits](#password_limits) | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-password_limits "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/password_limits") |
+| [token\_limits](#token_limits)       | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter-properties-token_limits "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/token_limits")       |
 
 ## enabled
 
