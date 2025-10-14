@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## password Type
@@ -9,11 +9,11 @@
 
 # password Properties
 
-| Property                   | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                       |
-| :------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [password](#password)      | `string` | Required | cannot be null | [User import](user_import-importentry-properties-password-properties-password "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/password/properties/password")     |
-| [created\_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-password-properties-created_at "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/password/properties/created_at") |
-| [updated\_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-password-properties-updated_at "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/password/properties/updated_at") |
+| Property                   | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                          |
+| :------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [password](#password)      | `string` | Required | cannot be null | [User import](user_import-importentry-properties-password-properties-password "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/password/properties/password")     |
+| [created\_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-password-properties-created_at "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/password/properties/created_at") |
+| [updated\_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-password-properties-updated_at "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/password/properties/updated_at") |
 
 ## password
 

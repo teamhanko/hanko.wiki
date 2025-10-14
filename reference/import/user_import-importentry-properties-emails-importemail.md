@@ -1,6 +1,6 @@
 ## Version
 
-`v2.1.2`
+`v2.2.0`
 
 
 ## items Type
@@ -9,11 +9,11 @@
 
 # items Properties
 
-| Property                     | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                       |
-| :--------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [address](#address)          | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-address "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/emails/items/properties/address")         |
-| [is\_primary](#is_primary)   | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-is_primary "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/emails/items/properties/is_primary")   |
-| [is\_verified](#is_verified) | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-is_verified "https://github.com/teamhanko/hanko/backend/cmd/user/import-or-export-list#/items/properties/emails/items/properties/is_verified") |
+| Property                     | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                          |
+| :--------------------------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [address](#address)          | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-address "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/emails/items/properties/address")         |
+| [is\_primary](#is_primary)   | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-is_primary "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/emails/items/properties/is_primary")   |
+| [is\_verified](#is_verified) | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-is_verified "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/emails/items/properties/is_verified") |
 
 ## address
 
