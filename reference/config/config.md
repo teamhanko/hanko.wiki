@@ -1,6 +1,6 @@
 ## Version
 
-`v2.2.0`
+`v2.2.1`
 
 
 ## Config Type
@@ -20,6 +20,7 @@
 | [email](#email)                                                                              | `object`  | Optional | cannot be null | [Config](config-properties-email "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email")                                                                         |
 | [email\_delivery](#email_delivery)                                                           | `object`  | Optional | cannot be null | [Config](config-properties-email_delivery "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery")                                                       |
 | [emails](#emails)                                                                            | `object`  | Optional | cannot be null | [Config](config-properties-emails "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/emails")                                                                       |
+| [flow\_locker](#flow_locker)                                                                 | `object`  | Optional | cannot be null | [Config](config-properties-flow_locker "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/flow_locker")                                                             |
 | [log](#log)                                                                                  | `object`  | Optional | cannot be null | [Config](config-properties-log "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/log")                                                                             |
 | [mfa](#mfa)                                                                                  | `object`  | Optional | cannot be null | [Config](config-properties-mfa "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa")                                                                             |
 | [passcode](#passcode)                                                                        | `object`  | Optional | cannot be null | [Config](config-properties-passcode "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passcode")                                                                   |
@@ -191,6 +192,20 @@ Deprecated. See child properties for suggested replacements.
 ### emails Type
 
 `object` ([emails](config-properties-emails))
+
+## flow\_locker
+
+`flow_locker` confgures flow locking
+
+`flow_locker`
+
+* is optional
+
+* cannot be null
+
+### flow\_locker Type
+
+`object` ([Details](config-properties-flow_locker))
 
 ## log
 

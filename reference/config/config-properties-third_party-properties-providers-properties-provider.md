@@ -1,6 +1,6 @@
 ## Version
 
-`v2.2.0`
+`v2.2.1`
 
 
 ## apple Type
@@ -92,14 +92,6 @@ Possible values are:
 ### prompt Type
 
 `string`
-
-### prompt Default Value
-
-The default value is:
-
-```json
-"consent"
-```
 
 ## secret
 
