@@ -1,6 +1,6 @@
 ## Version
 
-`v2.2.1`
+`v2.3.0`
 
 
 ## additionalProperties Type
@@ -11,6 +11,7 @@
 
 | Property                                           | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                        |
 | :------------------------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [acr\_values](#acr_values)                         | `array`   | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-acr_values "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/acr_values")                         |
 | [allow\_linking](#allow_linking)                   | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-allow_linking "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/allow_linking")                   |
 | [attribute\_mapping](#attribute_mapping)           | `object`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-attribute_mapping "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/attribute_mapping")           |
 | [authorization\_endpoint](#authorization_endpoint) | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-authorization_endpoint "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/authorization_endpoint") |
@@ -24,6 +25,21 @@
 | [token\_endpoint](#token_endpoint)                 | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-token_endpoint "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/token_endpoint")                 |
 | [use\_discovery](#use_discovery)                   | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-use_discovery "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/use_discovery")                   |
 | [userinfo\_endpoint](#userinfo_endpoint)           | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-properties-userinfo_endpoint "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties/properties/userinfo_endpoint")           |
+
+## acr\_values
+
+`acr_values` is a list of strings that specifies the Authentication Context Class Reference values that the
+Authorization Server is being requested to use for processing this Authentication Request.
+
+`acr_values`
+
+* is optional
+
+* cannot be null
+
+### acr\_values Type
+
+`string[]`
 
 ## allow\_linking
 
