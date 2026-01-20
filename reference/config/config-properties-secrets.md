@@ -1,6 +1,6 @@
 ## Version
 
-`v2.3.0`
+`v2.4.0`
 
 
 ## secrets Type
@@ -9,9 +9,26 @@
 
 # secrets Properties
 
-| Property      | Type    | Required | Nullable       | Defined by                                                                                                                                               |
-| :------------ | :------ | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [keys](#keys) | `array` | Optional | cannot be null | [Config](config-properties-secrets-properties-keys "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/keys") |
+| Property                           | Type     | Required | Nullable       | Defined by                                                                                                                                                                   |
+| :--------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [key\_management](#key_management) | `object` | Optional | cannot be null | [Config](config-properties-secrets-properties-key_management "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/key_management") |
+| [keys](#keys)                      | `array`  | Optional | cannot be null | [Config](config-properties-secrets-properties-keys "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/keys")                     |
+
+## key\_management
+
+KeyManagement configures the key management system used for signing JWTs.
+Supports 'local' (default) which uses the keys defined in the 'keys' field to encrypt a newly generated private
+RSA key in the database, or 'aws\_kms' which uses AWS Key Management Service for key signatures.
+
+`key_management`
+
+* is optional
+
+* cannot be null
+
+### key\_management Type
+
+`object` ([Details](config-properties-secrets-properties-key_management))
 
 ## keys
 
@@ -33,7 +50,3 @@ application startup will fail.
 ### keys Type
 
 `string[]` ([keys](config-properties-secrets-properties-keys-keys))
-
-### keys Constraints
-
-**minimum number of items**: the minimum number of items for this array is: `1`

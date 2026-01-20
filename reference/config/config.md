@@ -1,6 +1,6 @@
 ## Version
 
-`v2.3.0`
+`v2.4.0`
 
 
 ## Config Type
@@ -29,6 +29,7 @@
 | [rate\_limiter](#rate_limiter)                                                               | `object`  | Optional | cannot be null | [Config](config-properties-rate_limiter "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter")                                                           |
 | [saml](#saml)                                                                                | `object`  | Optional | cannot be null | [Config](config-properties-saml "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml")                                                                           |
 | [secrets](#secrets)                                                                          | `object`  | Optional | cannot be null | [Config](config-properties-secrets "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets")                                                                     |
+| [security\_notifications](#security_notifications)                                           | `object`  | Optional | cannot be null | [Config](config-properties-security_notifications "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications")                                       |
 | [server](#server)                                                                            | `object`  | Optional | cannot be null | [Config](config-properties-server "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/server")                                                                       |
 | [service](#service)                                                                          | `object`  | Optional | cannot be null | [Config](config-properties-service "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/service")                                                                     |
 | [session](#session)                                                                          | `object`  | Optional | cannot be null | [Config](config-properties-session "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session")                                                                     |
@@ -319,6 +320,20 @@ providers.
 ### secrets Type
 
 `object` ([secrets](config-properties-secrets))
+
+## security\_notifications
+
+`security_notifications` configures security notifications for important security-related events.
+
+`security_notifications`
+
+* is optional
+
+* cannot be null
+
+### security\_notifications Type
+
+`object` ([Details](config-properties-security_notifications))
 
 ## server
 
