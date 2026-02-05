@@ -1,6 +1,6 @@
 ## Version
 
-`v2.4.1`
+`v2.4.2`
 
 
 ## convert\_legacy\_server\_side\_session\_config Type
