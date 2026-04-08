@@ -1,6 +1,6 @@
 ## Version
 
-`v2.5.0`
+`v2.6.0`
 
 
 ## device\_trust\_max\_users\_per\_device Type

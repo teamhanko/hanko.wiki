@@ -1,6 +1,6 @@
 ## Version
 
-`v2.5.0`
+`v2.6.0`
 
 
 ## default\_redirect\_url Type

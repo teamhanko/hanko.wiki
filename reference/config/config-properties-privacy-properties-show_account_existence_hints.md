@@ -1,6 +1,6 @@
 ## Version
 
-`v2.5.0`
+`v2.6.0`
 
 
 ## show\_account\_existence\_hints Type

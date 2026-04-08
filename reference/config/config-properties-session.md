@@ -1,6 +1,6 @@
 ## Version
 
-`v2.5.0`
+`v2.6.0`
 
 
 ## session Type
@@ -23,6 +23,7 @@
 | [show\_on\_profile](#show_on_profile)                    | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-show_on_profile "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/show_on_profile")                   |
 | [server\_side](#server_side)                             | `object`  | Optional | cannot be null | [Config](config-properties-session-properties-server_side "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/server_side")                           |
 | [jwt\_template](#jwt_template)                           | `object`  | Optional | cannot be null | [Config](config-properties-session-properties-jwt_template "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/jwt_template")                         |
+| [idle\_timeout](#idle_timeout)                           | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-idle_timeout "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/idle_timeout")                         |
 
 ## allow\_revocation
 
@@ -313,3 +314,28 @@ For more details on template syntax, see: <https://pkg.go.dev/text/template>
 ### jwt\_template Type
 
 `object` ([Details](config-properties-session-properties-jwt_template))
+
+## idle\_timeout
+
+IdleTimeout specifies the duration a session can remain idle before being automatically terminated.
+It must be a (possibly signed) sequence of decimal
+numbers, each with optional fraction and a unit suffix, such as "300ms", "-1.5h" or "2h45m".
+Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
+
+`idle_timeout`
+
+* is optional
+
+* cannot be null
+
+### idle\_timeout Type
+
+`string`
+
+### idle\_timeout Default Value
+
+The default value is:
+
+```json
+"0"
+```
