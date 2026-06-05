@@ -1,6 +1,6 @@
 ## Version
 
-`v2.6.0`
+`v2.7.0`
 
 
 ## max\_length Type
