@@ -1,6 +1,6 @@
 ## Version
 
-`v2.6.0`
+`v2.7.0`
 
 
 ## items Type
@@ -15,8 +15,8 @@
 | [emails](#emails)                              | `array`  | Required | cannot be null | [User import](user_import-importentry-properties-emails "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/emails")                             |
 | [username](#username)                          | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-username "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/username")                         |
 | [webauthn\_credentials](#webauthn_credentials) | `array`  | Optional | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/webauthn_credentials") |
-| [password](#password)                          | `object` | Required | cannot be null | [User import](user_import-importentry-properties-password "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/password")                         |
-| [otp\_secret](#otp_secret)                     | `object` | Required | cannot be null | [User import](user_import-importentry-properties-otp_secret "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/otp_secret")                     |
+| [password](#password)                          | `object` | Optional | cannot be null | [User import](user_import-importentry-properties-password "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/password")                         |
+| [otp\_secret](#otp_secret)                     | `object` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/otp_secret")                     |
 | [created\_at](#created_at)                     | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-created_at "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/created_at")                     |
 | [updated\_at](#updated_at)                     | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-updated_at "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/updated_at")                     |
 
@@ -86,7 +86,7 @@ Password optional password.
 
 `password`
 
-* is required
+* is optional
 
 * cannot be null
 
@@ -100,7 +100,7 @@ OTPSecret optional TOTP secret for MFA.
 
 `otp_secret`
 
-* is required
+* is optional
 
 * cannot be null
 
