@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## otp\_secret Type
@@ -11,9 +11,9 @@
 
 | Property                   | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                              |
 | :------------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [secret](#secret)          | `string` | Required | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-secret "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/secret")         |
-| [created\_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-created_at "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/created_at") |
-| [updated\_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-updated_at "https://github.com/teamhanko/hanko/backend/v2/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/updated_at") |
+| [secret](#secret)          | `string` | Required | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-secret "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/secret")         |
+| [created\_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-created_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/created_at") |
+| [updated\_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/updated_at") |
 
 ## secret
 
