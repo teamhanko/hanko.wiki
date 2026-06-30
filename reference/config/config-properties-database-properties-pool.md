@@ -1,16 +1,16 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
-## ttl Type
+## pool Type
 
 `integer`
 
-## ttl Default Value
+## pool Default Value
 
 The default value is:
 
 ```json
-300
+5
 ```

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## notifications Type
@@ -11,13 +11,13 @@
 
 | Property                                        | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                               |
 | :---------------------------------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [password\_update](#password_update)            | `object` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-password_update "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications/properties/password_update")           |
-| [primary\_email\_update](#primary_email_update) | `object` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-primary_email_update "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications/properties/primary_email_update") |
-| [email\_create](#email_create)                  | `object` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_create "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications/properties/email_create")                 |
-| [email\_delete](#email_delete)                  | `object` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_delete "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications/properties/email_delete")                 |
-| [passkey\_create](#passkey_create)              | `object` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-passkey_create "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications/properties/passkey_create")             |
-| [mfa\_create](#mfa_create)                      | `object` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-mfa_create "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications/properties/mfa_create")                     |
-| [mfa\_delete](#mfa_delete)                      | `object` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-mfa_delete "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications/properties/mfa_delete")                     |
+| [password\_update](#password_update)            | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-password_update "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/password_update")           |
+| [primary\_email\_update](#primary_email_update) | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-primary_email_update "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/primary_email_update") |
+| [email\_create](#email_create)                  | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/email_create")                 |
+| [email\_delete](#email_delete)                  | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_delete "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/email_delete")                 |
+| [passkey\_create](#passkey_create)              | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-passkey_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/passkey_create")             |
+| [mfa\_create](#mfa_create)                      | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-mfa_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/mfa_create")                     |
+| [mfa\_delete](#mfa_delete)                      | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-mfa_delete "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/mfa_delete")                     |
 
 ## password\_update
 
@@ -25,7 +25,7 @@
 
 `password_update`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -39,7 +39,7 @@
 
 `primary_email_update`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -53,7 +53,7 @@
 
 `email_create`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -67,7 +67,7 @@
 
 `email_delete`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -81,7 +81,7 @@
 
 `passkey_create`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -95,7 +95,7 @@
 
 `mfa_create`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -109,7 +109,7 @@
 
 `mfa_delete`
 
-* is optional
+* is required
 
 * cannot be null
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## additionalProperties Type
@@ -11,7 +11,7 @@ unknown
 
 | Property            | Type   | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                     |
 | :------------------ | :----- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled) | Merged | Optional | cannot be null | [Config](config-properties-third_party-if-allof-1-properties-custom_providers-additionalproperties-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/if/allOf/1/properties/custom_providers/additionalProperties/properties/enabled") |
+| [enabled](#enabled) | Merged | Optional | cannot be null | [Config](config-properties-third_party-if-allof-1-properties-custom_providers-additionalproperties-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/if/allOf/1/properties/custom_providers/additionalProperties/properties/enabled") |
 
 ## enabled
 

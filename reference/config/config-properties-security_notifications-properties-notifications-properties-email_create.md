@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## email\_create Type
@@ -11,7 +11,7 @@
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                     |
 | :------------------ | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled) | `boolean` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_create-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications/properties/email_create/properties/enabled") |
+| [enabled](#enabled) | `boolean` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_create-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/email_create/properties/enabled") |
 
 ## enabled
 
@@ -19,7 +19,7 @@
 
 `enabled`
 
-* is optional
+* is required
 
 * cannot be null
 

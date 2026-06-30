@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## if Type
@@ -11,7 +11,7 @@ unknown
 
 | Property            | Type          | Required | Nullable       | Defined by                                                                                                                                                                                                                                                       |
 | :------------------ | :------------ | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled) | Not specified | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-4-if-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/linkedin/if/properties/enabled") |
+| [enabled](#enabled) | Not specified | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-4-if-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/linkedin/if/properties/enabled") |
 
 ## enabled
 

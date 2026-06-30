@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## saml Type
@@ -11,13 +11,13 @@
 
 | Property                                          | Type      | Required | Nullable       | Defined by                                                                                                                                                                           |
 | :------------------------------------------------ | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled)                               | `boolean` | Optional | cannot be null | [Config](config-properties-saml-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/enabled")                             |
-| [endpoint\_url](#endpoint_url)                    | `string`  | Optional | cannot be null | [Config](config-properties-saml-properties-endpoint_url "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/endpoint_url")                   |
-| [audience\_uri](#audience_uri)                    | `string`  | Optional | cannot be null | [Config](config-properties-saml-properties-audience_uri "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/audience_uri")                   |
-| [default\_redirect\_url](#default_redirect_url)   | `string`  | Optional | cannot be null | [Config](config-properties-saml-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/default_redirect_url")   |
-| [allowed\_redirect\_urls](#allowed_redirect_urls) | `array`   | Optional | cannot be null | [Config](config-properties-saml-properties-allowed_redirect_urls "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/allowed_redirect_urls") |
-| [options](#options)                               | `object`  | Optional | cannot be null | [Config](config-properties-saml-properties-options "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/options")                             |
-| [identity\_providers](#identity_providers)        | `array`   | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/identity_providers")       |
+| [enabled](#enabled)                               | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/enabled")                             |
+| [endpoint\_url](#endpoint_url)                    | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-endpoint_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/endpoint_url")                   |
+| [audience\_uri](#audience_uri)                    | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-audience_uri "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/audience_uri")                   |
+| [default\_redirect\_url](#default_redirect_url)   | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/default_redirect_url")   |
+| [allowed\_redirect\_urls](#allowed_redirect_urls) | `array`   | Required | cannot be null | [Config](config-properties-saml-properties-allowed_redirect_urls "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/allowed_redirect_urls") |
+| [options](#options)                               | `object`  | Required | cannot be null | [Config](config-properties-saml-properties-options "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/options")                             |
+| [identity\_providers](#identity_providers)        | `array`   | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers")       |
 
 ## enabled
 
@@ -25,7 +25,7 @@
 
 `enabled`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -50,7 +50,7 @@ Will be provided as metadata for IdP.
 
 `endpoint_url`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -64,7 +64,7 @@ Will be provided as metadata for IdP.
 
 `audience_uri`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -78,7 +78,7 @@ Will be provided as metadata for IdP.
 
 `default_redirect_url`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -103,7 +103,7 @@ See [here](https://pkg.go.dev/github.com/gobwas/glob#Compile) for more on globbi
 
 `allowed_redirect_urls`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -117,7 +117,7 @@ See [here](https://pkg.go.dev/github.com/gobwas/glob#Compile) for more on globbi
 
 `options`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -131,7 +131,7 @@ See [here](https://pkg.go.dev/github.com/gobwas/glob#Compile) for more on globbi
 
 `identity_providers`
 
-* is optional
+* is required
 
 * cannot be null
 

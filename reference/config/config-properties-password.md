@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## password Type
@@ -11,13 +11,12 @@
 
 | Property                                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                       |
 | :---------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [acquire\_on\_registration](#acquire_on_registration) | `string`  | Optional | cannot be null | [Config](config-properties-password-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/password/properties/acquire_on_registration") |
-| [acquire\_on\_login](#acquire_on_login)               | `string`  | Optional | cannot be null | [Config](config-properties-password-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/password/properties/acquire_on_login")               |
-| [enabled](#enabled)                                   | `boolean` | Optional | cannot be null | [Config](config-properties-password-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/password/properties/enabled")                                 |
-| [min\_length](#min_length)                            | `integer` | Optional | cannot be null | [Config](config-properties-password-properties-min_length "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/password/properties/min_length")                           |
-| [min\_password\_length](#min_password_length)         | `integer` | Optional | cannot be null | [Config](config-properties-password-properties-min_password_length "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/password/properties/min_password_length")         |
-| [optional](#optional)                                 | `boolean` | Optional | cannot be null | [Config](config-properties-password-properties-optional "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/password/properties/optional")                               |
-| [recovery](#recovery)                                 | `boolean` | Optional | cannot be null | [Config](config-properties-password-properties-recovery "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/password/properties/recovery")                               |
+| [acquire\_on\_registration](#acquire_on_registration) | `string`  | Required | cannot be null | [Config](config-properties-password-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/acquire_on_registration") |
+| [acquire\_on\_login](#acquire_on_login)               | `string`  | Required | cannot be null | [Config](config-properties-password-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/acquire_on_login")               |
+| [enabled](#enabled)                                   | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/enabled")                                 |
+| [min\_length](#min_length)                            | `integer` | Required | cannot be null | [Config](config-properties-password-properties-min_length "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/min_length")                           |
+| [optional](#optional)                                 | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-optional "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/optional")                               |
+| [recovery](#recovery)                                 | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-recovery "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/recovery")                               |
 
 ## acquire\_on\_registration
 
@@ -25,7 +24,7 @@
 
 `acquire_on_registration`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -57,7 +56,7 @@ The default value is:
 
 `acquire_on_login`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -89,7 +88,7 @@ The default value is:
 
 `enabled`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -111,7 +110,7 @@ true
 
 `min_length`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -120,28 +119,6 @@ true
 `integer`
 
 ### min\_length Default Value
-
-The default value is:
-
-```json
-8
-```
-
-## min\_password\_length
-
-Deprecated. Use `min_length` instead.
-
-`min_password_length`
-
-* is optional
-
-* cannot be null
-
-### min\_password\_length Type
-
-`integer`
-
-### min\_password\_length Default Value
 
 The default value is:
 
@@ -160,7 +137,7 @@ required (`optional: false`) then that one takes precedence, i.e. is acquired fi
 
 `optional`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -182,7 +159,7 @@ false
 
 `recovery`
 
-* is optional
+* is required
 
 * cannot be null
 

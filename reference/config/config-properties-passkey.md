@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## passkey Type
@@ -11,13 +11,13 @@
 
 | Property                                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                     |
 | :---------------------------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [acquire\_on\_registration](#acquire_on_registration) | `string`  | Optional | cannot be null | [Config](config-properties-passkey-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passkey/properties/acquire_on_registration") |
-| [acquire\_on\_login](#acquire_on_login)               | `string`  | Optional | cannot be null | [Config](config-properties-passkey-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passkey/properties/acquire_on_login")               |
-| [attestation\_preference](#attestation_preference)    | `string`  | Optional | cannot be null | [Config](config-properties-passkey-properties-attestation_preference "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passkey/properties/attestation_preference")   |
-| [enabled](#enabled)                                   | `boolean` | Optional | cannot be null | [Config](config-properties-passkey-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passkey/properties/enabled")                                 |
-| [limit](#limit)                                       | `integer` | Optional | cannot be null | [Config](config-properties-passkey-properties-limit "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passkey/properties/limit")                                     |
-| [optional](#optional)                                 | `boolean` | Optional | cannot be null | [Config](config-properties-passkey-properties-optional "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passkey/properties/optional")                               |
-| [user\_verification](#user_verification)              | `string`  | Optional | cannot be null | [Config](config-properties-passkey-properties-user_verification "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/passkey/properties/user_verification")             |
+| [acquire\_on\_registration](#acquire_on_registration) | `string`  | Required | cannot be null | [Config](config-properties-passkey-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/passkey/properties/acquire_on_registration") |
+| [acquire\_on\_login](#acquire_on_login)               | `string`  | Required | cannot be null | [Config](config-properties-passkey-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/passkey/properties/acquire_on_login")               |
+| [attestation\_preference](#attestation_preference)    | `string`  | Required | cannot be null | [Config](config-properties-passkey-properties-attestation_preference "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/passkey/properties/attestation_preference")   |
+| [enabled](#enabled)                                   | `boolean` | Required | cannot be null | [Config](config-properties-passkey-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/passkey/properties/enabled")                                 |
+| [limit](#limit)                                       | `integer` | Required | cannot be null | [Config](config-properties-passkey-properties-limit "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/passkey/properties/limit")                                     |
+| [optional](#optional)                                 | `boolean` | Required | cannot be null | [Config](config-properties-passkey-properties-optional "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/passkey/properties/optional")                               |
+| [user\_verification](#user_verification)              | `string`  | Required | cannot be null | [Config](config-properties-passkey-properties-user_verification "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/passkey/properties/user_verification")             |
 
 ## acquire\_on\_registration
 
@@ -25,7 +25,7 @@
 
 `acquire_on_registration`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -57,7 +57,7 @@ The default value is:
 
 `acquire_on_login`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -90,7 +90,7 @@ credential generation.
 
 `attestation_preference`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -122,7 +122,7 @@ The default value is:
 
 `enabled`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -144,7 +144,7 @@ true
 
 `limit`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -171,7 +171,7 @@ required (`optional: false`) then that one takes precedence, i.e. is acquired fi
 
 `optional`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -197,7 +197,7 @@ The setting applies to both WebAuthn registration and authentication ceremonies.
 
 `user_verification`
 
-* is optional
+* is required
 
 * cannot be null
 

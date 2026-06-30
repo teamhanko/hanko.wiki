@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## then Type
@@ -11,7 +11,7 @@ unknown
 
 | Property      | Type          | Required | Nullable       | Defined by                                                                                                                                                         |
 | :------------ | :------------ | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [keys](#keys) | Not specified | Optional | cannot be null | [Config](config-properties-secrets-then-properties-keys "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/then/properties/keys") |
+| [keys](#keys) | Not specified | Optional | cannot be null | [Config](config-properties-secrets-then-properties-keys "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/then/properties/keys") |
 
 ## keys
 

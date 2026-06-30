@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## session Type
@@ -11,19 +11,18 @@
 
 | Property                                                 | Type      | Required | Nullable       | Defined by                                                                                                                                                                                       |
 | :------------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [allow\_revocation](#allow_revocation)                   | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-allow_revocation "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/allow_revocation")                 |
-| [audience](#audience)                                    | `array`   | Optional | cannot be null | [Config](config-properties-session-properties-audience "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/audience")                                 |
-| [acquire\_ip\_address](#acquire_ip_address)              | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-acquire_ip_address "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/acquire_ip_address")             |
-| [acquire\_user\_agent](#acquire_user_agent)              | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-acquire_user_agent "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/acquire_user_agent")             |
-| [cookie](#cookie)                                        | `object`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/cookie")                                     |
-| [enable\_auth\_token\_header](#enable_auth_token_header) | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-enable_auth_token_header "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/enable_auth_token_header") |
-| [issuer](#issuer)                                        | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-issuer "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/issuer")                                     |
-| [lifespan](#lifespan)                                    | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-lifespan "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/lifespan")                                 |
-| [limit](#limit)                                          | `integer` | Optional | cannot be null | [Config](config-properties-session-properties-limit "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/limit")                                       |
-| [show\_on\_profile](#show_on_profile)                    | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-show_on_profile "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/show_on_profile")                   |
-| [server\_side](#server_side)                             | `object`  | Optional | cannot be null | [Config](config-properties-session-properties-server_side "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/server_side")                           |
-| [jwt\_template](#jwt_template)                           | `object`  | Optional | cannot be null | [Config](config-properties-session-properties-jwt_template "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/jwt_template")                         |
-| [idle\_timeout](#idle_timeout)                           | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-idle_timeout "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/idle_timeout")                         |
+| [allow\_revocation](#allow_revocation)                   | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-allow_revocation "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/allow_revocation")                 |
+| [audience](#audience)                                    | `array`   | Required | cannot be null | [Config](config-properties-session-properties-audience "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/audience")                                 |
+| [acquire\_ip\_address](#acquire_ip_address)              | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-acquire_ip_address "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/acquire_ip_address")             |
+| [acquire\_user\_agent](#acquire_user_agent)              | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-acquire_user_agent "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/acquire_user_agent")             |
+| [cookie](#cookie)                                        | `object`  | Required | cannot be null | [Config](config-properties-session-properties-cookie "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie")                                     |
+| [enable\_auth\_token\_header](#enable_auth_token_header) | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-enable_auth_token_header "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/enable_auth_token_header") |
+| [issuer](#issuer)                                        | `string`  | Required | cannot be null | [Config](config-properties-session-properties-issuer "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/issuer")                                     |
+| [lifespan](#lifespan)                                    | `string`  | Required | cannot be null | [Config](config-properties-session-properties-lifespan "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/lifespan")                                 |
+| [limit](#limit)                                          | `integer` | Required | cannot be null | [Config](config-properties-session-properties-limit "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/limit")                                       |
+| [show\_on\_profile](#show_on_profile)                    | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-show_on_profile "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/show_on_profile")                   |
+| [jwt\_template](#jwt_template)                           | `object`  | Optional | cannot be null | [Config](config-properties-session-properties-jwt_template "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/jwt_template")                         |
+| [idle\_timeout](#idle_timeout)                           | `string`  | Required | cannot be null | [Config](config-properties-session-properties-idle_timeout "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/idle_timeout")                         |
 
 ## allow\_revocation
 
@@ -31,7 +30,7 @@
 
 `allow_revocation`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -55,7 +54,7 @@ If not set, it defaults to the value of the`webauthn.relying_party.id` configura
 
 `audience`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -69,7 +68,7 @@ If not set, it defaults to the value of the`webauthn.relying_party.id` configura
 
 `acquire_ip_address`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -91,7 +90,7 @@ true
 
 `acquire_user_agent`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -113,7 +112,7 @@ true
 
 `cookie`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -129,7 +128,7 @@ run on different domains.
 
 `enable_auth_token_header`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -152,7 +151,7 @@ that issued the JWT. Its value is set in the `iss` claim of a JWT.
 
 `issuer`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -168,7 +167,7 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
 `lifespan`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -191,7 +190,7 @@ older sessions are invalidated.
 
 `limit`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -213,7 +212,7 @@ The default value is:
 
 `show_on_profile`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -228,21 +227,6 @@ The default value is:
 ```json
 true
 ```
-
-## server\_side
-
-Deprecated. Use settings in parent object.
-`server_side` contains configuration for server-side sessions.
-
-`server_side`
-
-* is optional
-
-* cannot be null
-
-### server\_side Type
-
-`object` ([Details](config-properties-session-properties-server_side))
 
 ## jwt\_template
 
@@ -324,7 +308,7 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
 `idle_timeout`
 
-* is optional
+* is required
 
 * cannot be null
 

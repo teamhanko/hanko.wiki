@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## database Type
@@ -9,15 +9,53 @@
 
 # database Properties
 
-| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                         |
-| :-------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [database](#database) | `string` | Optional | cannot be null | [Config](config-properties-database-properties-database "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/database") |
-| [dialect](#dialect)   | `string` | Optional | cannot be null | [Config](config-properties-database-properties-dialect "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/dialect")   |
-| [host](#host)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-host "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/host")         |
-| [password](#password) | `string` | Optional | cannot be null | [Config](config-properties-database-properties-password "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/password") |
-| [port](#port)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-port "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/port")         |
-| [url](#url)           | `string` | Optional | cannot be null | [Config](config-properties-database-properties-url "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/url")           |
-| [user](#user)         | `string` | Optional | cannot be null | [Config](config-properties-database-properties-user "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/database/properties/user")         |
+| Property                                  | Type      | Required | Nullable       | Defined by                                                                                                                                                                           |
+| :---------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [conn\_max\_lifetime](#conn_max_lifetime) | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-conn_max_lifetime "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/conn_max_lifetime") |
+| [conn\_max\_idletime](#conn_max_idletime) | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-conn_max_idletime "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/conn_max_idletime") |
+| [database](#database)                     | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-database "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/database")                   |
+| [dialect](#dialect)                       | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-dialect "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/dialect")                     |
+| [host](#host)                             | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-host "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/host")                           |
+| [idle\_pool](#idle_pool)                  | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-idle_pool "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/idle_pool")                 |
+| [password](#password)                     | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-password "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/password")                   |
+| [pool](#pool)                             | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-pool "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/pool")                           |
+| [port](#port)                             | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-port "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/port")                           |
+| [url](#url)                               | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/url")                             |
+| [user](#user)                             | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-user "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/user")                           |
+
+## conn\_max\_lifetime
+
+`conn_max_lifetime` sets the maximum amount of time a connection may be reused.
+It must be a (possibly signed) sequence of decimal numbers, each with optional fraction and a unit suffix,
+such as "300ms", or "2h45m".
+Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
+
+`conn_max_lifetime`
+
+* is optional
+
+* cannot be null
+
+### conn\_max\_lifetime Type
+
+`integer`
+
+## conn\_max\_idletime
+
+`conn_max_idletime` sets the maximum number of connections in the idle connection pool.
+It must be a (possibly signed) sequence of decimal numbers, each with optional fraction and a unit suffix,
+such as "300ms", or "2h45m".
+Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
+
+`conn_max_idletime`
+
+* is optional
+
+* cannot be null
+
+### conn\_max\_idletime Type
+
+`integer`
 
 ## database
 
@@ -96,6 +134,28 @@ The default value is:
 "localhost"
 ```
 
+## idle\_pool
+
+`idle_pool` sets the maximum number of connections in the idle connection pool.
+
+`idle_pool`
+
+* is optional
+
+* cannot be null
+
+### idle\_pool Type
+
+`integer`
+
+### idle\_pool Default Value
+
+The default value is:
+
+```json
+0
+```
+
 ## password
 
 `password` is the password for the database user to use for connecting to the database.
@@ -116,6 +176,28 @@ The default value is:
 
 ```json
 "hanko"
+```
+
+## pool
+
+`pool` sets the maximum number of open connections to the database.
+
+`pool`
+
+* is optional
+
+* cannot be null
+
+### pool Type
+
+`integer`
+
+### pool Default Value
+
+The default value is:
+
+```json
+5
 ```
 
 ## port

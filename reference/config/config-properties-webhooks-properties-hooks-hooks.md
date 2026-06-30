@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## items Type
@@ -11,8 +11,8 @@
 
 | Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                       |
 | :-------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [callback](#callback) | `string` | Optional | cannot be null | [Config](config-properties-webhooks-properties-hooks-hooks-properties-callback "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webhooks/properties/hooks/items/properties/callback") |
-| [events](#events)     | `array`  | Optional | cannot be null | [Config](config-properties-webhooks-properties-hooks-hooks-properties-events "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webhooks/properties/hooks/items/properties/events")     |
+| [callback](#callback) | `string` | Required | cannot be null | [Config](config-properties-webhooks-properties-hooks-hooks-properties-callback "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webhooks/properties/hooks/items/properties/callback") |
+| [events](#events)     | `array`  | Required | cannot be null | [Config](config-properties-webhooks-properties-hooks-hooks-properties-events "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webhooks/properties/hooks/items/properties/events")     |
 
 ## callback
 
@@ -20,7 +20,7 @@
 
 `callback`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -34,7 +34,7 @@
 
 `events`
 
-* is optional
+* is required
 
 * cannot be null
 

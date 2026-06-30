@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## enabled Type
@@ -12,5 +12,5 @@
 The default value is:
 
 ```json
-false
+true
 ```

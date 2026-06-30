@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## secrets Type
@@ -11,8 +11,8 @@
 
 | Property                           | Type     | Required | Nullable       | Defined by                                                                                                                                                                   |
 | :--------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [key\_management](#key_management) | `object` | Optional | cannot be null | [Config](config-properties-secrets-properties-key_management "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/key_management") |
-| [keys](#keys)                      | `array`  | Optional | cannot be null | [Config](config-properties-secrets-properties-keys "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/keys")                     |
+| [key\_management](#key_management) | `object` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management") |
+| [keys](#keys)                      | `array`  | Required | cannot be null | [Config](config-properties-secrets-properties-keys "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/keys")                     |
 
 ## key\_management
 
@@ -22,7 +22,7 @@ RSA key in the database, or 'aws\_kms' which uses AWS Key Management Service for
 
 `key_management`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -40,10 +40,11 @@ JWK will then be used for signing JWTs. All tokens signed with the previous JWK(
 be valid until they expire. Removing a key from the list does not remove the corresponding
 database record. If you remove a key, you also have to remove the database record, otherwise
 application startup will fail.
+Deprecated: use top level "SecretKeys" instead
 
 `keys`
 
-* is optional
+* is required
 
 * cannot be null
 

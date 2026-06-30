@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## privacy Type
@@ -11,8 +11,8 @@
 
 | Property                                                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                   |
 | :-------------------------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [show\_account\_existence\_hints](#show_account_existence_hints)      | `boolean` | Optional | cannot be null | [Config](config-properties-privacy-properties-show_account_existence_hints "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/privacy/properties/show_account_existence_hints")     |
-| [only\_show\_actual\_login\_methods](#only_show_actual_login_methods) | `boolean` | Optional | cannot be null | [Config](config-properties-privacy-properties-only_show_actual_login_methods "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/privacy/properties/only_show_actual_login_methods") |
+| [show\_account\_existence\_hints](#show_account_existence_hints)      | `boolean` | Required | cannot be null | [Config](config-properties-privacy-properties-show_account_existence_hints "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/privacy/properties/show_account_existence_hints")     |
+| [only\_show\_actual\_login\_methods](#only_show_actual_login_methods) | `boolean` | Required | cannot be null | [Config](config-properties-privacy-properties-only_show_actual_login_methods "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/privacy/properties/only_show_actual_login_methods") |
 
 ## show\_account\_existence\_hints
 
@@ -21,7 +21,7 @@ It only has an effect when emails are enabled.
 
 `show_account_existence_hints`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -44,7 +44,7 @@ It only has an effect when emails are enabled, can be used for authentication an
 
 `only_show_actual_login_methods`
 
-* is optional
+* is required
 
 * cannot be null
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## options Type
@@ -11,11 +11,11 @@
 
 | Property                                                  | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                         |
 | :-------------------------------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [sign\_authn\_requests](#sign_authn_requests)             | `boolean` | Optional | cannot be null | [Config](config-properties-saml-properties-options-properties-sign_authn_requests "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/options/properties/sign_authn_requests")             |
-| [force\_login](#force_login)                              | `boolean` | Optional | cannot be null | [Config](config-properties-saml-properties-options-properties-force_login "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/options/properties/force_login")                             |
-| [validate\_encryption\_cert](#validate_encryption_cert)   | `boolean` | Optional | cannot be null | [Config](config-properties-saml-properties-options-properties-validate_encryption_cert "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/options/properties/validate_encryption_cert")   |
-| [skip\_signature\_validation](#skip_signature_validation) | `boolean` | Optional | cannot be null | [Config](config-properties-saml-properties-options-properties-skip_signature_validation "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/options/properties/skip_signature_validation") |
-| [allow\_missing\_attributes](#allow_missing_attributes)   | `boolean` | Optional | cannot be null | [Config](config-properties-saml-properties-options-properties-allow_missing_attributes "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/saml/properties/options/properties/allow_missing_attributes")   |
+| [sign\_authn\_requests](#sign_authn_requests)             | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-options-properties-sign_authn_requests "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/options/properties/sign_authn_requests")             |
+| [force\_login](#force_login)                              | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-options-properties-force_login "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/options/properties/force_login")                             |
+| [validate\_encryption\_cert](#validate_encryption_cert)   | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-options-properties-validate_encryption_cert "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/options/properties/validate_encryption_cert")   |
+| [skip\_signature\_validation](#skip_signature_validation) | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-options-properties-skip_signature_validation "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/options/properties/skip_signature_validation") |
+| [allow\_missing\_attributes](#allow_missing_attributes)   | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-options-properties-allow_missing_attributes "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/options/properties/allow_missing_attributes")   |
 
 ## sign\_authn\_requests
 
@@ -23,7 +23,7 @@
 
 `sign_authn_requests`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -45,7 +45,7 @@ true
 
 `force_login`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -68,7 +68,7 @@ be checked for validity.
 
 `validate_encryption_cert`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -91,7 +91,7 @@ should be skipped.
 
 `skip_signature_validation`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -114,7 +114,7 @@ attribute in the metadata but does not send it with a SAML Assertion Response).
 
 `allow_missing_attributes`
 
-* is optional
+* is required
 
 * cannot be null
 

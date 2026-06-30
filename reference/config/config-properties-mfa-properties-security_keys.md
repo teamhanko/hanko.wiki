@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## security\_keys Type
@@ -11,11 +11,11 @@
 
 | Property                                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                 |
 | :----------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [attestation\_preference](#attestation_preference)     | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-attestation_preference "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/attestation_preference")     |
-| [authenticator\_attachment](#authenticator_attachment) | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-authenticator_attachment "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/authenticator_attachment") |
-| [enabled](#enabled)                                    | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/enabled")                                   |
-| [limit](#limit)                                        | `integer` | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-limit "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/limit")                                       |
-| [user\_verification](#user_verification)               | `string`  | Optional | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-user_verification "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/mfa/properties/security_keys/properties/user_verification")               |
+| [attestation\_preference](#attestation_preference)     | `string`  | Required | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-attestation_preference "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/mfa/properties/security_keys/properties/attestation_preference")     |
+| [authenticator\_attachment](#authenticator_attachment) | `string`  | Required | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-authenticator_attachment "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/mfa/properties/security_keys/properties/authenticator_attachment") |
+| [enabled](#enabled)                                    | `boolean` | Required | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/mfa/properties/security_keys/properties/enabled")                                   |
+| [limit](#limit)                                        | `integer` | Required | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-limit "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/mfa/properties/security_keys/properties/limit")                                       |
+| [user\_verification](#user_verification)               | `string`  | Required | cannot be null | [Config](config-properties-mfa-properties-security_keys-properties-user_verification "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/mfa/properties/security_keys/properties/user_verification")               |
 
 ## attestation\_preference
 
@@ -24,7 +24,7 @@ credential generation.
 
 `attestation_preference`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -56,7 +56,7 @@ The default value is:
 
 `authenticator_attachment`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -110,7 +110,7 @@ true
 
 `limit`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -136,7 +136,7 @@ The setting applies to both WebAuthn registration and authentication ceremonies.
 
 `user_verification`
 
-* is optional
+* is required
 
 * cannot be null
 

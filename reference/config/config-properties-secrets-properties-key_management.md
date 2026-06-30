@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## key\_management Type
@@ -11,9 +11,9 @@
 
 | Property           | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                       |
 | :----------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [type](#type)      | `string` | Optional | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-type "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/key_management/properties/type")     |
-| [key\_id](#key_id) | `string` | Optional | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-key_id "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/key_management/properties/key_id") |
-| [region](#region)  | `string` | Optional | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-region "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/properties/key_management/properties/region") |
+| [type](#type)      | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-type "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/type")     |
+| [key\_id](#key_id) | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-key_id "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/key_id") |
+| [region](#region)  | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-region "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/region") |
 
 ## type
 
@@ -30,7 +30,7 @@ When using 'aws\_kms,' the AWS credentials must be set using the standard AWS cr
 
 `type`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -54,7 +54,7 @@ Required when Type is 'aws\_kms'.
 
 `key_id`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -69,7 +69,7 @@ Required when Type is 'aws\_kms'.
 
 `region`
 
-* is optional
+* is required
 
 * cannot be null
 

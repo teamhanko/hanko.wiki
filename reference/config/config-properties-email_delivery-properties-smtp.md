@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## smtp Type
@@ -11,10 +11,10 @@
 
 | Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                     |
 | :-------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [host](#host)         | `string` | Optional | cannot be null | [Config](config-properties-email_delivery-properties-smtp-properties-host "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery/properties/smtp/properties/host")         |
-| [port](#port)         | `string` | Optional | cannot be null | [Config](config-properties-email_delivery-properties-smtp-properties-port "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery/properties/smtp/properties/port")         |
-| [user](#user)         | `string` | Optional | cannot be null | [Config](config-properties-email_delivery-properties-smtp-properties-user "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery/properties/smtp/properties/user")         |
-| [password](#password) | `string` | Optional | cannot be null | [Config](config-properties-email_delivery-properties-smtp-properties-password "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/email_delivery/properties/smtp/properties/password") |
+| [host](#host)         | `string` | Required | cannot be null | [Config](config-properties-email_delivery-properties-smtp-properties-host "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/email_delivery/properties/smtp/properties/host")         |
+| [port](#port)         | `string` | Required | cannot be null | [Config](config-properties-email_delivery-properties-smtp-properties-port "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/email_delivery/properties/smtp/properties/port")         |
+| [user](#user)         | `string` | Required | cannot be null | [Config](config-properties-email_delivery-properties-smtp-properties-user "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/email_delivery/properties/smtp/properties/user")         |
+| [password](#password) | `string` | Required | cannot be null | [Config](config-properties-email_delivery-properties-smtp-properties-password "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/email_delivery/properties/smtp/properties/password") |
 
 ## host
 
@@ -22,7 +22,7 @@
 
 `host`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -44,7 +44,7 @@ The default value is:
 
 `port`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -66,7 +66,7 @@ The default value is:
 
 `user`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -80,7 +80,7 @@ The default value is:
 
 `password`
 
-* is optional
+* is required
 
 * cannot be null
 

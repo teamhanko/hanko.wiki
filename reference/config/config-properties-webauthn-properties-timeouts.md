@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## timeouts Type
@@ -11,8 +11,8 @@
 
 | Property                      | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                         |
 | :---------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [registration](#registration) | `integer` | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeouts-properties-registration "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/timeouts/properties/registration") |
-| [login](#login)               | `integer` | Optional | cannot be null | [Config](config-properties-webauthn-properties-timeouts-properties-login "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/timeouts/properties/login")               |
+| [registration](#registration) | `integer` | Required | cannot be null | [Config](config-properties-webauthn-properties-timeouts-properties-registration "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/timeouts/properties/registration") |
+| [login](#login)               | `integer` | Required | cannot be null | [Config](config-properties-webauthn-properties-timeouts-properties-login "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/timeouts/properties/login")               |
 
 ## registration
 
@@ -21,7 +21,7 @@ creation request to the WebAuthn API to complete.
 
 `registration`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -44,7 +44,7 @@ request to the WebAuthn API to complete.
 
 `login`
 
-* is optional
+* is required
 
 * cannot be null
 

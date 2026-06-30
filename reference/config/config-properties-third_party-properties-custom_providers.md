@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## custom\_providers Type
@@ -11,7 +11,7 @@
 
 | Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                    |
 | :-------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Additional Properties | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers/additionalProperties") |
+| Additional Properties | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/custom_providers/additionalProperties") |
 
 ## Additional Properties
 

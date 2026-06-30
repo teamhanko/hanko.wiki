@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## flow\_locker Type
@@ -11,10 +11,10 @@
 
 | Property                       | Type      | Required | Nullable       | Defined by                                                                                                                                                                       |
 | :----------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled)            | `boolean` | Optional | cannot be null | [Config](config-properties-flow_locker-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/flow_locker/properties/enabled")           |
-| [store](#store)                | `string`  | Optional | cannot be null | [Config](config-properties-flow_locker-properties-store "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/flow_locker/properties/store")               |
-| [redis\_config](#redis_config) | `object`  | Optional | cannot be null | [Config](config-properties-flow_locker-properties-redis_config "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/flow_locker/properties/redis_config") |
-| [ttl](#ttl)                    | `string`  | Optional | cannot be null | [Config](config-properties-flow_locker-properties-ttl "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/flow_locker/properties/ttl")                   |
+| [enabled](#enabled)            | `boolean` | Optional | cannot be null | [Config](config-properties-flow_locker-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/flow_locker/properties/enabled")           |
+| [store](#store)                | `string`  | Optional | cannot be null | [Config](config-properties-flow_locker-properties-store "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/flow_locker/properties/store")               |
+| [redis\_config](#redis_config) | `object`  | Optional | cannot be null | [Config](config-properties-flow_locker-properties-redis_config "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/flow_locker/properties/redis_config") |
+| [ttl](#ttl)                    | `string`  | Optional | cannot be null | [Config](config-properties-flow_locker-properties-ttl "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/flow_locker/properties/ttl")                   |
 
 ## enabled
 

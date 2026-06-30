@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## audit\_log Type
@@ -11,10 +11,10 @@
 
 | Property                           | Type      | Required | Nullable       | Defined by                                                                                                                                                                       |
 | :--------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [console\_output](#console_output) | `object`  | Optional | cannot be null | [Config](config-properties-audit_log-properties-console_output "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/audit_log/properties/console_output") |
-| [mask](#mask)                      | `boolean` | Optional | cannot be null | [Config](config-properties-audit_log-properties-mask "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/audit_log/properties/mask")                     |
-| [storage](#storage)                | `object`  | Optional | cannot be null | [Config](config-properties-audit_log-properties-storage "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/audit_log/properties/storage")               |
-| [retention](#retention)            | `string`  | Optional | cannot be null | [Config](config-properties-audit_log-properties-retention "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/audit_log/properties/retention")           |
+| [console\_output](#console_output) | `object`  | Optional | cannot be null | [Config](config-properties-audit_log-properties-console_output "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/audit_log/properties/console_output") |
+| [mask](#mask)                      | `boolean` | Optional | cannot be null | [Config](config-properties-audit_log-properties-mask "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/audit_log/properties/mask")                     |
+| [storage](#storage)                | `object`  | Optional | cannot be null | [Config](config-properties-audit_log-properties-storage "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/audit_log/properties/storage")               |
+| [retention](#retention)            | `string`  | Optional | cannot be null | [Config](config-properties-audit_log-properties-retention "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/audit_log/properties/retention")           |
 
 ## console\_output
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## jwt\_template Type
@@ -11,7 +11,7 @@
 
 | Property          | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                   |
 | :---------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [claims](#claims) | `object` | Optional | cannot be null | [Config](config-properties-session-properties-jwt_template-properties-claims "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/jwt_template/properties/claims") |
+| [claims](#claims) | `object` | Required | cannot be null | [Config](config-properties-session-properties-jwt_template-properties-claims "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/jwt_template/properties/claims") |
 
 ## claims
 
@@ -19,7 +19,7 @@
 
 `claims`
 
-* is optional
+* is required
 
 * cannot be null
 

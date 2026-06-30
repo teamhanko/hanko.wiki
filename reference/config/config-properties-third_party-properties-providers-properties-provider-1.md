@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## discord Type
@@ -11,11 +11,11 @@
 
 | Property                         | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                            |
 | :------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [allow\_linking](#allow_linking) | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-allow_linking "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/discord/properties/allow_linking") |
-| [client\_id](#client_id)         | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-client_id "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/discord/properties/client_id")         |
-| [enabled](#enabled)              | `boolean` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-enabled "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/discord/properties/enabled")             |
-| [prompt](#prompt)                | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-prompt "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/discord/properties/prompt")               |
-| [secret](#secret)                | `string`  | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-secret "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/discord/properties/secret")               |
+| [allow\_linking](#allow_linking) | `boolean` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-allow_linking "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/discord/properties/allow_linking") |
+| [client\_id](#client_id)         | `string`  | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-client_id "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/discord/properties/client_id")         |
+| [enabled](#enabled)              | `boolean` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/discord/properties/enabled")             |
+| [prompt](#prompt)                | `string`  | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-prompt "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/discord/properties/prompt")               |
+| [secret](#secret)                | `string`  | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1-properties-secret "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/discord/properties/secret")               |
 
 ## allow\_linking
 
@@ -26,7 +26,7 @@ email address of the third party provider account.
 
 `allow_linking`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -42,7 +42,7 @@ Required if the provider is `enabled`.
 
 `client_id`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -56,7 +56,7 @@ Required if the provider is `enabled`.
 
 `enabled`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -85,7 +85,7 @@ Possible values are:
 
 `prompt`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -101,7 +101,7 @@ Required if the provider is `enabled`.
 
 `secret`
 
-* is optional
+* is required
 
 * cannot be null
 

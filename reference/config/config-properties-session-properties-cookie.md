@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## cookie Type
@@ -11,12 +11,12 @@
 
 | Property                 | Type      | Required | Nullable       | Defined by                                                                                                                                                                                             |
 | :----------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [domain](#domain)        | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-domain "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/cookie/properties/domain")       |
-| [http\_only](#http_only) | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-http_only "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/cookie/properties/http_only") |
-| [name](#name)            | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-name "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/cookie/properties/name")           |
-| [retention](#retention)  | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-retention "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/cookie/properties/retention") |
-| [same\_site](#same_site) | `string`  | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-same_site "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/cookie/properties/same_site") |
-| [secure](#secure)        | `boolean` | Optional | cannot be null | [Config](config-properties-session-properties-cookie-properties-secure "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/session/properties/cookie/properties/secure")       |
+| [domain](#domain)        | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-domain "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/domain")       |
+| [http\_only](#http_only) | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-http_only "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/http_only") |
+| [name](#name)            | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/name")           |
+| [retention](#retention)  | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-retention "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/retention") |
+| [same\_site](#same_site) | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-same_site "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/same_site") |
+| [secure](#secure)        | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-secure "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/secure")       |
 
 ## domain
 
@@ -26,7 +26,7 @@ different domains.
 
 `domain`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -48,7 +48,7 @@ The default value is:
 
 `http_only`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -70,7 +70,7 @@ true
 
 `name`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -92,7 +92,7 @@ The default value is:
 
 `retention`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -126,7 +126,7 @@ more details.
 
 `same_site`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -162,7 +162,7 @@ not store secure cookies on `localhost`.
 
 `secure`
 
-* is optional
+* is required
 
 * cannot be null
 

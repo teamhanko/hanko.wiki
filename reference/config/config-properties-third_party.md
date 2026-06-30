@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## third\_party Type
@@ -11,12 +11,12 @@
 
 | Property                                          | Type     | Required | Nullable       | Defined by                                                                                                                                                                                         |
 | :------------------------------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [providers](#providers)                           | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers")                         |
-| [custom\_providers](#custom_providers)            | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/custom_providers")           |
-| [redirect\_url](#redirect_url)                    | `string` | Optional | cannot be null | [Config](config-properties-third_party-properties-redirect_url "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/redirect_url")                   |
-| [error\_redirect\_url](#error_redirect_url)       | `string` | Optional | cannot be null | [Config](config-properties-third_party-properties-error_redirect_url "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/error_redirect_url")       |
-| [default\_redirect\_url](#default_redirect_url)   | `string` | Optional | cannot be null | [Config](config-properties-third_party-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/default_redirect_url")   |
-| [allowed\_redirect\_urls](#allowed_redirect_urls) | `array`  | Optional | cannot be null | [Config](config-properties-third_party-properties-allowed_redirect_urls "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/allowed_redirect_urls") |
+| [providers](#providers)                           | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers")                         |
+| [custom\_providers](#custom_providers)            | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-custom_providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/custom_providers")           |
+| [redirect\_url](#redirect_url)                    | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/redirect_url")                   |
+| [error\_redirect\_url](#error_redirect_url)       | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-error_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/error_redirect_url")       |
+| [default\_redirect\_url](#default_redirect_url)   | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/default_redirect_url")   |
+| [allowed\_redirect\_urls](#allowed_redirect_urls) | `array`  | Required | cannot be null | [Config](config-properties-third_party-properties-allowed_redirect_urls "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/allowed_redirect_urls") |
 
 ## providers
 
@@ -24,7 +24,7 @@
 
 `providers`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -38,7 +38,7 @@
 
 `custom_providers`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -56,7 +56,7 @@ Required if any of the [`providers`](#providers) are `enabled`.
 
 `redirect_url`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -86,7 +86,7 @@ Required if any of the [`providers`](#providers) are `enabled`. Must not have tr
 
 `error_redirect_url`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -103,7 +103,7 @@ Must not have trailing slash.
 
 `default_redirect_url`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -130,7 +130,7 @@ Must not be empty if any of the [`providers`](#providers) are `enabled`. URLs in
 
 `allowed_redirect_urls`
 
-* is optional
+* is required
 
 * cannot be null
 

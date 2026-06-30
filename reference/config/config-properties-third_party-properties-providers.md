@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## providers Type
@@ -11,13 +11,13 @@
 
 | Property                | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                            |
 | :---------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [apple](#apple)         | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/apple")       |
-| [discord](#discord)     | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1 "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/discord")   |
-| [github](#github)       | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-2 "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/github")    |
-| [google](#google)       | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3 "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/google")    |
-| [linkedin](#linkedin)   | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-4 "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/linkedin")  |
-| [microsoft](#microsoft) | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-5 "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/microsoft") |
-| [facebook](#facebook)   | `object` | Optional | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-6 "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/third_party/properties/providers/properties/facebook")  |
+| [apple](#apple)         | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/apple")       |
+| [discord](#discord)     | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-1 "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/discord")   |
+| [github](#github)       | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-2 "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/github")    |
+| [google](#google)       | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-3 "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/google")    |
+| [linkedin](#linkedin)   | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-4 "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/linkedin")  |
+| [microsoft](#microsoft) | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-5 "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/microsoft") |
+| [facebook](#facebook)   | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers-properties-provider-6 "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers/properties/facebook")  |
 
 ## apple
 
@@ -25,7 +25,7 @@
 
 `apple`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -39,7 +39,7 @@
 
 `discord`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -53,7 +53,7 @@
 
 `github`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -67,7 +67,7 @@
 
 `google`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -81,7 +81,7 @@
 
 `linkedin`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -95,7 +95,7 @@
 
 `microsoft`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -109,7 +109,7 @@
 
 `facebook`
 
-* is optional
+* is required
 
 * cannot be null
 

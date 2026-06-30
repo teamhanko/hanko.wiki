@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## passcode\_limits Type
@@ -11,8 +11,8 @@
 
 | Property              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                       |
 | :-------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [tokens](#tokens)     | `integer` | Required | cannot be null | [Config](config-properties-rate_limiter-properties-passcode_limits-properties-tokens "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/passcode_limits/properties/tokens")     |
-| [interval](#interval) | `string`  | Required | cannot be null | [Config](config-properties-rate_limiter-properties-passcode_limits-properties-interval "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/rate_limiter/properties/passcode_limits/properties/interval") |
+| [tokens](#tokens)     | `integer` | Required | cannot be null | [Config](config-properties-rate_limiter-properties-passcode_limits-properties-tokens "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/rate_limiter/properties/passcode_limits/properties/tokens")     |
+| [interval](#interval) | `string`  | Required | cannot be null | [Config](config-properties-rate_limiter-properties-passcode_limits-properties-interval "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/rate_limiter/properties/passcode_limits/properties/interval") |
 
 ## tokens
 

@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## relying\_party Type
@@ -11,9 +11,9 @@
 
 | Property                       | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                   |
 | :----------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [display\_name](#display_name) | `string` | Optional | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-display_name "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/relying_party/properties/display_name") |
-| [id](#id)                      | `string` | Optional | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-id "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/relying_party/properties/id")                     |
-| [origins](#origins)            | `array`  | Optional | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-origins "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/webauthn/properties/relying_party/properties/origins")           |
+| [display\_name](#display_name) | `string` | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-display_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/display_name") |
+| [id](#id)                      | `string` | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-id "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/id")                     |
+| [origins](#origins)            | `array`  | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-origins "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/origins")           |
 
 ## display\_name
 
@@ -22,7 +22,7 @@ and authentication ceremonies.
 
 `display_name`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -45,7 +45,7 @@ the passkey/WebAuthn credentials will be bound to.
 
 `id`
 
-* is optional
+* is required
 
 * cannot be null
 
@@ -73,7 +73,7 @@ certificate.
 
 `origins`
 
-* is optional
+* is required
 
 * cannot be null
 

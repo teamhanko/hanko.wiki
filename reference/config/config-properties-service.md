@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## service Type
@@ -11,7 +11,7 @@
 
 | Property      | Type     | Required | Nullable       | Defined by                                                                                                                                               |
 | :------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [name](#name) | `string` | Optional | cannot be null | [Config](config-properties-service-properties-name "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/service/properties/name") |
+| [name](#name) | `string` | Required | cannot be null | [Config](config-properties-service-properties-name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/service/properties/name") |
 
 ## name
 
@@ -20,7 +20,7 @@ This value is used, e.g. in the subject header of outgoing emails.
 
 `name`
 
-* is optional
+* is required
 
 * cannot be null
 

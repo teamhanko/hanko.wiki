@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## log Type
@@ -11,7 +11,7 @@
 
 | Property                                             | Type      | Required | Nullable       | Defined by                                                                                                                                                                           |
 | :--------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [log\_health\_and\_metrics](#log_health_and_metrics) | `boolean` | Required | cannot be null | [Config](config-properties-log-properties-log_health_and_metrics "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/log/properties/log_health_and_metrics") |
+| [log\_health\_and\_metrics](#log_health_and_metrics) | `boolean` | Required | cannot be null | [Config](config-properties-log-properties-log_health_and_metrics "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/log/properties/log_health_and_metrics") |
 
 ## log\_health\_and\_metrics
 

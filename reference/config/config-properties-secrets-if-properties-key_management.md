@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## key\_management Type
@@ -11,7 +11,7 @@ unknown
 
 | Property      | Type          | Required | Nullable       | Defined by                                                                                                                                                                                                         |
 | :------------ | :------------ | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [type](#type) | Not specified | Optional | cannot be null | [Config](config-properties-secrets-if-properties-key_management-properties-type "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/secrets/if/properties/key_management/properties/type") |
+| [type](#type) | Not specified | Optional | cannot be null | [Config](config-properties-secrets-if-properties-key_management-properties-type "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/if/properties/key_management/properties/type") |
 
 ## type
 

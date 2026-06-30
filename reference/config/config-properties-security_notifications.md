@@ -1,6 +1,6 @@
 ## Version
 
-`v2.7.0`
+`v3.0.0`
 
 
 ## security\_notifications Type
@@ -11,7 +11,7 @@
 
 | Property                        | Type     | Required | Nullable       | Defined by                                                                                                                                                                                               |
 | :------------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [notifications](#notifications) | `object` | Optional | cannot be null | [Config](config-properties-security_notifications-properties-notifications "https://github.com/teamhanko/hanko/backend/v2/config/config#/properties/security_notifications/properties/notifications") |
+| [notifications](#notifications) | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications") |
 
 ## notifications
 
@@ -19,7 +19,7 @@
 
 `notifications`
 
-* is optional
+* is required
 
 * cannot be null
 
