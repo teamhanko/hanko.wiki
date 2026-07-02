@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.1`
+`v3.0.2`
 
 
 ## multi\_tenancy Type

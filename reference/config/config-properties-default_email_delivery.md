@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.1`
+`v3.0.2`
 
 
 ## default\_email\_delivery Type
