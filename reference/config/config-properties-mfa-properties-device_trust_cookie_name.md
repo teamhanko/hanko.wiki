@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.0`
+`v3.0.1`
 
 
 ## device\_trust\_cookie\_name Type

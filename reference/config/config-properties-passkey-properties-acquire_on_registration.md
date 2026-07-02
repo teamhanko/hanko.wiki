@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.0`
+`v3.0.1`
 
 
 ## acquire\_on\_registration Type
