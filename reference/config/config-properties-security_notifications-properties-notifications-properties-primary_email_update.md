@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.2`
+`v3.0.3`
 
 
 ## primary\_email\_update Type

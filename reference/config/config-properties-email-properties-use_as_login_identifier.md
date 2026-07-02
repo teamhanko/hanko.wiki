@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.2`
+`v3.0.3`
 
 
 ## use\_as\_login\_identifier Type
