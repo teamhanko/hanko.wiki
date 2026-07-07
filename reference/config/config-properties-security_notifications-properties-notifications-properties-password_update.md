@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.3`
+`v3.0.4`
 
 
 ## password\_update Type
