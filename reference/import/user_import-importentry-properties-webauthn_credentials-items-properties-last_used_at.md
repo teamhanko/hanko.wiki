@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.3`
+`v3.0.4`
 
 
 ## last\_used\_at Type
