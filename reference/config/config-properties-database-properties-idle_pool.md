@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## idle\_pool Type
+## idle_pool Type
 
 `integer`
 
-## idle\_pool Default Value
+## idle_pool Default Value
 
 The default value is:
 

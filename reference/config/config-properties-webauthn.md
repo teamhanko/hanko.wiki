@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## webauthn Type
@@ -9,12 +9,12 @@
 
 # webauthn Properties
 
-| Property                         | Type     | Required | Nullable       | Defined by                                                                                                                                                                   |
-| :------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [relying\_party](#relying_party) | `object` | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party") |
-| [timeouts](#timeouts)            | `object` | Required | cannot be null | [Config](config-properties-webauthn-properties-timeouts "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/timeouts")           |
+| Property                        | Type     | Required | Nullable       | Defined by                                                                                                                                                                   |
+| :------------------------------ | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [relying_party](#relying_party) | `object` | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party") |
+| [timeouts](#timeouts)           | `object` | Required | cannot be null | [Config](config-properties-webauthn-properties-timeouts "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/timeouts")           |
 
-## relying\_party
+## relying_party
 
 
 
@@ -24,9 +24,9 @@
 
 * cannot be null
 
-### relying\_party Type
+### relying_party Type
 
-`object` ([relying\_party](config-properties-webauthn-properties-relying_party))
+`object` ([relying_party](config-properties-webauthn-properties-relying_party))
 
 ## timeouts
 

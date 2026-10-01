@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## redis\_config Type
+## redis_config Type
 
 `object` ([Details](config-properties-rate_limiter-properties-redis_config))
 
-# redis\_config Properties
+# redis_config Properties
 
 | Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                 |
 | :-------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

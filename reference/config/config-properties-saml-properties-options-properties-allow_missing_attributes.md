@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## allow\_missing\_attributes Type
+## allow_missing_attributes Type
 
 `boolean`
 
-## allow\_missing\_attributes Default Value
+## allow_missing_attributes Default Value
 
 The default value is:
 

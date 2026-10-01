@@ -1,27 +1,27 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## key\_management Type
+## key_management Type
 
 `object` ([Details](config-properties-secrets-properties-key_management))
 
-# key\_management Properties
+# key_management Properties
 
-| Property           | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                       |
-| :----------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [type](#type)      | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-type "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/type")     |
-| [key\_id](#key_id) | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-key_id "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/key_id") |
-| [region](#region)  | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-region "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/region") |
+| Property          | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                       |
+| :---------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [type](#type)     | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-type "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/type")     |
+| [key_id](#key_id) | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-key_id "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/key_id") |
+| [region](#region) | `string` | Required | cannot be null | [Config](config-properties-secrets-properties-key_management-properties-region "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/secrets/properties/key_management/properties/region") |
 
 ## type
 
 Type specifies the key management system to use. Supported values are 'local' (default) for local key storage
-or 'aws\_kms' for AWS Key Management Service.
-When using 'aws\_kms,' the AWS credentials must be set using the standard AWS credential chain (in order of precedence).
+or 'aws_kms' for AWS Key Management Service.
+When using 'aws_kms,' the AWS credentials must be set using the standard AWS credential chain (in order of precedence).
 
-1. Environment variables (AWS\_ACCESS\_KEY\_ID, AWS\_SECRET\_ACCESS\_KEY, AWS\_SESSION\_TOKEN)
+1. Environment variables (AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, AWS_SESSION_TOKEN)
 2. Shared credentials file (\~/.aws/credentials)
 3. Shared config file (\~/.aws/config)
 4. IAM role for Amazon EC2 (via instance metadata service)
@@ -47,10 +47,10 @@ When using 'aws\_kms,' the AWS credentials must be set using the standard AWS cr
 | `"local"`   |             |
 | `"aws_kms"` |             |
 
-## key\_id
+## key_id
 
 KeyID is the AWS KMS key identifier (ARN or alias) used for signing operations.
-Required when Type is 'aws\_kms'.
+Required when Type is 'aws_kms'.
 
 `key_id`
 
@@ -58,14 +58,14 @@ Required when Type is 'aws\_kms'.
 
 * cannot be null
 
-### key\_id Type
+### key_id Type
 
 `string`
 
 ## region
 
 Region is the AWS region where the KMS key is located.
-Required when Type is 'aws\_kms'.
+Required when Type is 'aws_kms'.
 
 `region`
 

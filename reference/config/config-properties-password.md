@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## password Type
@@ -9,16 +9,16 @@
 
 # password Properties
 
-| Property                                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                       |
-| :---------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [acquire\_on\_registration](#acquire_on_registration) | `string`  | Required | cannot be null | [Config](config-properties-password-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/acquire_on_registration") |
-| [acquire\_on\_login](#acquire_on_login)               | `string`  | Required | cannot be null | [Config](config-properties-password-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/acquire_on_login")               |
-| [enabled](#enabled)                                   | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/enabled")                                 |
-| [min\_length](#min_length)                            | `integer` | Required | cannot be null | [Config](config-properties-password-properties-min_length "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/min_length")                           |
-| [optional](#optional)                                 | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-optional "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/optional")                               |
-| [recovery](#recovery)                                 | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-recovery "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/recovery")                               |
+| Property                                            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                       |
+| :-------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [acquire_on_registration](#acquire_on_registration) | `string`  | Required | cannot be null | [Config](config-properties-password-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/acquire_on_registration") |
+| [acquire_on_login](#acquire_on_login)               | `string`  | Required | cannot be null | [Config](config-properties-password-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/acquire_on_login")               |
+| [enabled](#enabled)                                 | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/enabled")                                 |
+| [min_length](#min_length)                           | `integer` | Required | cannot be null | [Config](config-properties-password-properties-min_length "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/min_length")                           |
+| [optional](#optional)                               | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-optional "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/optional")                               |
+| [recovery](#recovery)                               | `boolean` | Required | cannot be null | [Config](config-properties-password-properties-recovery "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/password/properties/recovery")                               |
 
-## acquire\_on\_registration
+## acquire_on_registration
 
 `acquire_on_registration` configures how users are prompted creating a password on registration.
 
@@ -28,11 +28,11 @@
 
 * cannot be null
 
-### acquire\_on\_registration Type
+### acquire_on_registration Type
 
 `string`
 
-### acquire\_on\_registration Constraints
+### acquire_on_registration Constraints
 
 **enum**: the value of this property must be equal to one of the following values:
 
@@ -42,7 +42,7 @@
 | `"conditional"` | Indicates that users are prompted to create a password on registration as long as the user does&#xA;						not have a passkey.&#xA;&#xA;						If passkeys are also conditionally acquired on registration, then users are given a choice as&#xA;						to what type of credential to register. |
 | `"never"`       | Indicates that users are never prompted to create a password on registration.                                                                                                                                                                                                                |
 
-### acquire\_on\_registration Default Value
+### acquire_on_registration Default Value
 
 The default value is:
 
@@ -50,7 +50,7 @@ The default value is:
 "always"
 ```
 
-## acquire\_on\_login
+## acquire_on_login
 
 `acquire_on_login` configures how users are prompted creating a password on login.
 
@@ -60,11 +60,11 @@ The default value is:
 
 * cannot be null
 
-### acquire\_on\_login Type
+### acquire_on_login Type
 
 `string`
 
-### acquire\_on\_login Constraints
+### acquire_on_login Constraints
 
 **enum**: the value of this property must be equal to one of the following values:
 
@@ -74,7 +74,7 @@ The default value is:
 | `"conditional"` | Indicates that users are prompted to create a password on login provided that&#xA;						they do not already have a password and do not have a passkey.&#xA;&#xA;						If passkeys are also conditionally acquired on login then users are given a choice as to what&#xA;						type of credential to register. |
 | `"never"`       | Indicates that users are never prompted to create a password on login.                                                                                                                                                                                                                                        |
 
-### acquire\_on\_login Default Value
+### acquire_on_login Default Value
 
 The default value is:
 
@@ -104,7 +104,7 @@ The default value is:
 true
 ```
 
-## min\_length
+## min_length
 
 `min_length` determines the minimum password length.
 
@@ -114,11 +114,11 @@ true
 
 * cannot be null
 
-### min\_length Type
+### min_length Type
 
 `integer`
 
-### min\_length Default Value
+### min_length Default Value
 
 The default value is:
 

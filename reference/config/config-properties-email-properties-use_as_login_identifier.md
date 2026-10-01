@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## use\_as\_login\_identifier Type
+## use_as_login_identifier Type
 
 `boolean`
 
-## use\_as\_login\_identifier Default Value
+## use_as_login_identifier Default Value
 
 The default value is:
 

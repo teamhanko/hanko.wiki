@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## allow\_time\_expiration Type
+## allow_time_expiration Type
 
 `boolean`
 
-## allow\_time\_expiration Default Value
+## allow_time_expiration Default Value
 
 The default value is:
 

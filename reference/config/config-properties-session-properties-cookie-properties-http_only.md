@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## http\_only Type
+## http_only Type
 
 `boolean`
 
-## http\_only Default Value
+## http_only Default Value
 
 The default value is:
 

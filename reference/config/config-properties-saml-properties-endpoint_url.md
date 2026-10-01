@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## endpoint\_url Type
+## endpoint_url Type
 
 `string`

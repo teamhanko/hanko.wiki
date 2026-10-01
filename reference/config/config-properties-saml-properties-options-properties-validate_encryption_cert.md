@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## validate\_encryption\_cert Type
+## validate_encryption_cert Type
 
 `boolean`
 
-## validate\_encryption\_cert Default Value
+## validate_encryption_cert Default Value
 
 The default value is:
 

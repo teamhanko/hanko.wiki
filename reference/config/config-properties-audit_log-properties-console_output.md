@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## console\_output Type
+## console_output Type
 
-`object` ([console\_output](config-properties-audit_log-properties-console_output))
+`object` ([console_output](config-properties-audit_log-properties-console_output))
 
-# console\_output Properties
+# console_output Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                             |
 | :------------------ | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

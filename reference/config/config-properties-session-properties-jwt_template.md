@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## jwt\_template Type
+## jwt_template Type
 
 `object` ([Details](config-properties-session-properties-jwt_template))
 
-# jwt\_template Properties
+# jwt_template Properties
 
 | Property          | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                   |
 | :---------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

@@ -1,12 +1,12 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## allowed\_redirect\_urls Type
+## allowed_redirect_urls Type
 
 `string[]`
 
-## allowed\_redirect\_urls Constraints
+## allowed_redirect_urls Constraints
 
 **minimum number of items**: the minimum number of items for this array is: `1`

@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## min\_length Type
+## min_length Type
 
 `integer`
 
-## min\_length Default Value
+## min_length Default Value
 
 The default value is:
 

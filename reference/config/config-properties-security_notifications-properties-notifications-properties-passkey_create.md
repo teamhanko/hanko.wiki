@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## passkey\_create Type
+## passkey_create Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-passkey_create))
 
-# passkey\_create Properties
+# passkey_create Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                         |
 | :------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

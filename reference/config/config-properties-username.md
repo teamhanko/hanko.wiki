@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## username Type
@@ -9,17 +9,17 @@
 
 # username Properties
 
-| Property                                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                                       |
-| :----------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [acquire\_on\_login](#acquire_on_login)                | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/acquire_on_login")               |
-| [acquire\_on\_registration](#acquire_on_registration)  | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/acquire_on_registration") |
-| [enabled](#enabled)                                    | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/enabled")                                 |
-| [max\_length](#max_length)                             | `integer` | Required | cannot be null | [Config](config-properties-username-properties-max_length "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/max_length")                           |
-| [min\_length](#min_length)                             | `integer` | Required | cannot be null | [Config](config-properties-username-properties-min_length "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/min_length")                           |
-| [optional](#optional)                                  | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-optional "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/optional")                               |
-| [use\_as\_login\_identifier](#use_as_login_identifier) | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-use_as_login_identifier "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/use_as_login_identifier") |
+| Property                                            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                       |
+| :-------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [acquire_on_login](#acquire_on_login)               | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-acquire_on_login "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/acquire_on_login")               |
+| [acquire_on_registration](#acquire_on_registration) | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-acquire_on_registration "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/acquire_on_registration") |
+| [enabled](#enabled)                                 | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/enabled")                                 |
+| [max_length](#max_length)                           | `integer` | Required | cannot be null | [Config](config-properties-username-properties-max_length "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/max_length")                           |
+| [min_length](#min_length)                           | `integer` | Required | cannot be null | [Config](config-properties-username-properties-min_length "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/min_length")                           |
+| [optional](#optional)                               | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-optional "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/optional")                               |
+| [use_as_login_identifier](#use_as_login_identifier) | `boolean` | Required | cannot be null | [Config](config-properties-username-properties-use_as_login_identifier "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/username/properties/use_as_login_identifier") |
 
-## acquire\_on\_login
+## acquire_on_login
 
 `acquire_on_login` determines whether users, provided that they do not already have set a username,
 are prompted to provide a username on login.
@@ -30,11 +30,11 @@ are prompted to provide a username on login.
 
 * cannot be null
 
-### acquire\_on\_login Type
+### acquire_on_login Type
 
 `boolean`
 
-### acquire\_on\_login Default Value
+### acquire_on_login Default Value
 
 The default value is:
 
@@ -42,7 +42,7 @@ The default value is:
 true
 ```
 
-## acquire\_on\_registration
+## acquire_on_registration
 
 `acquire_on_registration` determines whether users are prompted to provide a username on registration.
 
@@ -52,11 +52,11 @@ true
 
 * cannot be null
 
-### acquire\_on\_registration Type
+### acquire_on_registration Type
 
 `boolean`
 
-### acquire\_on\_registration Default Value
+### acquire_on_registration Default Value
 
 The default value is:
 
@@ -88,7 +88,7 @@ The default value is:
 false
 ```
 
-## max\_length
+## max_length
 
 `max_length` specifies the maximum allowed length of a username.
 
@@ -98,11 +98,11 @@ false
 
 * cannot be null
 
-### max\_length Type
+### max_length Type
 
 `integer`
 
-### max\_length Default Value
+### max_length Default Value
 
 The default value is:
 
@@ -110,7 +110,7 @@ The default value is:
 32
 ```
 
-## min\_length
+## min_length
 
 `min_length` specifies the minimum length of a username.
 
@@ -120,11 +120,11 @@ The default value is:
 
 * cannot be null
 
-### min\_length Type
+### min_length Type
 
 `integer`
 
-### min\_length Default Value
+### min_length Default Value
 
 The default value is:
 
@@ -155,7 +155,7 @@ The default value is:
 true
 ```
 
-## use\_as\_login\_identifier
+## use_as_login_identifier
 
 `use_as_login_identifier` determines whether usernames, if enabled, can be used for logging in.
 
@@ -165,11 +165,11 @@ true
 
 * cannot be null
 
-### use\_as\_login\_identifier Type
+### use_as_login_identifier Type
 
 `boolean`
 
-### use\_as\_login\_identifier Default Value
+### use_as_login_identifier Default Value
 
 The default value is:
 

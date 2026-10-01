@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## enable\_auth\_token\_header Type
+## enable_auth_token_header Type
 
 `boolean`
 
-## enable\_auth\_token\_header Default Value
+## enable_auth_token_header Default Value
 
 The default value is:
 

@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## mfa\_delete Type
+## mfa_delete Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-mfa_delete))
 
-# mfa\_delete Properties
+# mfa_delete Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                 |
 | :------------------ | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

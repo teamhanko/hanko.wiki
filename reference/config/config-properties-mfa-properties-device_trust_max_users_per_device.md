@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## device\_trust\_max\_users\_per\_device Type
+## device_trust_max_users_per_device Type
 
 `integer`
 
-## device\_trust\_max\_users\_per\_device Default Value
+## device_trust_max_users_per_device Default Value
 
 The default value is:
 

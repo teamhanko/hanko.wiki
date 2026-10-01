@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## device\_trust\_duration Type
+## device_trust_duration Type
 
 `string`
 
-## device\_trust\_duration Default Value
+## device_trust_duration Default Value
 
 The default value is:
 

@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## allow\_linking Type
+## allow_linking Type
 
 `boolean`
 
-## allow\_linking Default Value
+## allow_linking Default Value
 
 The default value is:
 

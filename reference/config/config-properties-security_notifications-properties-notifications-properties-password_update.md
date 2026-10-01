@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## password\_update Type
+## password_update Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-password_update))
 
-# password\_update Properties
+# password_update Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                           |
 | :------------------ | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

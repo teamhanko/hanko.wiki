@@ -1,21 +1,21 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## relying\_party Type
+## relying_party Type
 
-`object` ([relying\_party](config-properties-webauthn-properties-relying_party))
+`object` ([relying_party](config-properties-webauthn-properties-relying_party))
 
-# relying\_party Properties
+# relying_party Properties
 
-| Property                       | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                   |
-| :----------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [display\_name](#display_name) | `string` | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-display_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/display_name") |
-| [id](#id)                      | `string` | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-id "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/id")                     |
-| [origins](#origins)            | `array`  | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-origins "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/origins")           |
+| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                   |
+| :---------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [display_name](#display_name) | `string` | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-display_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/display_name") |
+| [id](#id)                     | `string` | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-id "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/id")                     |
+| [origins](#origins)           | `array`  | Required | cannot be null | [Config](config-properties-webauthn-properties-relying_party-properties-origins "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/webauthn/properties/relying_party/properties/origins")           |
 
-## display\_name
+## display_name
 
 `display_name` is the service's name that some WebAuthn Authenticators will display to the user during registration
 and authentication ceremonies.
@@ -26,11 +26,11 @@ and authentication ceremonies.
 
 * cannot be null
 
-### display\_name Type
+### display_name Type
 
 `string`
 
-### display\_name Default Value
+### display_name Default Value
 
 The default value is:
 

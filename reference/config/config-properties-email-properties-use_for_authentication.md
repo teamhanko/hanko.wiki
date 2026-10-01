@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## use\_for\_authentication Type
+## use_for_authentication Type
 
 `boolean`
 
-## use\_for\_authentication Default Value
+## use_for_authentication Default Value
 
 The default value is:
 

@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## show\_account\_existence\_hints Type
+## show_account_existence_hints Type
 
 `boolean`
 
-## show\_account\_existence\_hints Default Value
+## show_account_existence_hints Default Value
 
 The default value is:
 

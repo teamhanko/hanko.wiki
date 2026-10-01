@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## notifications Type
@@ -9,17 +9,17 @@
 
 # notifications Properties
 
-| Property                                        | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                               |
-| :---------------------------------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [password\_update](#password_update)            | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-password_update "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/password_update")           |
-| [primary\_email\_update](#primary_email_update) | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-primary_email_update "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/primary_email_update") |
-| [email\_create](#email_create)                  | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/email_create")                 |
-| [email\_delete](#email_delete)                  | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_delete "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/email_delete")                 |
-| [passkey\_create](#passkey_create)              | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-passkey_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/passkey_create")             |
-| [mfa\_create](#mfa_create)                      | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-mfa_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/mfa_create")                     |
-| [mfa\_delete](#mfa_delete)                      | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-mfa_delete "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/mfa_delete")                     |
+| Property                                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                               |
+| :-------------------------------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [password_update](#password_update)           | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-password_update "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/password_update")           |
+| [primary_email_update](#primary_email_update) | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-primary_email_update "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/primary_email_update") |
+| [email_create](#email_create)                 | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/email_create")                 |
+| [email_delete](#email_delete)                 | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-email_delete "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/email_delete")                 |
+| [passkey_create](#passkey_create)             | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-passkey_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/passkey_create")             |
+| [mfa_create](#mfa_create)                     | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-mfa_create "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/mfa_create")                     |
+| [mfa_delete](#mfa_delete)                     | `object` | Required | cannot be null | [Config](config-properties-security_notifications-properties-notifications-properties-mfa_delete "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/security_notifications/properties/notifications/properties/mfa_delete")                     |
 
-## password\_update
+## password_update
 
 
 
@@ -29,11 +29,11 @@
 
 * cannot be null
 
-### password\_update Type
+### password_update Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-password_update))
 
-## primary\_email\_update
+## primary_email_update
 
 
 
@@ -43,11 +43,11 @@
 
 * cannot be null
 
-### primary\_email\_update Type
+### primary_email_update Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-primary_email_update))
 
-## email\_create
+## email_create
 
 
 
@@ -57,11 +57,11 @@
 
 * cannot be null
 
-### email\_create Type
+### email_create Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-email_create))
 
-## email\_delete
+## email_delete
 
 
 
@@ -71,11 +71,11 @@
 
 * cannot be null
 
-### email\_delete Type
+### email_delete Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-email_delete))
 
-## passkey\_create
+## passkey_create
 
 
 
@@ -85,11 +85,11 @@
 
 * cannot be null
 
-### passkey\_create Type
+### passkey_create Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-passkey_create))
 
-## mfa\_create
+## mfa_create
 
 
 
@@ -99,11 +99,11 @@
 
 * cannot be null
 
-### mfa\_create Type
+### mfa_create Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-mfa_create))
 
-## mfa\_delete
+## mfa_delete
 
 
 
@@ -113,6 +113,6 @@
 
 * cannot be null
 
-### mfa\_delete Type
+### mfa_delete Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-mfa_delete))

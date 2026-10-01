@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## conn\_max\_idletime Type
+## conn_max_idletime Type
 
 `integer`

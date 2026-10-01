@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## skip\_email\_verification Type
+## skip_email_verification Type
 
 `boolean`

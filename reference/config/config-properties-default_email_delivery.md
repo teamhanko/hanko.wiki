@@ -1,20 +1,20 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## default\_email\_delivery Type
+## default_email_delivery Type
 
-`object` ([default\_email\_delivery](config-properties-default_email_delivery))
+`object` ([default_email_delivery](config-properties-default_email_delivery))
 
-# default\_email\_delivery Properties
+# default_email_delivery Properties
 
-| Property                       | Type      | Required | Nullable       | Defined by                                                                                                                                                                                             |
-| :----------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled)            | `boolean` | Required | cannot be null | [Config](config-properties-default_email_delivery-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/default_email_delivery/properties/enabled")           |
-| [from\_address](#from_address) | `string`  | Required | cannot be null | [Config](config-properties-default_email_delivery-properties-from_address "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/default_email_delivery/properties/from_address") |
-| [from\_name](#from_name)       | `string`  | Required | cannot be null | [Config](config-properties-default_email_delivery-properties-from_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/default_email_delivery/properties/from_name")       |
-| [smtp](#smtp)                  | `object`  | Required | cannot be null | [Config](config-properties-default_email_delivery-properties-smtp "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/default_email_delivery/properties/smtp")                 |
+| Property                      | Type      | Required | Nullable       | Defined by                                                                                                                                                                                             |
+| :---------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled)           | `boolean` | Required | cannot be null | [Config](config-properties-default_email_delivery-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/default_email_delivery/properties/enabled")           |
+| [from_address](#from_address) | `string`  | Required | cannot be null | [Config](config-properties-default_email_delivery-properties-from_address "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/default_email_delivery/properties/from_address") |
+| [from_name](#from_name)       | `string`  | Required | cannot be null | [Config](config-properties-default_email_delivery-properties-from_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/default_email_delivery/properties/from_name")       |
+| [smtp](#smtp)                 | `object`  | Required | cannot be null | [Config](config-properties-default_email_delivery-properties-smtp "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/default_email_delivery/properties/smtp")                 |
 
 ## enabled
 
@@ -39,7 +39,7 @@ The default value is:
 true
 ```
 
-## from\_address
+## from_address
 
 `from_address` configures the sender address of emails sent to users.
 
@@ -49,11 +49,11 @@ true
 
 * cannot be null
 
-### from\_address Type
+### from_address Type
 
 `string`
 
-### from\_address Default Value
+### from_address Default Value
 
 The default value is:
 
@@ -61,7 +61,7 @@ The default value is:
 "noreply@hanko.io"
 ```
 
-## from\_name
+## from_name
 
 `from_name` configures the sender name of emails sent to users.
 
@@ -71,11 +71,11 @@ The default value is:
 
 * cannot be null
 
-### from\_name Type
+### from_name Type
 
 `string`
 
-### from\_name Default Value
+### from_name Default Value
 
 The default value is:
 

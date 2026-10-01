@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## allow\_revocation Type
+## allow_revocation Type
 
 `boolean`
 
-## allow\_revocation Default Value
+## allow_revocation Default Value
 
 The default value is:
 

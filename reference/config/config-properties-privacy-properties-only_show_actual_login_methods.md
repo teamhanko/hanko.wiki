@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## only\_show\_actual\_login\_methods Type
+## only_show_actual_login_methods Type
 
 `boolean`
 
-## only\_show\_actual\_login\_methods Default Value
+## only_show_actual_login_methods Default Value
 
 The default value is:
 

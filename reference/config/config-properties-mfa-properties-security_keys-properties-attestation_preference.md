@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## attestation\_preference Type
+## attestation_preference Type
 
 `string`
 
-## attestation\_preference Constraints
+## attestation_preference Constraints
 
 **enum**: the value of this property must be equal to one of the following values:
 
@@ -17,7 +17,7 @@
 | `"indirect"` |             |
 | `"none"`     |             |
 
-## attestation\_preference Default Value
+## attestation_preference Default Value
 
 The default value is:
 

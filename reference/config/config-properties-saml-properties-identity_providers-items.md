@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## items Type
@@ -9,14 +9,14 @@
 
 # items Properties
 
-| Property                                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                       |
-| :---------------------------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [enabled](#enabled)                                   | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/enabled")                                 |
-| [name](#name)                                         | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/name")                                       |
-| [domain](#domain)                                     | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-domain "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/domain")                                   |
-| [metadata\_url](#metadata_url)                        | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-metadata_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/metadata_url")                       |
-| [skip\_email\_verification](#skip_email_verification) | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-skip_email_verification "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/skip_email_verification") |
-| [attribute\_map](#attribute_map)                      | `object`  | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map")                     |
+| Property                                            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                       |
+| :-------------------------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [enabled](#enabled)                                 | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/enabled")                                 |
+| [name](#name)                                       | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/name")                                       |
+| [domain](#domain)                                   | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-domain "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/domain")                                   |
+| [metadata_url](#metadata_url)                       | `string`  | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-metadata_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/metadata_url")                       |
+| [skip_email_verification](#skip_email_verification) | `boolean` | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-skip_email_verification "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/skip_email_verification") |
+| [attribute_map](#attribute_map)                     | `object`  | Required | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map")                     |
 
 ## enabled
 
@@ -69,7 +69,7 @@ This tag defines for which domain the idp is used.
 
 `string`
 
-## metadata\_url
+## metadata_url
 
 `metadata_url` is the URL the API can retrieve IdP metadata from.
 
@@ -79,11 +79,11 @@ This tag defines for which domain the idp is used.
 
 * cannot be null
 
-### metadata\_url Type
+### metadata_url Type
 
 `string`
 
-## skip\_email\_verification
+## skip_email_verification
 
 `skip_email_verification` determines whether the check if the `email_verified` attribute in the IdP response
 will be skipped.
@@ -94,11 +94,11 @@ will be skipped.
 
 * cannot be null
 
-### skip\_email\_verification Type
+### skip_email_verification Type
 
 `boolean`
 
-## attribute\_map
+## attribute_map
 
 `attribute_map` is a map of attributes used to map attributes in IdP response to custom attributes at
 Hanko.
@@ -109,6 +109,6 @@ Hanko.
 
 * cannot be null
 
-### attribute\_map Type
+### attribute_map Type
 
-`object` ([attribute\_map](config-properties-saml-properties-identity_providers-items-properties-attribute_map))
+`object` ([attribute_map](config-properties-saml-properties-identity_providers-items-properties-attribute_map))

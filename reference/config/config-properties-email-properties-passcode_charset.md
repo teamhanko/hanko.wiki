@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## passcode\_charset Type
+## passcode_charset Type
 
 `string`
 
-## passcode\_charset Constraints
+## passcode_charset Constraints
 
 **enum**: the value of this property must be equal to one of the following values:
 
@@ -15,8 +15,9 @@
 | :--------------- | :---------- |
 | `"numeric"`      |             |
 | `"alphanumeric"` |             |
+| `"static"`       |             |
 
-## passcode\_charset Default Value
+## passcode_charset Default Value
 
 The default value is:
 

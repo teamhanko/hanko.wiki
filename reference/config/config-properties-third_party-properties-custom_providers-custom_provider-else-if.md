@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## if Type
@@ -9,11 +9,11 @@ unknown
 
 # if Properties
 
-| Property                         | Type   | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                      |
-| :------------------------------- | :----- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [use\_discovery](#use_discovery) | Merged | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-else-if-properties-use_discovery "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/custom_providers/additionalProperties/else/if/properties/use_discovery") |
+| Property                        | Type   | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                      |
+| :------------------------------ | :----- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [use_discovery](#use_discovery) | Merged | Optional | cannot be null | [Config](config-properties-third_party-properties-custom_providers-custom_provider-else-if-properties-use_discovery "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/custom_providers/additionalProperties/else/if/properties/use_discovery") |
 
-## use\_discovery
+## use_discovery
 
 
 
@@ -23,7 +23,7 @@ unknown
 
 * cannot be null
 
-### use\_discovery Type
+### use_discovery Type
 
 merged type ([Details](config-properties-third_party-properties-custom_providers-custom_provider-else-if-properties-use_discovery))
 

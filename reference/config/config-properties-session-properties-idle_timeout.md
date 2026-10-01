@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## idle\_timeout Type
+## idle_timeout Type
 
 `string`
 
-## idle\_timeout Default Value
+## idle_timeout Default Value
 
 The default value is:
 

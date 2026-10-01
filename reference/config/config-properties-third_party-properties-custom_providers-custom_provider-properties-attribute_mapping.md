@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## attribute\_mapping Type
+## attribute_mapping Type
 
 `object` ([Details](config-properties-third_party-properties-custom_providers-custom_provider-properties-attribute_mapping))
 
-# attribute\_mapping Properties
+# attribute_mapping Properties
 
 | Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                                                        |
 | :-------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

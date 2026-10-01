@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## cookie Type
@@ -9,14 +9,14 @@
 
 # cookie Properties
 
-| Property                 | Type      | Required | Nullable       | Defined by                                                                                                                                                                                             |
-| :----------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [domain](#domain)        | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-domain "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/domain")       |
-| [http\_only](#http_only) | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-http_only "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/http_only") |
-| [name](#name)            | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/name")           |
-| [retention](#retention)  | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-retention "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/retention") |
-| [same\_site](#same_site) | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-same_site "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/same_site") |
-| [secure](#secure)        | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-secure "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/secure")       |
+| Property                | Type      | Required | Nullable       | Defined by                                                                                                                                                                                             |
+| :---------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [domain](#domain)       | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-domain "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/domain")       |
+| [http_only](#http_only) | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-http_only "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/http_only") |
+| [name](#name)           | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/name")           |
+| [retention](#retention) | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-retention "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/retention") |
+| [same_site](#same_site) | `string`  | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-same_site "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/same_site") |
+| [secure](#secure)       | `boolean` | Required | cannot be null | [Config](config-properties-session-properties-cookie-properties-secure "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/session/properties/cookie/properties/secure")       |
 
 ## domain
 
@@ -42,7 +42,7 @@ The default value is:
 "hanko"
 ```
 
-## http\_only
+## http_only
 
 `http_only` determines whether cookies are HTTP only or accessible by Javascript.
 
@@ -52,11 +52,11 @@ The default value is:
 
 * cannot be null
 
-### http\_only Type
+### http_only Type
 
 `boolean`
 
-### http\_only Default Value
+### http_only Default Value
 
 The default value is:
 
@@ -118,7 +118,7 @@ The default value is:
 "persistent"
 ```
 
-## same\_site
+## same_site
 
 `same_site` controls whether a cookie is sent with cross-site requests.
 See [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#samesitesamesite-value) for
@@ -130,11 +130,11 @@ more details.
 
 * cannot be null
 
-### same\_site Type
+### same_site Type
 
 `string`
 
-### same\_site Constraints
+### same_site Constraints
 
 **enum**: the value of this property must be equal to one of the following values:
 
@@ -144,7 +144,7 @@ more details.
 | `"lax"`    |             |
 | `"none"`   |             |
 
-### same\_site Default Value
+### same_site Default Value
 
 The default value is:
 

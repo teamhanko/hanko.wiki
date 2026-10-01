@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## database Type
@@ -9,21 +9,21 @@
 
 # database Properties
 
-| Property                                  | Type      | Required | Nullable       | Defined by                                                                                                                                                                           |
-| :---------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [conn\_max\_lifetime](#conn_max_lifetime) | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-conn_max_lifetime "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/conn_max_lifetime") |
-| [conn\_max\_idletime](#conn_max_idletime) | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-conn_max_idletime "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/conn_max_idletime") |
-| [database](#database)                     | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-database "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/database")                   |
-| [dialect](#dialect)                       | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-dialect "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/dialect")                     |
-| [host](#host)                             | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-host "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/host")                           |
-| [idle\_pool](#idle_pool)                  | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-idle_pool "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/idle_pool")                 |
-| [password](#password)                     | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-password "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/password")                   |
-| [pool](#pool)                             | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-pool "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/pool")                           |
-| [port](#port)                             | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-port "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/port")                           |
-| [url](#url)                               | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/url")                             |
-| [user](#user)                             | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-user "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/user")                           |
+| Property                                | Type      | Required | Nullable       | Defined by                                                                                                                                                                           |
+| :-------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [conn_max_lifetime](#conn_max_lifetime) | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-conn_max_lifetime "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/conn_max_lifetime") |
+| [conn_max_idletime](#conn_max_idletime) | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-conn_max_idletime "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/conn_max_idletime") |
+| [database](#database)                   | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-database "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/database")                   |
+| [dialect](#dialect)                     | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-dialect "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/dialect")                     |
+| [host](#host)                           | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-host "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/host")                           |
+| [idle_pool](#idle_pool)                 | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-idle_pool "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/idle_pool")                 |
+| [password](#password)                   | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-password "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/password")                   |
+| [pool](#pool)                           | `integer` | Optional | cannot be null | [Config](config-properties-database-properties-pool "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/pool")                           |
+| [port](#port)                           | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-port "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/port")                           |
+| [url](#url)                             | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/url")                             |
+| [user](#user)                           | `string`  | Optional | cannot be null | [Config](config-properties-database-properties-user "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/database/properties/user")                           |
 
-## conn\_max\_lifetime
+## conn_max_lifetime
 
 `conn_max_lifetime` sets the maximum amount of time a connection may be reused.
 It must be a (possibly signed) sequence of decimal numbers, each with optional fraction and a unit suffix,
@@ -36,11 +36,11 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
 * cannot be null
 
-### conn\_max\_lifetime Type
+### conn_max_lifetime Type
 
 `integer`
 
-## conn\_max\_idletime
+## conn_max_idletime
 
 `conn_max_idletime` sets the maximum number of connections in the idle connection pool.
 It must be a (possibly signed) sequence of decimal numbers, each with optional fraction and a unit suffix,
@@ -53,7 +53,7 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
 * cannot be null
 
-### conn\_max\_idletime Type
+### conn_max_idletime Type
 
 `integer`
 
@@ -134,7 +134,7 @@ The default value is:
 "localhost"
 ```
 
-## idle\_pool
+## idle_pool
 
 `idle_pool` sets the maximum number of connections in the idle connection pool.
 
@@ -144,11 +144,11 @@ The default value is:
 
 * cannot be null
 
-### idle\_pool Type
+### idle_pool Type
 
 `integer`
 
-### idle\_pool Default Value
+### idle_pool Default Value
 
 The default value is:
 

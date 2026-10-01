@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## default\_redirect\_url Type
+## default_redirect_url Type
 
 `string`

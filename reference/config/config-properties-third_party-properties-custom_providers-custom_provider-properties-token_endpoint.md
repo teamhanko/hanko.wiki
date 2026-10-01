@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## token\_endpoint Type
+## token_endpoint Type
 
 `string`

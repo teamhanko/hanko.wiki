@@ -1,22 +1,22 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## third\_party Type
+## third_party Type
 
-`object` ([third\_party](config-properties-third_party))
+`object` ([third_party](config-properties-third_party))
 
-# third\_party Properties
+# third_party Properties
 
-| Property                                          | Type     | Required | Nullable       | Defined by                                                                                                                                                                                         |
-| :------------------------------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [providers](#providers)                           | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers")                         |
-| [custom\_providers](#custom_providers)            | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-custom_providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/custom_providers")           |
-| [redirect\_url](#redirect_url)                    | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/redirect_url")                   |
-| [error\_redirect\_url](#error_redirect_url)       | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-error_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/error_redirect_url")       |
-| [default\_redirect\_url](#default_redirect_url)   | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/default_redirect_url")   |
-| [allowed\_redirect\_urls](#allowed_redirect_urls) | `array`  | Required | cannot be null | [Config](config-properties-third_party-properties-allowed_redirect_urls "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/allowed_redirect_urls") |
+| Property                                        | Type     | Required | Nullable       | Defined by                                                                                                                                                                                         |
+| :---------------------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [providers](#providers)                         | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers")                         |
+| [custom_providers](#custom_providers)           | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-custom_providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/custom_providers")           |
+| [redirect_url](#redirect_url)                   | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/redirect_url")                   |
+| [error_redirect_url](#error_redirect_url)       | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-error_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/error_redirect_url")       |
+| [default_redirect_url](#default_redirect_url)   | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/default_redirect_url")   |
+| [allowed_redirect_urls](#allowed_redirect_urls) | `array`  | Required | cannot be null | [Config](config-properties-third_party-properties-allowed_redirect_urls "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/allowed_redirect_urls") |
 
 ## providers
 
@@ -32,9 +32,17 @@
 
 `object` ([providers](config-properties-third_party-properties-providers))
 
-## custom\_providers
+## custom_providers
 
-\`custom\_providers contains the configurations for custom OAuth/OIDC identity providers.
+\`custom_providers contains the configurations for custom OAuth/OIDC identity providers.
+
+Treat each key here as permanent once you've configured custom_claim_mapping on it: if
+this provider maps to any tenant-defined custom claim (see custom_claims.definitions),
+renaming the key changes the provider's internal identity, and any custom claims
+already set by users who signed in through it become orphaned - still stored, and still
+overwritable the next time that user signs in through the renamed connection, but no
+longer clearable by it if it later stops asserting a value. Prefer adding a new entry
+over renaming an existing one if this applies to you.
 
 `custom_providers`
 
@@ -42,11 +50,11 @@
 
 * cannot be null
 
-### custom\_providers Type
+### custom_providers Type
 
-`object` ([custom\_providers](config-properties-third_party-properties-custom_providers))
+`object` ([custom_providers](config-properties-third_party-properties-custom_providers))
 
-## redirect\_url
+## redirect_url
 
 `redirect_url` is the URL the third party provider redirects to with an authorization code. Must consist of the base URL
 of your running Hanko backend instance and the `callback` endpoint of the API,
@@ -60,26 +68,26 @@ Required if any of the [`providers`](#providers) are `enabled`.
 
 * cannot be null
 
-### redirect\_url Type
+### redirect_url Type
 
 `string`
 
-### redirect\_url Examples
+### redirect_url Examples
 
 ```yaml
 https://yourinstance.com/thirdparty/callback
 
 ```
 
-## error\_redirect\_url
+## error_redirect_url
 
 `error_redirect_url` is the URL the backend redirects to if an error occurs during third party sign-in.
-Errors are provided as 'error' and 'error\_description' query params in the redirect location URL.
+Errors are provided as 'error' and 'error_description' query params in the redirect location URL.
 
 When using the Hanko web components it should be the URL of the page that embeds the web component such that
 errors can be processed properly by the web component.
 
-You do not have to add this URL to the 'allowed\_redirect\_urls', it is automatically included when validating
+You do not have to add this URL to the 'allowed_redirect_urls', it is automatically included when validating
 redirect URLs.
 
 Required if any of the [`providers`](#providers) are `enabled`. Must not have trailing slash.
@@ -90,11 +98,11 @@ Required if any of the [`providers`](#providers) are `enabled`. Must not have tr
 
 * cannot be null
 
-### error\_redirect\_url Type
+### error_redirect_url Type
 
 `string`
 
-## default\_redirect\_url
+## default_redirect_url
 
 `default_redirect_url` is the URL the backend redirects to after it successfully verified
 the response from any third party provider.
@@ -107,11 +115,11 @@ Must not have trailing slash.
 
 * cannot be null
 
-### default\_redirect\_url Type
+### default_redirect_url Type
 
 `string`
 
-## allowed\_redirect\_urls
+## allowed_redirect_urls
 
 `allowed_redirect_urls` is a list of URLs the backend is allowed to redirect to after third party sign-in was
 successful.
@@ -134,10 +142,10 @@ Must not be empty if any of the [`providers`](#providers) are `enabled`. URLs in
 
 * cannot be null
 
-### allowed\_redirect\_urls Type
+### allowed_redirect_urls Type
 
 `string[]`
 
-### allowed\_redirect\_urls Constraints
+### allowed_redirect_urls Constraints
 
 **minimum number of items**: the minimum number of items for this array is: `1`

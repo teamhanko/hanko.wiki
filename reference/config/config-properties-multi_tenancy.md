@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## multi\_tenancy Type
+## multi_tenancy Type
 
 `object` ([Details](config-properties-multi_tenancy))
 
-# multi\_tenancy Properties
+# multi_tenancy Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                 |
 | :------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

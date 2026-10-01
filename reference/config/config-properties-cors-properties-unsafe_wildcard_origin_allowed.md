@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## unsafe\_wildcard\_origin\_allowed Type
+## unsafe_wildcard_origin_allowed Type
 
-`boolean` ([unsafe\_wildcard\_origin\_allowed](config-properties-cors-properties-unsafe_wildcard_origin_allowed))
+`boolean` ([unsafe_wildcard_origin_allowed](config-properties-cors-properties-unsafe_wildcard_origin_allowed))
 
-## unsafe\_wildcard\_origin\_allowed Default Value
+## unsafe_wildcard_origin_allowed Default Value
 
 The default value is:
 

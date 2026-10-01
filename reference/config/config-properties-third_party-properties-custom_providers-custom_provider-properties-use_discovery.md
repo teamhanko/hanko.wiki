@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## use\_discovery Type
+## use_discovery Type
 
 `boolean`
 
-## use\_discovery Default Value
+## use_discovery Default Value
 
 The default value is:
 

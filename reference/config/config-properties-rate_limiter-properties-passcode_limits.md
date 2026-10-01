@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## passcode\_limits Type
+## passcode_limits Type
 
 `object` ([Details](config-properties-rate_limiter-properties-passcode_limits))
 
-# passcode\_limits Properties
+# passcode_limits Properties
 
 | Property              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                       |
 | :-------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

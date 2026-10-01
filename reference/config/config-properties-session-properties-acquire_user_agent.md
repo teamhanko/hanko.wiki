@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## acquire\_user\_agent Type
+## acquire_user_agent Type
 
 `boolean`
 
-## acquire\_user\_agent Default Value
+## acquire_user_agent Default Value
 
 The default value is:
 

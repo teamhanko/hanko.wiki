@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## email\_create Type
+## email_create Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-email_create))
 
-# email\_create Properties
+# email_create Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                     |
 | :------------------ | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

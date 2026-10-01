@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## custom\_providers Type
+## custom_providers Type
 
-`object` ([custom\_providers](config-properties-third_party-properties-custom_providers))
+`object` ([custom_providers](config-properties-third_party-properties-custom_providers))
 
-# custom\_providers Properties
+# custom_providers Properties
 
 | Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                    |
 | :-------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -25,4 +25,4 @@ Additional properties are allowed, as long as they follow this schema:
 
 ### additionalProperties Type
 
-`object` ([custom\_provider](config-properties-third_party-properties-custom_providers-custom_provider))
+`object` ([custom_provider](config-properties-third_party-properties-custom_providers-custom_provider))

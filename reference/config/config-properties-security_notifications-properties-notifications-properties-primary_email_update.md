@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## primary\_email\_update Type
+## primary_email_update Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-primary_email_update))
 
-# primary\_email\_update Properties
+# primary_email_update Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                                     |
 | :------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

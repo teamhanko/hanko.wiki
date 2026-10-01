@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## security\_notifications Type
+## security_notifications Type
 
 `object` ([Details](config-properties-security_notifications))
 
-# security\_notifications Properties
+# security_notifications Properties
 
 | Property                        | Type     | Required | Nullable       | Defined by                                                                                                                                                                                               |
 | :------------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

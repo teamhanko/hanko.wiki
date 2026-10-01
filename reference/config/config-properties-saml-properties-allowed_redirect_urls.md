@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## allowed\_redirect\_urls Type
+## allowed_redirect_urls Type
 
 `string[]`

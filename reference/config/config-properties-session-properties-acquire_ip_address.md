@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## acquire\_ip\_address Type
+## acquire_ip_address Type
 
 `boolean`
 
-## acquire\_ip\_address Default Value
+## acquire_ip_address Default Value
 
 The default value is:
 

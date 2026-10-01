@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## same\_site Type
+## same_site Type
 
 `string`
 
-## same\_site Constraints
+## same_site Constraints
 
 **enum**: the value of this property must be equal to one of the following values:
 
@@ -17,7 +17,7 @@
 | `"lax"`    |             |
 | `"none"`   |             |
 
-## same\_site Default Value
+## same_site Default Value
 
 The default value is:
 

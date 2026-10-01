@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## acquire\_on\_login Type
+## acquire_on_login Type
 
 `string`
 
-## acquire\_on\_login Constraints
+## acquire_on_login Constraints
 
 **enum**: the value of this property must be equal to one of the following values:
 
@@ -17,7 +17,7 @@
 | `"conditional"` | Indicates that users are prompted to create a passkey on login provided that&#xA;						they do not already have a passkey and do not have a password.&#xA;&#xA;						If passkeys are also conditionally acquired on login then users are given a choice as to what&#xA;						type of credential to register. |
 | `"never"`       | Indicates that users are never prompted to create a passkey on login.                                                                                                                                                                                                                                        |
 
-## acquire\_on\_login Default Value
+## acquire_on_login Default Value
 
 The default value is:
 

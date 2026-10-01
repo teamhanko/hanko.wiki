@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## phone\_verified Type
+## phone_verified Type
 
 `string`

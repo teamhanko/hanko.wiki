@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## mfa\_create Type
+## mfa_create Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-mfa_create))
 
-# mfa\_create Properties
+# mfa_create Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                 |
 | :------------------ | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

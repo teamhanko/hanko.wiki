@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## account Type
@@ -9,12 +9,12 @@
 
 # account Properties
 
-| Property                           | Type      | Required | Nullable       | Defined by                                                                                                                                                                   |
-| :--------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [allow\_deletion](#allow_deletion) | `boolean` | Required | cannot be null | [Config](config-properties-account-properties-allow_deletion "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/account/properties/allow_deletion") |
-| [allow\_signup](#allow_signup)     | `boolean` | Required | cannot be null | [Config](config-properties-account-properties-allow_signup "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/account/properties/allow_signup")     |
+| Property                          | Type      | Required | Nullable       | Defined by                                                                                                                                                                   |
+| :-------------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [allow_deletion](#allow_deletion) | `boolean` | Required | cannot be null | [Config](config-properties-account-properties-allow_deletion "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/account/properties/allow_deletion") |
+| [allow_signup](#allow_signup)     | `boolean` | Required | cannot be null | [Config](config-properties-account-properties-allow_signup "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/account/properties/allow_signup")     |
 
-## allow\_deletion
+## allow_deletion
 
 `allow_deletion` determines whether users can delete their accounts.
 
@@ -24,11 +24,11 @@
 
 * cannot be null
 
-### allow\_deletion Type
+### allow_deletion Type
 
 `boolean`
 
-### allow\_deletion Default Value
+### allow_deletion Default Value
 
 The default value is:
 
@@ -36,7 +36,7 @@ The default value is:
 false
 ```
 
-## allow\_signup
+## allow_signup
 
 `allow_signup` determines whether users are able to create new accounts.
 
@@ -46,11 +46,11 @@ false
 
 * cannot be null
 
-### allow\_signup Type
+### allow_signup Type
 
 `boolean`
 
-### allow\_signup Default Value
+### allow_signup Default Value
 
 The default value is:
 

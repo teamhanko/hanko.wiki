@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## device\_trust\_cookie\_name Type
+## device_trust_cookie_name Type
 
 `string`
 
-## device\_trust\_cookie\_name Default Value
+## device_trust_cookie_name Default Value
 
 The default value is:
 

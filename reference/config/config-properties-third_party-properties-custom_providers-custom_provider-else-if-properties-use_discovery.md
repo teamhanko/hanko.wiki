@@ -1,9 +1,9 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## use\_discovery Type
+## use_discovery Type
 
 merged type ([Details](config-properties-third_party-properties-custom_providers-custom_provider-else-if-properties-use_discovery))
 

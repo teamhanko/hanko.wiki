@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## email\_delete Type
+## email_delete Type
 
 `object` ([Details](config-properties-security_notifications-properties-notifications-properties-email_delete))
 
-# email\_delete Properties
+# email_delete Properties
 
 | Property            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                     |
 | :------------------ | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

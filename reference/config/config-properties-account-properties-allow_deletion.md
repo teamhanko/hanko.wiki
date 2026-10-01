@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## allow\_deletion Type
+## allow_deletion Type
 
 `boolean`
 
-## allow\_deletion Default Value
+## allow_deletion Default Value
 
 The default value is:
 

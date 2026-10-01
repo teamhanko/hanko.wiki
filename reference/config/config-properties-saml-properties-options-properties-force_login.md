@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## force\_login Type
+## force_login Type
 
 `boolean`
 
-## force\_login Default Value
+## force_login Default Value
 
 The default value is:
 

@@ -1,34 +1,35 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## attribute\_map Type
+## attribute_map Type
 
-`object` ([attribute\_map](config-properties-saml-properties-identity_providers-items-properties-attribute_map))
+`object` ([attribute_map](config-properties-saml-properties-identity_providers-items-properties-attribute_map))
 
-# attribute\_map Properties
+# attribute_map Properties
 
-| Property                                   | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                               |
-| :----------------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [name](#name)                              | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/name")                             |
-| [family\_name](#family_name)               | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-family_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/family_name")               |
-| [given\_name](#given_name)                 | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-given_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/given_name")                 |
-| [middle\_name](#middle_name)               | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-middle_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/middle_name")               |
-| [nickname](#nickname)                      | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-nickname "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/nickname")                     |
-| [preferred\_username](#preferred_username) | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-preferred_username "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/preferred_username") |
-| [profile](#profile)                        | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-profile "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/profile")                       |
-| [picture](#picture)                        | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-picture "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/picture")                       |
-| [website](#website)                        | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-website "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/website")                       |
-| [gender](#gender)                          | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-gender "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/gender")                         |
-| [birthdate](#birthdate)                    | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-birthdate "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/birthdate")                   |
-| [zone\_info](#zone_info)                   | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-zone_info "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/zone_info")                   |
-| [locale](#locale)                          | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-locale "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/locale")                         |
-| [updated\_at](#updated_at)                 | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/updated_at")                 |
-| [email](#email)                            | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-email "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/email")                           |
-| [email\_verified](#email_verified)         | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-email_verified "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/email_verified")         |
-| [phone](#phone)                            | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-phone "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/phone")                           |
-| [phone\_verified](#phone_verified)         | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-phone_verified "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/phone_verified")         |
+| Property                                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                               |
+| :---------------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [name](#name)                             | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/name")                             |
+| [family_name](#family_name)               | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-family_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/family_name")               |
+| [given_name](#given_name)                 | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-given_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/given_name")                 |
+| [middle_name](#middle_name)               | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-middle_name "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/middle_name")               |
+| [nickname](#nickname)                     | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-nickname "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/nickname")                     |
+| [preferred_username](#preferred_username) | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-preferred_username "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/preferred_username") |
+| [profile](#profile)                       | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-profile "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/profile")                       |
+| [picture](#picture)                       | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-picture "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/picture")                       |
+| [website](#website)                       | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-website "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/website")                       |
+| [gender](#gender)                         | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-gender "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/gender")                         |
+| [birthdate](#birthdate)                   | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-birthdate "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/birthdate")                   |
+| [zone_info](#zone_info)                   | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-zone_info "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/zone_info")                   |
+| [locale](#locale)                         | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-locale "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/locale")                         |
+| [updated_at](#updated_at)                 | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/updated_at")                 |
+| [email](#email)                           | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-email "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/email")                           |
+| [email_verified](#email_verified)         | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-email_verified "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/email_verified")         |
+| [phone](#phone)                           | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-phone "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/phone")                           |
+| [phone_verified](#phone_verified)         | `string` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-phone_verified "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/phone_verified")         |
+| [custom](#custom)                         | `object` | Optional | cannot be null | [Config](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-custom "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/saml/properties/identity_providers/items/properties/attribute_map/properties/custom")                         |
 
 ## name
 
@@ -52,7 +53,7 @@ The default value is:
 "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name"
 ```
 
-## family\_name
+## family_name
 
 
 
@@ -62,11 +63,11 @@ The default value is:
 
 * cannot be null
 
-### family\_name Type
+### family_name Type
 
 `string`
 
-### family\_name Default Value
+### family_name Default Value
 
 The default value is:
 
@@ -74,7 +75,7 @@ The default value is:
 "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname"
 ```
 
-## given\_name
+## given_name
 
 
 
@@ -84,11 +85,11 @@ The default value is:
 
 * cannot be null
 
-### given\_name Type
+### given_name Type
 
 `string`
 
-### given\_name Default Value
+### given_name Default Value
 
 The default value is:
 
@@ -96,7 +97,7 @@ The default value is:
 "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname"
 ```
 
-## middle\_name
+## middle_name
 
 
 
@@ -106,7 +107,7 @@ The default value is:
 
 * cannot be null
 
-### middle\_name Type
+### middle_name Type
 
 `string`
 
@@ -124,7 +125,7 @@ The default value is:
 
 `string`
 
-## preferred\_username
+## preferred_username
 
 
 
@@ -134,7 +135,7 @@ The default value is:
 
 * cannot be null
 
-### preferred\_username Type
+### preferred_username Type
 
 `string`
 
@@ -208,7 +209,7 @@ The default value is:
 
 `string`
 
-## zone\_info
+## zone_info
 
 
 
@@ -218,7 +219,7 @@ The default value is:
 
 * cannot be null
 
-### zone\_info Type
+### zone_info Type
 
 `string`
 
@@ -236,7 +237,7 @@ The default value is:
 
 `string`
 
-## updated\_at
+## updated_at
 
 
 
@@ -246,7 +247,7 @@ The default value is:
 
 * cannot be null
 
-### updated\_at Type
+### updated_at Type
 
 `string`
 
@@ -272,7 +273,7 @@ The default value is:
 "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress"
 ```
 
-## email\_verified
+## email_verified
 
 
 
@@ -282,7 +283,7 @@ The default value is:
 
 * cannot be null
 
-### email\_verified Type
+### email_verified Type
 
 `string`
 
@@ -300,7 +301,7 @@ The default value is:
 
 `string`
 
-## phone\_verified
+## phone_verified
 
 
 
@@ -310,6 +311,26 @@ The default value is:
 
 * cannot be null
 
-### phone\_verified Type
+### phone_verified Type
 
 `string`
+
+## custom
+
+`custom` maps tenant-defined custom claims (key) to IdP attribute names (value),
+i.e. hankoClaimName -> idpAttributeName - same direction as the standard slots
+above and as ThirdParty.AttributeMapping.
+
+The value must be the IdP's raw SAML attribute Name (often a urn:oid:... string,
+as used by the fields above) - not a human-friendly FriendlyName. Every key must
+already be declared in the tenant's custom_claims.definitions.
+
+`custom`
+
+* is optional
+
+* cannot be null
+
+### custom Type
+
+`object` ([Details](config-properties-saml-properties-identity_providers-items-properties-attribute_map-properties-custom))

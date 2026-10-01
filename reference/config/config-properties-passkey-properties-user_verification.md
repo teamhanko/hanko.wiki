@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## user\_verification Type
+## user_verification Type
 
 `string`
 
-## user\_verification Constraints
+## user_verification Constraints
 
 **enum**: the value of this property must be equal to one of the following values:
 
@@ -17,7 +17,7 @@
 | `"preferred"`   | Indicates that user verification is preferred but will not fail the operation if no&#xA;						user verification was performed. |
 | `"discouraged"` | Indicates that no user verification should be performed.                                                                       |
 
-## user\_verification Default Value
+## user_verification Default Value
 
 The default value is:
 

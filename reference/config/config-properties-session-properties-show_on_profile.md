@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## show\_on\_profile Type
+## show_on_profile Type
 
 `boolean`
 
-## show\_on\_profile Default Value
+## show_on_profile Default Value
 
 The default value is:
 

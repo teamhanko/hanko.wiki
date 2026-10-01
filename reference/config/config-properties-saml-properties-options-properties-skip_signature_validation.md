@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## skip\_signature\_validation Type
+## skip_signature_validation Type
 
 `boolean`
 
-## skip\_signature\_validation Default Value
+## skip_signature_validation Default Value
 
 The default value is:
 

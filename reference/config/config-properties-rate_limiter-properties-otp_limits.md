@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## otp\_limits Type
+## otp_limits Type
 
 `object` ([Details](config-properties-rate_limiter-properties-otp_limits))
 
-# otp\_limits Properties
+# otp_limits Properties
 
 | Property              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                             |
 | :-------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

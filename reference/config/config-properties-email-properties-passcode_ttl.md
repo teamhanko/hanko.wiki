@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## passcode\_ttl Type
+## passcode_ttl Type
 
 `integer`
 
-## passcode\_ttl Default Value
+## passcode_ttl Default Value
 
 The default value is:
 

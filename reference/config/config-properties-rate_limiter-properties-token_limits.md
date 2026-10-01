@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## token\_limits Type
+## token_limits Type
 
 `object` ([Details](config-properties-rate_limiter-properties-token_limits))
 
-# token\_limits Properties
+# token_limits Properties
 
 | Property              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                 |
 | :-------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

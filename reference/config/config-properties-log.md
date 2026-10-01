@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## log Type
@@ -9,11 +9,11 @@
 
 # log Properties
 
-| Property                                             | Type      | Required | Nullable       | Defined by                                                                                                                                                                           |
-| :--------------------------------------------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [log\_health\_and\_metrics](#log_health_and_metrics) | `boolean` | Required | cannot be null | [Config](config-properties-log-properties-log_health_and_metrics "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/log/properties/log_health_and_metrics") |
+| Property                                          | Type      | Required | Nullable       | Defined by                                                                                                                                                                           |
+| :------------------------------------------------ | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [log_health_and_metrics](#log_health_and_metrics) | `boolean` | Required | cannot be null | [Config](config-properties-log-properties-log_health_and_metrics "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/log/properties/log_health_and_metrics") |
 
-## log\_health\_and\_metrics
+## log_health_and_metrics
 
 `log_health_and_metrics` determines whether requests of the `/health` and `/metrics` endpoints are logged.
 
@@ -23,11 +23,11 @@
 
 * cannot be null
 
-### log\_health\_and\_metrics Type
+### log_health_and_metrics Type
 
 `boolean`
 
-### log\_health\_and\_metrics Default Value
+### log_health_and_metrics Default Value
 
 The default value is:
 

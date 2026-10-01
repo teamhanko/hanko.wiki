@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## acquire\_on\_login Type
+## acquire_on_login Type
 
 `boolean`
 
-## acquire\_on\_login Default Value
+## acquire_on_login Default Value
 
 The default value is:
 

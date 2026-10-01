@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## redirect\_url Type
+## redirect_url Type
 
 `string`
 
-## redirect\_url Examples
+## redirect_url Examples
 
 ```yaml
 https://yourinstance.com/thirdparty/callback

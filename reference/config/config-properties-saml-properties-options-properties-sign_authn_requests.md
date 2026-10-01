@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## sign\_authn\_requests Type
+## sign_authn_requests Type
 
 `boolean`
 
-## sign\_authn\_requests Default Value
+## sign_authn_requests Default Value
 
 The default value is:
 

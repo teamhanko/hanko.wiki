@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## log\_health\_and\_metrics Type
+## log_health_and_metrics Type
 
 `boolean`
 
-## log\_health\_and\_metrics Default Value
+## log_health_and_metrics Default Value
 
 The default value is:
 

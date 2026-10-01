@@ -1,13 +1,13 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## require\_verification Type
+## require_verification Type
 
 `boolean`
 
-## require\_verification Default Value
+## require_verification Default Value
 
 The default value is:
 
