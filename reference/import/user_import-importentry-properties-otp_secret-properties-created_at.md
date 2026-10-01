@@ -1,12 +1,12 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## created\_at Type
+## created_at Type
 
 `string`
 
-## created\_at Constraints
+## created_at Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")

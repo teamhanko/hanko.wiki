@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## mfa\_only Type
+## mfa_only Type
 
 `boolean`

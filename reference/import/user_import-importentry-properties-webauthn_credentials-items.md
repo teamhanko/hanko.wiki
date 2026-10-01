@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## items Type
@@ -9,22 +9,22 @@
 
 # items Properties
 
-| Property                               | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                          |
-| :------------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [id](#id)                              | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-id "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/id")                             |
-| [name](#name)                          | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-name "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/name")                         |
-| [public\_key](#public_key)             | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-public_key "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/public_key")             |
-| [attestation\_type](#attestation_type) | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-attestation_type "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/attestation_type") |
-| [aaguid](#aaguid)                      | `array`   | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-aaguid "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/aaguid")                     |
-| [sign\_count](#sign_count)             | `integer` | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-sign_count "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/sign_count")             |
-| [last\_used\_at](#last_used_at)        | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-last_used_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/last_used_at")         |
-| [created\_at](#created_at)             | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-created_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/created_at")             |
-| [updated\_at](#updated_at)             | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/updated_at")             |
-| [transports](#transports)              | `array`   | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-transports "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/transports")             |
-| [backup\_eligible](#backup_eligible)   | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-backup_eligible "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/backup_eligible")   |
-| [backup\_state](#backup_state)         | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-backup_state "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/backup_state")         |
-| [mfa\_only](#mfa_only)                 | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-mfa_only "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/mfa_only")                 |
-| [user\_handle](#user_handle)           | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-user_handle "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/user_handle")           |
+| Property                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                          |
+| :------------------------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [id](#id)                             | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-id "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/id")                             |
+| [name](#name)                         | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-name "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/name")                         |
+| [public_key](#public_key)             | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-public_key "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/public_key")             |
+| [attestation_type](#attestation_type) | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-attestation_type "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/attestation_type") |
+| [aaguid](#aaguid)                     | `array`   | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-aaguid "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/aaguid")                     |
+| [sign_count](#sign_count)             | `integer` | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-sign_count "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/sign_count")             |
+| [last_used_at](#last_used_at)         | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-last_used_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/last_used_at")         |
+| [created_at](#created_at)             | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-created_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/created_at")             |
+| [updated_at](#updated_at)             | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/updated_at")             |
+| [transports](#transports)             | `array`   | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-transports "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/transports")             |
+| [backup_eligible](#backup_eligible)   | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-backup_eligible "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/backup_eligible")   |
+| [backup_state](#backup_state)         | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-backup_state "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/backup_state")         |
+| [mfa_only](#mfa_only)                 | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-mfa_only "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/mfa_only")                 |
+| [user_handle](#user_handle)           | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-webauthn_credentials-items-properties-user_handle "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/webauthn_credentials/items/properties/user_handle")           |
 
 ## id
 
@@ -54,7 +54,7 @@ Optional Name of the WebAuthn credential.
 
 `string`
 
-## public\_key
+## public_key
 
 The PublicKey of the credential.
 
@@ -64,11 +64,11 @@ The PublicKey of the credential.
 
 * cannot be null
 
-### public\_key Type
+### public_key Type
 
 `string`
 
-## attestation\_type
+## attestation_type
 
 The AttestationType the credential was created with.
 
@@ -78,7 +78,7 @@ The AttestationType the credential was created with.
 
 * cannot be null
 
-### attestation\_type Type
+### attestation_type Type
 
 `string`
 
@@ -102,7 +102,7 @@ Optional AAGUID of the authenticator on which the credential was created on.
 
 **minimum number of items**: the minimum number of items for this array is: `16`
 
-## sign\_count
+## sign_count
 
 Optional SignCount of the WebAuthn credential.
 
@@ -112,11 +112,11 @@ Optional SignCount of the WebAuthn credential.
 
 * cannot be null
 
-### sign\_count Type
+### sign_count Type
 
 `integer`
 
-## last\_used\_at
+## last_used_at
 
 LastUsedAt optional timestamp when the WebAuthn credential was last used.
 
@@ -128,15 +128,15 @@ LastUsedAt optional timestamp when the WebAuthn credential was last used.
 
 * format: date-time
 
-### last\_used\_at Type
+### last_used_at Type
 
 `string`
 
-### last\_used\_at Constraints
+### last_used_at Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
 
-## created\_at
+## created_at
 
 CreatedAt optional timestamp of the WebAuthn credentials' creation. Will be set to the import date if not provided.
 
@@ -148,15 +148,15 @@ CreatedAt optional timestamp of the WebAuthn credentials' creation. Will be set 
 
 * format: date-time
 
-### created\_at Type
+### created_at Type
 
 `string`
 
-### created\_at Constraints
+### created_at Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
 
-## updated\_at
+## updated_at
 
 UpdatedAt optional timestamp of the last update to the WebAuthn credential. Will be set to the import date if not provided.
 
@@ -168,11 +168,11 @@ UpdatedAt optional timestamp of the last update to the WebAuthn credential. Will
 
 * format: date-time
 
-### updated\_at Type
+### updated_at Type
 
 `string`
 
-### updated\_at Constraints
+### updated_at Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
 
@@ -190,7 +190,7 @@ Optional list of supported Transports by the authenticator.
 
 `string[]`
 
-## backup\_eligible
+## backup_eligible
 
 BackupEligible flag indicates if the WebAuthn credential can be backed up (e.g. in Apple KeyChain, ...). If the information is not available set it to false.
 
@@ -200,11 +200,11 @@ BackupEligible flag indicates if the WebAuthn credential can be backed up (e.g. 
 
 * cannot be null
 
-### backup\_eligible Type
+### backup_eligible Type
 
 `boolean`
 
-## backup\_state
+## backup_state
 
 BackupState flag indicates if the WebAuthn credential is backed up (e.g. in Apple KeyChain, ...). If the information is not available set it to false.
 
@@ -214,11 +214,11 @@ BackupState flag indicates if the WebAuthn credential is backed up (e.g. in Appl
 
 * cannot be null
 
-### backup\_state Type
+### backup_state Type
 
 `boolean`
 
-## mfa\_only
+## mfa_only
 
 MFAOnly flag indicates if the WebAuthn credential can only be used in combination with another login factor (e.g. password, ...).
 
@@ -228,11 +228,11 @@ MFAOnly flag indicates if the WebAuthn credential can only be used in combinatio
 
 * cannot be null
 
-### mfa\_only Type
+### mfa_only Type
 
 `boolean`
 
-## user\_handle
+## user_handle
 
 UserHandle optional user id which was used to create the credential with.
 Populate only when user id was not an uuid v4 and the WebAuthn credential is not an MFAOnly credential.
@@ -243,6 +243,6 @@ Populate only when user id was not an uuid v4 and the WebAuthn credential is not
 
 * cannot be null
 
-### user\_handle Type
+### user_handle Type
 
 `string`

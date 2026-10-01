@@ -1,8 +1,8 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## sign\_count Type
+## sign_count Type
 
 `integer`

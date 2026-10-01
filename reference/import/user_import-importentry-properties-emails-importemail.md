@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## items Type
@@ -9,11 +9,11 @@
 
 # items Properties
 
-| Property                     | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                          |
-| :--------------------------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [address](#address)          | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-address "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/emails/items/properties/address")         |
-| [is\_primary](#is_primary)   | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-is_primary "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/emails/items/properties/is_primary")   |
-| [is\_verified](#is_verified) | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-is_verified "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/emails/items/properties/is_verified") |
+| Property                    | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                          |
+| :-------------------------- | :-------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [address](#address)         | `string`  | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-address "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/emails/items/properties/address")         |
+| [is_primary](#is_primary)   | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-is_primary "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/emails/items/properties/is_primary")   |
+| [is_verified](#is_verified) | `boolean` | Required | cannot be null | [User import](user_import-importentry-properties-emails-importemail-properties-is_verified "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/emails/items/properties/is_verified") |
 
 ## address
 
@@ -35,7 +35,7 @@ Address Valid email address
 
 **email**: the string must be an email address, according to [RFC 5322, section 3.4.1](https://tools.ietf.org/html/rfc5322 "check the specification")
 
-## is\_primary
+## is_primary
 
 IsPrimary indicates if this is the primary email of the users. In the Emails array there has to be exactly one primary email.
 
@@ -45,11 +45,11 @@ IsPrimary indicates if this is the primary email of the users. In the Emails arr
 
 * cannot be null
 
-### is\_primary Type
+### is_primary Type
 
 `boolean`
 
-## is\_verified
+## is_verified
 
 IsVerified indicates if the email address was previously verified.
 
@@ -59,6 +59,6 @@ IsVerified indicates if the email address was previously verified.
 
 * cannot be null
 
-### is\_verified Type
+### is_verified Type
 
 `boolean`

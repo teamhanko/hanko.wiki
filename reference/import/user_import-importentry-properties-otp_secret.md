@@ -1,19 +1,19 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
-## otp\_secret Type
+## otp_secret Type
 
 `object` ([Details](user_import-importentry-properties-otp_secret))
 
-# otp\_secret Properties
+# otp_secret Properties
 
-| Property                   | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                              |
-| :------------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [secret](#secret)          | `string` | Required | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-secret "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/secret")         |
-| [created\_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-created_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/created_at") |
-| [updated\_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/updated_at") |
+| Property                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                              |
+| :------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [secret](#secret)         | `string` | Required | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-secret "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/secret")         |
+| [created_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-created_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/created_at") |
+| [updated_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-otp_secret-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/otp_secret/properties/updated_at") |
 
 ## secret
 
@@ -29,7 +29,7 @@ Secret of the TOTP credential. TOTP credential must be generated for a period of
 
 `string`
 
-## created\_at
+## created_at
 
 CreatedAt optional timestamp when the otp secret was created. Will be set to the import date if not provided.
 
@@ -41,15 +41,15 @@ CreatedAt optional timestamp when the otp secret was created. Will be set to the
 
 * format: date-time
 
-### created\_at Type
+### created_at Type
 
 `string`
 
-### created\_at Constraints
+### created_at Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
 
-## updated\_at
+## updated_at
 
 UpdatedAt optional timestamp of the last update to the otp secret. Will be set to the import date if not provided.
 
@@ -61,10 +61,10 @@ UpdatedAt optional timestamp of the last update to the otp secret. Will be set t
 
 * format: date-time
 
-### updated\_at Type
+### updated_at Type
 
 `string`
 
-### updated\_at Constraints
+### updated_at Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")

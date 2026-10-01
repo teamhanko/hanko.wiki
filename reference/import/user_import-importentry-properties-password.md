@@ -1,6 +1,6 @@
 ## Version
 
-`v3.0.5`
+`v3.1.0`
 
 
 ## password Type
@@ -9,11 +9,11 @@
 
 # password Properties
 
-| Property                   | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                          |
-| :------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [password](#password)      | `string` | Required | cannot be null | [User import](user_import-importentry-properties-password-properties-password "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/password/properties/password")     |
-| [created\_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-password-properties-created_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/password/properties/created_at") |
-| [updated\_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-password-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/password/properties/updated_at") |
+| Property                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                          |
+| :------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [password](#password)     | `string` | Required | cannot be null | [User import](user_import-importentry-properties-password-properties-password "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/password/properties/password")     |
+| [created_at](#created_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-password-properties-created_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/password/properties/created_at") |
+| [updated_at](#updated_at) | `string` | Optional | cannot be null | [User import](user_import-importentry-properties-password-properties-updated_at "https://github.com/teamhanko/hanko/backend/v3/cmd/user/import-or-export-list#/items/properties/password/properties/updated_at") |
 
 ## password
 
@@ -29,7 +29,7 @@ Password hash of the password in bcrypt format.
 
 `string`
 
-## created\_at
+## created_at
 
 CreatedAt optional timestamp when the password was created. Will be set to the import date if not provided.
 
@@ -41,15 +41,15 @@ CreatedAt optional timestamp when the password was created. Will be set to the i
 
 * format: date-time
 
-### created\_at Type
+### created_at Type
 
 `string`
 
-### created\_at Constraints
+### created_at Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
 
-## updated\_at
+## updated_at
 
 UpdatedAt optional timestamp of the last update to the password. Will be set to the import date if not provided.
 
@@ -61,10 +61,10 @@ UpdatedAt optional timestamp of the last update to the password. Will be set to 
 
 * format: date-time
 
-### updated\_at Type
+### updated_at Type
 
 `string`
 
-### updated\_at Constraints
+### updated_at Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
