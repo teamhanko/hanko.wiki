@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.0`
+`v3.1.1`
 
 
 ## validate_encryption_cert Type
