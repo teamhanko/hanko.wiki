@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.1`
+`v3.1.2`
 
 
 ## use_as_login_identifier Type

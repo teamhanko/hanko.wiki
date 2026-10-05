@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.1`
+`v3.1.2`
 
 
 ## force_login Type
