@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## additionalProperties Type
@@ -40,8 +40,8 @@ one of these flat values via a gjson path.
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value           | Explanation |
-| :-------------- | :---------- |
+| Value           | Explanation |    |    |
+| :-------------- | :---------- | :- | :- |
 | `"string"`      |             |
 | `"number"`      |             |
 | `"boolean"`     |             |

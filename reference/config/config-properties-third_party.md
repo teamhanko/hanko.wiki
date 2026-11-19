@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## third_party Type
@@ -9,14 +9,15 @@
 
 # third_party Properties
 
-| Property                                        | Type     | Required | Nullable       | Defined by                                                                                                                                                                                         |
-| :---------------------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [providers](#providers)                         | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers")                         |
-| [custom_providers](#custom_providers)           | `object` | Required | cannot be null | [Config](config-properties-third_party-properties-custom_providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/custom_providers")           |
-| [redirect_url](#redirect_url)                   | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/redirect_url")                   |
-| [error_redirect_url](#error_redirect_url)       | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-error_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/error_redirect_url")       |
-| [default_redirect_url](#default_redirect_url)   | `string` | Required | cannot be null | [Config](config-properties-third_party-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/default_redirect_url")   |
-| [allowed_redirect_urls](#allowed_redirect_urls) | `array`  | Required | cannot be null | [Config](config-properties-third_party-properties-allowed_redirect_urls "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/allowed_redirect_urls") |
+| Property                                                                      | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                       |
+| :---------------------------------------------------------------------------- | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [providers](#providers)                                                       | `object`  | Required | cannot be null | [Config](config-properties-third_party-properties-providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/providers")                                                       |
+| [custom_providers](#custom_providers)                                         | `object`  | Required | cannot be null | [Config](config-properties-third_party-properties-custom_providers "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/custom_providers")                                         |
+| [redirect_url](#redirect_url)                                                 | `string`  | Required | cannot be null | [Config](config-properties-third_party-properties-redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/redirect_url")                                                 |
+| [error_redirect_url](#error_redirect_url)                                     | `string`  | Required | cannot be null | [Config](config-properties-third_party-properties-error_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/error_redirect_url")                                     |
+| [default_redirect_url](#default_redirect_url)                                 | `string`  | Required | cannot be null | [Config](config-properties-third_party-properties-default_redirect_url "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/default_redirect_url")                                 |
+| [allowed_redirect_urls](#allowed_redirect_urls)                               | `array`   | Required | cannot be null | [Config](config-properties-third_party-properties-allowed_redirect_urls "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/allowed_redirect_urls")                               |
+| [unsafe_wildcard_redirect_url_allowed](#unsafe_wildcard_redirect_url_allowed) | `boolean` | Required | cannot be null | [Config](config-properties-third_party-properties-unsafe_wildcard_redirect_url_allowed "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/properties/unsafe_wildcard_redirect_url_allowed") |
 
 ## providers
 
@@ -130,7 +131,17 @@ and `https://bar.example.com` to be accepted.
 Globbing is also supported for paths, e.g. `https://foo.example.com/*` will match `https://foo.example.com/page1`
 and `https://foo.example.com/page2`.
 
-A double asterisk (`**`) acts as a "super"-wildcard/match-all.
+A double asterisk (`**`) acts as a "super"-wildcard/match-all, e.g. `https://example.com/**` matches
+both `https://example.com/foo` and `https://example.com/foo/bar`.
+
+For security reasons, an entry whose host is nothing but asterisks - bare (`**`, `***`, ...) or
+after `http(s)://` (`http://*`, `https://**`, ...) - is rejected unless
+[`unsafe_wildcard_redirect_url_allowed`](#unsafe_wildcard_redirect_url_allowed) is set to `true`.
+
+The one exception is a bare single `*` with no protocol at all, which is always rejected with no
+opt-out: every valid redirect URL contains `://`, a `/`, which a lone `*` can never cross, so such
+an entry could never match anything - it would just be a confusing no-op, not a genuine (if
+insecure) capability like the patterns above.
 
 See [here](https://pkg.go.dev/github.com/gobwas/glob#Compile) for more on globbing.
 
@@ -149,3 +160,36 @@ Must not be empty if any of the [`providers`](#providers) are `enabled`. URLs in
 ### allowed_redirect_urls Constraints
 
 **minimum number of items**: the minimum number of items for this array is: `1`
+
+## unsafe_wildcard_redirect_url_allowed
+
+`unsafe_wildcard_redirect_url_allowed` allows `allowed_redirect_urls` entries whose host is
+nothing but asterisks - bare (`**`, `***`, ...) or after `http(s)://` (`http://*`, `https://**`,
+...). A bare run of asterisks allows redirecting to any http(s) URL (of the given scheme, if one
+is specified) after third party sign-in; asterisks after a scheme allow redirecting to any
+single-label hostname of that scheme (e.g. `https://localhost`, `https://some-internal-host`), on
+any port and without a path. A bare single `*` with no protocol is a separate case: it is always
+rejected regardless of this setting, with no opt-out, because it can never match any redirect
+target at all (see [`allowed_redirect_urls`](#allowed_redirect_urls)).
+
+This is INSECURE and should only be used for testing purposes, never in production.
+
+Optional. Default value is `false`.
+
+`unsafe_wildcard_redirect_url_allowed`
+
+* is required
+
+* cannot be null
+
+### unsafe_wildcard_redirect_url_allowed Type
+
+`boolean` ([unsafe_wildcard_redirect_url_allowed](config-properties-third_party-properties-unsafe_wildcard_redirect_url_allowed))
+
+### unsafe_wildcard_redirect_url_allowed Default Value
+
+The default value is:
+
+```json
+false
+```

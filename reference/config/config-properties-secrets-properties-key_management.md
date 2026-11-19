@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## key_management Type
@@ -42,8 +42,8 @@ When using 'aws_kms,' the AWS credentials must be set using the standard AWS cre
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value       | Explanation |
-| :---------- | :---------- |
+| Value       | Explanation |    |    |
+| :---------- | :---------- | :- | :- |
 | `"local"`   |             |
 | `"aws_kms"` |             |
 

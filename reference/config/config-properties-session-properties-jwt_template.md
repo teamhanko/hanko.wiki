@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## jwt_template Type

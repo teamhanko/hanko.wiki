@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## mfa Type
@@ -154,8 +154,8 @@ MFA to be skipped for subsequent logins.
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value      | Explanation                                                                                                   |
-| :--------- | :------------------------------------------------------------------------------------------------------------ |
+| Value      | Explanation                                                                                                   |    |    |
+| :--------- | :------------------------------------------------------------------------------------------------------------ | :- | :- |
 | `"always"` | Devices are trusted without user consent until the trust expires, so MFA is skipped during subsequent logins. |
 | `"prompt"` | The user can choose to trust the current device to skip MFA for subsequent logins.                            |
 | `"never"`  | Devices are considered untrusted, so MFA is required for each login.                                          |

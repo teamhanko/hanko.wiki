@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## rate_limiter Type
@@ -60,8 +60,8 @@ the `redis` store because otherwise your instances each have their own states.
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value         | Explanation |
-| :------------ | :---------- |
+| Value         | Explanation |    |    |
+| :------------ | :---------- | :- | :- |
 | `"in_memory"` |             |
 | `"redis"`     |             |
 

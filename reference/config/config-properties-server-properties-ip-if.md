@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## if Type
@@ -31,7 +31,7 @@ unknown
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value               | Explanation |
-| :------------------ | :---------- |
+| Value               | Explanation |    |    |
+| :------------------ | :---------- | :- | :- |
 | `"x_forwarded_for"` |             |
 | `"x_real_ip"`       |             |

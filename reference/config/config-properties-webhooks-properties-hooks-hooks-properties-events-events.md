@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## items Type
@@ -11,8 +11,8 @@
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value                              | Explanation                                                                                                                                                                |
-| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Value                              | Explanation                                                                                                                                                                |    |    |
+| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :- | :- |
 | `"user"`                           | Triggers on: user creation, user deletion, user update, email creation, email deletion, change of primary email                                                            |
 | `"user.create"`                    | Triggers on: user creation                                                                                                                                                 |
 | `"user.delete"`                    | Triggers on: user deletion                                                                                                                                                 |

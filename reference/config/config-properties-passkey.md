@@ -1,6 +1,6 @@
 ## Version
 
-`v3.1.2`
+`v3.2.0`
 
 
 ## passkey Type
@@ -37,8 +37,8 @@
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value           | Explanation                                                                                                                                                                                                                                                                                 |
-| :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Value           | Explanation                                                                                                                                                                                                                                                                                 |    |    |
+| :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :- | :- |
 | `"always"`      | Indicates that users are always prompted to create a passkey on registration.                                                                                                                                                                                                               |
 | `"conditional"` | Indicates that users are prompted to create a passkey on registration as long as the user does&#xA;						not have a password.&#xA;&#xA;						If passwords are also conditionally acquired on registration, then users are given a choice as&#xA;						to what type of credential to create. |
 | `"never"`       | Indicates that users are never prompted to create a passkey on registration.                                                                                                                                                                                                                |
@@ -69,8 +69,8 @@ The default value is:
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value           | Explanation                                                                                                                                                                                                                                                                                                  |
-| :-------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Value           | Explanation                                                                                                                                                                                                                                                                                                  |    |    |
+| :-------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :- | :- |
 | `"always"`      | Indicates that users are always prompted to create a passkey on login&#xA;					provided that they do not already have a passkey.                                                                                                                                                                             |
 | `"conditional"` | Indicates that users are prompted to create a passkey on login provided that&#xA;						they do not already have a passkey and do not have a password.&#xA;&#xA;						If passkeys are also conditionally acquired on login then users are given a choice as to what&#xA;						type of credential to register. |
 | `"never"`       | Indicates that users are never prompted to create a passkey on login.                                                                                                                                                                                                                                        |
@@ -102,8 +102,8 @@ credential generation.
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value        | Explanation                                                                                                                                                                                        |
-| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Value        | Explanation                                                                                                                                                                                        |    |    |
+| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :- | :- |
 | `"direct"`   | Indicates that the Relying Party wants to receive the attestation statement as generated by&#xA;					the authenticator.                                                                            |
 | `"indirect"` | Indicates that the Relying Party prefers an attestation conveyance yielding verifiable&#xA;					attestation statements, but allows the client to decide how to obtain such attestation statements. |
 | `"none"`     | Indicates that the Relying Party is not interested in authenticator attestation.                                                                                                                   |
@@ -209,8 +209,8 @@ The setting applies to both WebAuthn registration and authentication ceremonies.
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value           | Explanation                                                                                                                    |
-| :-------------- | :----------------------------------------------------------------------------------------------------------------------------- |
+| Value           | Explanation                                                                                                                    |    |    |
+| :-------------- | :----------------------------------------------------------------------------------------------------------------------------- | :- | :- |
 | `"required"`    | Indicates that user verification is always required.                                                                           |
 | `"preferred"`   | Indicates that user verification is preferred but will not fail the operation if no&#xA;						user verification was performed. |
 | `"discouraged"` | Indicates that no user verification should be performed.                                                                       |
