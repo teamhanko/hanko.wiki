@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## User import Type
@@ -30,7 +30,6 @@
       is_verified: false
   created_at: '2024-08-17T12:05:15.651387237Z'
   updated_at: '2024-08-17T12:05:15.651387237Z'
-
 ```
 
 ```yaml
@@ -40,5 +39,4 @@
     password: $2a$12$mFbud0mLsD/q.WG7/9pNQemlAHs3H4o8zAv44gsUF1v1awsdqTh7.
     created_at: '2024-08-17T12:05:15.651387237Z'
     updated_at: '2024-08-17T12:05:15.651387237Z'
-
 ```
