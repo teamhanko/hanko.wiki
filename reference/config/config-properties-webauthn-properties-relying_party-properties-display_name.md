@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## display_name Type
@@ -11,6 +11,6 @@
 
 The default value is:
 
-```json
-"Hanko Authentication Service"
+```yaml
+Hanko Authentication Service
 ```

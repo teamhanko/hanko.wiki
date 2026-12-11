@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## email Type
@@ -42,7 +42,7 @@ are prompted to provide an email on login.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -64,7 +64,7 @@ false
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -86,7 +86,7 @@ true
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -108,7 +108,7 @@ true
 
 The default value is:
 
-```json
+```yaml
 5
 ```
 
@@ -130,7 +130,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 100
 ```
 
@@ -154,7 +154,7 @@ deleted if emails are required (`optional`: false\`).
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -176,7 +176,7 @@ false
 
 The default value is:
 
-```json
+```yaml
 300
 ```
 
@@ -210,8 +210,8 @@ E.g. `numeric` allows only numbers, `alphanumeric` allows both numbers and lette
 
 The default value is:
 
-```json
-"numeric"
+```yaml
+numeric
 ```
 
 ## require_verification
@@ -233,7 +233,7 @@ to respective address.
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -255,7 +255,7 @@ true
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -278,6 +278,6 @@ providing a passcode sent to the given email address.
 
 The default value is:
 
-```json
+```yaml
 true
 ```

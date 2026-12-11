@@ -1,11 +1,19 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## github Type
 
 `object` ([provider](config-properties-third_party-properties-providers-properties-provider-2))
+
+conditional
+
+* if: [Untitled undefined type in Config](config-properties-third_party-properties-providers-properties-provider-2-if "check type definition")
+
+* then: [Untitled undefined type in Config](config-properties-third_party-properties-providers-properties-provider-2-then "check type definition")
+
+* else: [Untitled undefined type in Config](config-properties-third_party-properties-providers-properties-provider-2-else "check type definition")
 
 # github Properties
 
@@ -68,7 +76,7 @@ Required if the provider is `enabled`.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 

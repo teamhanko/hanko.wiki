@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## passkey Type
@@ -47,8 +47,8 @@
 
 The default value is:
 
-```json
-"always"
+```yaml
+always
 ```
 
 ## acquire_on_login
@@ -79,8 +79,8 @@ The default value is:
 
 The default value is:
 
-```json
-"always"
+```yaml
+always
 ```
 
 ## attestation_preference
@@ -112,8 +112,8 @@ credential generation.
 
 The default value is:
 
-```json
-"direct"
+```yaml
+direct
 ```
 
 ## enabled
@@ -134,7 +134,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -156,7 +156,7 @@ true
 
 The default value is:
 
-```json
+```yaml
 10
 ```
 
@@ -183,7 +183,7 @@ required (`optional: false`) then that one takes precedence, i.e. is acquired fi
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -219,6 +219,6 @@ The setting applies to both WebAuthn registration and authentication ceremonies.
 
 The default value is:
 
-```json
-"preferred"
+```yaml
+preferred
 ```

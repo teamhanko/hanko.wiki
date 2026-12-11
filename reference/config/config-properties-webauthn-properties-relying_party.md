@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## relying_party Type
@@ -34,8 +34,8 @@ and authentication ceremonies.
 
 The default value is:
 
-```json
-"Hanko Authentication Service"
+```yaml
+Hanko Authentication Service
 ```
 
 ## id
@@ -57,8 +57,8 @@ the passkey/WebAuthn credentials will be bound to.
 
 The default value is:
 
-```json
-"localhost"
+```yaml
+localhost
 ```
 
 ## origins
@@ -89,8 +89,6 @@ certificate.
 
 The default value is:
 
-```json
-[
-  "http://localhost:8888"
-]
+```yaml
+- http://localhost:8888
 ```

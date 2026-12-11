@@ -1,11 +1,19 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## additionalProperties Type
 
 `object` ([custom_provider](config-properties-third_party-properties-custom_providers-custom_provider))
+
+conditional
+
+* if: [Untitled undefined type in Config](config-properties-third_party-properties-custom_providers-custom_provider-if "check type definition")
+
+* then: [Untitled undefined type in Config](config-properties-third_party-properties-custom_providers-custom_provider-then "check type definition")
+
+* else: [Untitled undefined type in Config](config-properties-third_party-properties-custom_providers-custom_provider-else "check type definition")
 
 # additionalProperties Properties
 
@@ -63,7 +71,7 @@ email address of the third party provider account.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -212,7 +220,7 @@ Required if the provider is `enabled`.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -307,7 +315,7 @@ URL (typically /.well-known/openid-configuration).
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 

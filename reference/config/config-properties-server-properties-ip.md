@@ -1,11 +1,17 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## ip Type
 
 `object` ([Details](config-properties-server-properties-ip))
+
+conditional
+
+* if: [Untitled undefined type in Config](config-properties-server-properties-ip-if "check type definition")
+
+* then: [Untitled undefined type in Config](config-properties-server-properties-ip-then "check type definition")
 
 # ip Properties
 
@@ -48,8 +54,8 @@ that your reverse proxy strips or overwrites incoming forwarding headers.
 
 The default value is:
 
-```json
-"direct"
+```yaml
+direct
 ```
 
 ## trusted_proxies

@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## allow_origins Type
@@ -11,8 +11,6 @@
 
 The default value is:
 
-```json
-[
-  "http://localhost:8888"
-]
+```yaml
+- http://localhost:8888
 ```

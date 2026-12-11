@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## token_limits Type
@@ -32,7 +32,7 @@
 
 The default value is:
 
-```json
+```yaml
 3
 ```
 
@@ -57,6 +57,6 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
 The default value is:
 
-```json
-"1m"
+```yaml
+1m
 ```

@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## device_trust_cookie_name Type
@@ -11,6 +11,6 @@
 
 The default value is:
 
-```json
-"hanko_device_token"
+```yaml
+hanko_device_token
 ```

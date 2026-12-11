@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## mfa Type
@@ -40,7 +40,7 @@
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -62,7 +62,7 @@ false
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -84,8 +84,8 @@ true
 
 The default value is:
 
-```json
-"hanko_device_token"
+```yaml
+hanko_device_token
 ```
 
 ## device_trust_duration
@@ -107,8 +107,8 @@ user must reauthenticate with MFA.
 
 The default value is:
 
-```json
-"720h"
+```yaml
+720h
 ```
 
 ## device_trust_max_users_per_device
@@ -131,7 +131,7 @@ without overwriting each other's trust tokens.
 
 The default value is:
 
-```json
+```yaml
 20
 ```
 
@@ -164,8 +164,8 @@ MFA to be skipped for subsequent logins.
 
 The default value is:
 
-```json
-"prompt"
+```yaml
+prompt
 ```
 
 ## enabled
@@ -186,7 +186,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -209,7 +209,7 @@ deleted if multi-factor-authentication is required (`optional: false`).
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 

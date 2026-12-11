@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## session Type
@@ -42,7 +42,7 @@
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -80,7 +80,7 @@ If not set, it defaults to the value of the`webauthn.relying_party.id` configura
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -102,7 +102,7 @@ true
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -140,7 +140,7 @@ run on different domains.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -179,8 +179,8 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
 The default value is:
 
-```json
-"12h"
+```yaml
+12h
 ```
 
 ## limit
@@ -202,7 +202,7 @@ older sessions are invalidated.
 
 The default value is:
 
-```json
+```yaml
 5
 ```
 
@@ -224,7 +224,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -320,6 +320,6 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
 The default value is:
 
-```json
-"0"
+```yaml
+'0'
 ```

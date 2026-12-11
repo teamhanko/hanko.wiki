@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## default_email_delivery Type
@@ -35,7 +35,7 @@ Disable if you want to send the emails yourself. To do so you must subscribe to 
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -57,8 +57,8 @@ true
 
 The default value is:
 
-```json
-"noreply@hanko.io"
+```yaml
+noreply@hanko.io
 ```
 
 ## from_name
@@ -79,8 +79,8 @@ The default value is:
 
 The default value is:
 
-```json
-"Hanko"
+```yaml
+Hanko
 ```
 
 ## smtp

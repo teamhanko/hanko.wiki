@@ -1,19 +1,23 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
-## ^.\* Type
+### ^.\* Type
 
-unknown
+merged type ([Details](config-properties-third_party-if-allof-0-properties-providers-patternproperties-))
 
-# ^.\* Properties
+all of
+
+* [Untitled undefined type in Config](config-properties-third_party-if-allof-0-properties-providers-patternproperties--allof-0 "check type definition")
+
+## ^.\* Properties
 
 | Property            | Type   | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                      |
 | :------------------ | :----- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [enabled](#enabled) | Merged | Optional | cannot be null | [Config](config-properties-third_party-if-allof-0-properties-providers-patternproperties--properties-enabled "https://github.com/teamhanko/hanko/backend/v3/config/config#/properties/third_party/if/allOf/0/properties/providers/patternProperties/^.*/properties/enabled") |
 
-## enabled
+### enabled
 
 
 
@@ -23,7 +27,7 @@ unknown
 
 * cannot be null
 
-### enabled Type
+#### enabled Type
 
 merged type ([Details](config-properties-third_party-if-allof-0-properties-providers-patternproperties--properties-enabled))
 

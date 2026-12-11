@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## given_name Type
@@ -11,6 +11,6 @@
 
 The default value is:
 
-```json
-"http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname"
+```yaml
+http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname
 ```

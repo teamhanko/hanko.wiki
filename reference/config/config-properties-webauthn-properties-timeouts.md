@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## timeouts Type
@@ -33,7 +33,7 @@ creation request to the WebAuthn API to complete.
 
 The default value is:
 
-```json
+```yaml
 600000
 ```
 
@@ -56,6 +56,6 @@ request to the WebAuthn API to complete.
 
 The default value is:
 
-```json
+```yaml
 600000
 ```

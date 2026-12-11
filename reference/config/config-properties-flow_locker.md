@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## flow_locker Type
@@ -34,7 +34,7 @@
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -65,8 +65,8 @@ true
 
 The default value is:
 
-```json
-"in_memory"
+```yaml
+in_memory
 ```
 
 ## redis_config
@@ -102,6 +102,6 @@ Required if `store` is set to `redis`
 
 The default value is:
 
-```json
-"30s"
+```yaml
+30s
 ```

@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## type Type
@@ -22,6 +22,6 @@
 
 The default value is:
 
-```json
-"string"
+```yaml
+string
 ```

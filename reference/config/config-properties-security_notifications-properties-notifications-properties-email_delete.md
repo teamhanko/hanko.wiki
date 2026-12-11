@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## email_delete Type
@@ -31,6 +31,6 @@
 
 The default value is:
 
-```json
+```yaml
 true
 ```

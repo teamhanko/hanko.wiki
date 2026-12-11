@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## options Type
@@ -35,7 +35,7 @@
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -57,7 +57,7 @@ true
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -80,7 +80,7 @@ be checked for validity.
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -103,7 +103,7 @@ should be skipped.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -126,6 +126,6 @@ attribute in the metadata but does not send it with a SAML Assertion Response).
 
 The default value is:
 
-```json
+```yaml
 false
 ```

@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## server Type
@@ -72,3 +72,9 @@ and management APIs.
 ### ip Type
 
 `object` ([Details](config-properties-server-properties-ip))
+
+conditional
+
+* if: [Untitled undefined type in Config](config-properties-server-properties-ip-if "check type definition")
+
+* then: [Untitled undefined type in Config](config-properties-server-properties-ip-then "check type definition")

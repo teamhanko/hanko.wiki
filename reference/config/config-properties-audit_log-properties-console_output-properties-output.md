@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## output Type
@@ -20,6 +20,6 @@
 
 The default value is:
 
-```json
-"stdout"
+```yaml
+stdout
 ```

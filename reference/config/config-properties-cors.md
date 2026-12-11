@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## cors Type
@@ -36,10 +36,8 @@ The wildcard characters `*` and `?` are supported and are converted to regex fra
 
 The default value is:
 
-```json
-[
-  "http://localhost:8888"
-]
+```yaml
+- http://localhost:8888
 ```
 
 ## unsafe_wildcard_origin_allowed
@@ -66,6 +64,6 @@ Optional. Default value is `false`.
 
 The default value is:
 
-```json
+```yaml
 false
 ```

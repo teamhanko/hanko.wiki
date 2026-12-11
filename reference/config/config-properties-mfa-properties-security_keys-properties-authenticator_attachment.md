@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## authenticator_attachment Type
@@ -21,6 +21,6 @@
 
 The default value is:
 
-```json
-"cross-platform"
+```yaml
+cross-platform
 ```

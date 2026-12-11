@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## store Type
@@ -20,6 +20,6 @@
 
 The default value is:
 
-```json
-"in_memory"
+```yaml
+in_memory
 ```

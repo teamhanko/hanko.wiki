@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## force_login Type
@@ -11,6 +11,6 @@
 
 The default value is:
 
-```json
+```yaml
 false
 ```

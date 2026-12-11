@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## acquire_on_registration Type
@@ -21,6 +21,6 @@
 
 The default value is:
 
-```json
-"always"
+```yaml
+always
 ```

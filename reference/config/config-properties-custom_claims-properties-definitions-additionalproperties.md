@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## additionalProperties Type
@@ -51,8 +51,8 @@ one of these flat values via a gjson path.
 
 The default value is:
 
-```json
-"string"
+```yaml
+string
 ```
 
 ## description

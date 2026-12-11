@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## rate_limiter Type
@@ -37,7 +37,7 @@
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -69,8 +69,8 @@ the `redis` store because otherwise your instances each have their own states.
 
 The default value is:
 
-```json
-"in_memory"
+```yaml
+in_memory
 ```
 
 ## redis_config

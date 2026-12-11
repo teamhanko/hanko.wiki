@@ -1,9 +1,9 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
-## enabled Type
+#### enabled Type
 
 merged type ([Details](config-properties-third_party-if-allof-1-properties-custom_providers-additionalproperties-properties-enabled))
 

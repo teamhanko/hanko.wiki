@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## cookie Type
@@ -38,8 +38,8 @@ different domains.
 
 The default value is:
 
-```json
-"hanko"
+```yaml
+hanko
 ```
 
 ## http_only
@@ -60,7 +60,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -82,8 +82,8 @@ true
 
 The default value is:
 
-```json
-"hanko"
+```yaml
+hanko
 ```
 
 ## retention
@@ -114,8 +114,8 @@ The default value is:
 
 The default value is:
 
-```json
-"persistent"
+```yaml
+persistent
 ```
 
 ## same_site
@@ -148,8 +148,8 @@ more details.
 
 The default value is:
 
-```json
-"strict"
+```yaml
+strict
 ```
 
 ## secure
@@ -174,6 +174,6 @@ not store secure cookies on `localhost`.
 
 The default value is:
 
-```json
+```yaml
 true
 ```

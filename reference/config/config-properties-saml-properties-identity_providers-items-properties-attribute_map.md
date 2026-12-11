@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## attribute_map Type
@@ -49,8 +49,8 @@
 
 The default value is:
 
-```json
-"http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name"
+```yaml
+http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name
 ```
 
 ## family_name
@@ -71,8 +71,8 @@ The default value is:
 
 The default value is:
 
-```json
-"http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname"
+```yaml
+http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname
 ```
 
 ## given_name
@@ -93,8 +93,8 @@ The default value is:
 
 The default value is:
 
-```json
-"http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname"
+```yaml
+http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname
 ```
 
 ## middle_name
@@ -269,8 +269,8 @@ The default value is:
 
 The default value is:
 
-```json
-"http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress"
+```yaml
+http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress
 ```
 
 ## email_verified

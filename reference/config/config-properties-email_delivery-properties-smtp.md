@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## smtp Type
@@ -34,8 +34,8 @@
 
 The default value is:
 
-```json
-"localhost"
+```yaml
+localhost
 ```
 
 ## port
@@ -56,8 +56,8 @@ The default value is:
 
 The default value is:
 
-```json
-"465"
+```yaml
+'465'
 ```
 
 ## user

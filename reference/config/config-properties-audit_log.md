@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## audit_log Type
@@ -50,7 +50,7 @@ This configuration applies to logs written to the console as well as persisted l
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -86,6 +86,6 @@ true
 
 The default value is:
 
-```json
-"720h"
+```yaml
+720h
 ```

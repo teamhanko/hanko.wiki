@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## same_site Type
@@ -21,6 +21,6 @@
 
 The default value is:
 
-```json
-"strict"
+```yaml
+strict
 ```

@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## username Type
@@ -38,7 +38,7 @@ are prompted to provide a username on login.
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -60,7 +60,7 @@ true
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -84,7 +84,7 @@ Usernames can contain letters (a-z,A-Z), numbers (0-9), and underscores.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -106,7 +106,7 @@ false
 
 The default value is:
 
-```json
+```yaml
 32
 ```
 
@@ -128,7 +128,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 3
 ```
 
@@ -151,7 +151,7 @@ not deleted if usernames are required (`optional: false`).
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -173,6 +173,6 @@ true
 
 The default value is:
 
-```json
+```yaml
 true
 ```

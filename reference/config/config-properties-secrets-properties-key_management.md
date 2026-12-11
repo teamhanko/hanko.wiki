@@ -1,11 +1,17 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## key_management Type
 
 `object` ([Details](config-properties-secrets-properties-key_management))
+
+conditional
+
+* if: [Untitled undefined type in Config](config-properties-secrets-properties-key_management-if "check type definition")
+
+* then: [Untitled undefined type in Config](config-properties-secrets-properties-key_management-then "check type definition")
 
 # key_management Properties
 

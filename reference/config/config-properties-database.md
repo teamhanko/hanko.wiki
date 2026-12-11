@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## database Type
@@ -75,8 +75,8 @@ Valid time units are "ns", "us" (or "µs"), "ms", "s", "m", "h".
 
 The default value is:
 
-```json
-"hanko"
+```yaml
+hanko
 ```
 
 ## dialect
@@ -108,8 +108,8 @@ The default value is:
 
 The default value is:
 
-```json
-"postgres"
+```yaml
+postgres
 ```
 
 ## host
@@ -130,8 +130,8 @@ The default value is:
 
 The default value is:
 
-```json
-"localhost"
+```yaml
+localhost
 ```
 
 ## idle_pool
@@ -152,7 +152,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 0
 ```
 
@@ -174,8 +174,8 @@ The default value is:
 
 The default value is:
 
-```json
-"hanko"
+```yaml
+hanko
 ```
 
 ## pool
@@ -196,7 +196,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 5
 ```
 
@@ -218,8 +218,8 @@ The default value is:
 
 The default value is:
 
-```json
-"5432"
+```yaml
+'5432'
 ```
 
 ## url
@@ -243,7 +243,6 @@ Schema: `dialect://username:password@host:port/database`
 
 ```yaml
 postgres://hanko:hanko@localhost:5432/hanko
-
 ```
 
 ## user
@@ -264,6 +263,6 @@ postgres://hanko:hanko@localhost:5432/hanko
 
 The default value is:
 
-```json
-"hanko"
+```yaml
+hanko
 ```

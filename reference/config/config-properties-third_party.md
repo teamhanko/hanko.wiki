@@ -1,11 +1,19 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## third_party Type
 
 `object` ([third_party](config-properties-third_party))
+
+conditional
+
+* if: [Untitled undefined type in Config](config-properties-third_party-if "check type definition")
+
+* then: [Untitled undefined type in Config](config-properties-third_party-then "check type definition")
+
+* else: [Untitled undefined type in Config](config-properties-third_party-else "check type definition")
 
 # third_party Properties
 
@@ -77,7 +85,6 @@ Required if any of the [`providers`](#providers) are `enabled`.
 
 ```yaml
 https://yourinstance.com/thirdparty/callback
-
 ```
 
 ## error_redirect_url
@@ -190,6 +197,6 @@ Optional. Default value is `false`.
 
 The default value is:
 
-```json
+```yaml
 false
 ```

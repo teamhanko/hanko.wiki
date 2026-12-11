@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## custom_providers Type
@@ -26,3 +26,11 @@ Additional properties are allowed, as long as they follow this schema:
 ### additionalProperties Type
 
 `object` ([custom_provider](config-properties-third_party-properties-custom_providers-custom_provider))
+
+conditional
+
+* if: [Untitled undefined type in Config](config-properties-third_party-properties-custom_providers-custom_provider-if "check type definition")
+
+* then: [Untitled undefined type in Config](config-properties-third_party-properties-custom_providers-custom_provider-then "check type definition")
+
+* else: [Untitled undefined type in Config](config-properties-third_party-properties-custom_providers-custom_provider-else "check type definition")

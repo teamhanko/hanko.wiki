@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## security_keys Type
@@ -46,8 +46,8 @@ credential generation.
 
 The default value is:
 
-```json
-"direct"
+```yaml
+direct
 ```
 
 ## authenticator_attachment
@@ -78,8 +78,8 @@ The default value is:
 
 The default value is:
 
-```json
-"cross-platform"
+```yaml
+cross-platform
 ```
 
 ## enabled
@@ -100,7 +100,7 @@ The default value is:
 
 The default value is:
 
-```json
+```yaml
 true
 ```
 
@@ -122,7 +122,7 @@ true
 
 The default value is:
 
-```json
+```yaml
 10
 ```
 
@@ -158,6 +158,6 @@ The setting applies to both WebAuthn registration and authentication ceremonies.
 
 The default value is:
 
-```json
-"discouraged"
+```yaml
+discouraged
 ```

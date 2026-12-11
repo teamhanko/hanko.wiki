@@ -1,11 +1,19 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## facebook Type
 
 `object` ([provider](config-properties-third_party-properties-providers-properties-provider-6))
+
+conditional
+
+* if: [Untitled undefined type in Config](config-properties-third_party-properties-providers-properties-provider-6-if "check type definition")
+
+* then: [Untitled undefined type in Config](config-properties-third_party-properties-providers-properties-provider-6-then "check type definition")
+
+* else: [Untitled undefined type in Config](config-properties-third_party-properties-providers-properties-provider-6-else "check type definition")
 
 # facebook Properties
 
@@ -68,7 +76,7 @@ Required if the provider is `enabled`.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 

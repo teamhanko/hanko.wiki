@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## privacy Type
@@ -33,7 +33,7 @@ It only has an effect when emails are enabled.
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -56,6 +56,6 @@ It only has an effect when emails are enabled, can be used for authentication an
 
 The default value is:
 
-```json
+```yaml
 false
 ```

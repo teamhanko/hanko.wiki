@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## account Type
@@ -32,7 +32,7 @@
 
 The default value is:
 
-```json
+```yaml
 false
 ```
 
@@ -54,6 +54,6 @@ false
 
 The default value is:
 
-```json
+```yaml
 true
 ```

@@ -1,6 +1,6 @@
 ## Version
 
-`v3.2.1`
+`v3.2.2`
 
 
 ## redirect_url Type
@@ -11,5 +11,4 @@
 
 ```yaml
 https://yourinstance.com/thirdparty/callback
-
 ```
